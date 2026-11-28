@@ -2,6 +2,9 @@
 
 One entry per cycle: analysis, plan, what was done, tests, review. Honest numbers only.
 
+## 2026-11-28 round r25 (Release 1.5)
+- Done: new brand Hypontech HPS-9000~10000 Pro, 21 official codes (data6.js), 1831 records, 45 brands. Tests: 5 run, 5 passed. Next: more brands with official English manuals (Ingeteam, Solinteg, Zeversolar candidates), Hypontech HHT series after translation check.
+
 ## 2026-11-28 cycle 1b (Release 1.3, build r23)
 - Done: verification-state badge (verif.js). Tests: 6 run, 6 passed. Next: fresh automatic check of all brands against official PDFs.
 

@@ -53,3 +53,7 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r23 verification badge (local, 2026-11-28)
 6 run, 6 passed, 0 failed: headless Chrome shows the badge with the right state for Sungrow 002 (automatic), Deye US/AM2 F55 (automatic), Huawei 2001 (third-party), Axpert 01 (conflict), Sol-Ark (dead link), Must (not yet checked); state counts over all 1810 records = V 142, A 615, T 138, C 12, B 33, N 870 (sum 1810); syntax checks pass. Not tested: real phone, print report with the badge, manual state V rendering on a card.
+
+
+## r25 (Hypontech HPS-9000~10000 Pro, 21 codes)
+5 run, 5 passed, 0 failed: db_check OK (1831 records, 45 brands, same 1 duplicate group as before); db_build and db_verify 1831 records compared, 0 mismatches; syntax check of app.js, sw.js, dbload.js, verif.js, data6.js; 21 codes in data6.js checked against the 21 rows of the manual table (codes 1-18, 21, 26, 27); record count never below the old 1810. Not tested: browser load of the new DB in this round (to be checked live after merge), real phone, real inverter.

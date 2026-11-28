@@ -1,0 +1,10 @@
+// Evaluates the JS data files exactly like the site does and writes a canonical JSON snapshot.
+// Usage: node db_export_js.js OUT.json   (run from the repo root)
+const fs = require('fs'), vm = require('vm');
+const c = { window: {} }; c.window.window = c.window; vm.createContext(c);
+for (const f of ['data.js', 'data2.js', 'data3.js', 'data4.js', 'data5.js', 'verif.js'])
+  vm.runInContext('var window=this.window;' + fs.readFileSync(f, 'utf8'), c);
+const KB = c.window.KB, VER = c.window.VER, H = c.window.VERH;
+const out = { src: KB.src, faults: KB.faults.map(f => ({ b: f.b, c: f.c, n: f.n, k: f.k, s: f.s, a: f.a === undefined ? null : f.a, v: VER[H(f.b + '|' + f.c + '|' + f.n)] || 'N' })) };
+fs.writeFileSync(process.argv[2], JSON.stringify(out));
+console.log('exported', out.faults.length, 'faults,', Object.keys(out.src).length, 'sources');

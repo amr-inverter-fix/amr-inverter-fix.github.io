@@ -1,4 +1,4 @@
-# Handoff for the daily development agent (updated 2026-11-28, Release 1.0, build r20)
+# Handoff for the daily development agent (updated 2026-11-28, Release 1.4, build r24)
 
 Live site: https://amr-inverter-fix.github.io/ . Repo: amr-inverter-fix/amr-inverter-fix.github.io . Dashboard: /dev.html . Worker (image reading): https://inverter-vision.amr-abdelhamid-engineer.workers.dev (owner's Cloudflare account; the key lives only in the Worker settings and the vault, never print it).
 
@@ -29,6 +29,16 @@ Run a real daily development cycle: Analyze, Plan, Develop, Test, Fix, Validate,
 - Reading: 18-photo regression 9 auto-correct, 0 wrong codes (INVERTER_FIX_TEST_REPORT.md).
 - Capture tab: open camera or choose image, reading starts automatically, result and brand chooser inside the tab. Report (button, print, browser print) is one professional A4 text report.
 - Not verified: owner's real phone for print and capture.
+
+## Database (Release 1.4, r24): the site now reads a real SQLite database
+- The fault data is served as inverterfix.db (SQLite, 4 tables: sources, faults, steps, aliases) and read in the browser with sql.js (sqljs.js + sqljs.wasm, MIT license in SQLJS_LICENSE.txt). dbload.js loads it, rebuilds window.KB / window.VER exactly as the old files did, then starts steps-ar.js and app.js. If the DB cannot load it falls back to the old data*.js files; if that fails too it shows an error and no result.
+- Source of truth for edits for now: data*.js and verif.js. After ANY data edit run, from the repo root: `node db_export_js.js /tmp/snap.json && python3 db_build.py /tmp/snap.json inverterfix.db && python3 db_verify.py /tmp/snap.json inverterfix.db` and upload the new inverterfix.db in the same commit. verify.py must say 0 mismatches. The build is reproducible (same input, same bytes).
+- The columns cause, model and source_page are empty (NULL) on purpose: fill them only from an official manual, with the page. Never guess.
+- sw.js now caches dbload.js, sqljs.js, sqljs.wasm, inverterfix.db (not data*.js). Bump the sw version (inv-v83 now) on every release. check.yml still only runs db_check.js on the data files; it does not run the DB build (a workflow edit is still not possible), so run verify.py locally.
+- Tested (headless Chrome, local): KB and VER from the DB deep-equal the JS versions (1810 records, 44 sources); code 52 Axpert diagnosis with badge; offline after first load (service worker, server stopped): 1810 records from the DB; JS fallback when the DB is missing (1810); error message when both are missing. NOT tested: real phones, other browsers (Safari/iOS WebAssembly), slow networks.
+
+## STANDING DAILY GOAL (owner, 2026-11-28 22:09): grow the database every day from official sources
+Every daily cycle must add or verify a batch of records from official manufacturer documents. Order: (1) the 870 records still "not yet checked", (2) the 237 records without a code, (3) missing brands and series. Every new or upgraded record needs its official source and the page. Nothing invented: a code not found in an official document is not added. Report the real counts before and after (records, brands, verification states) in DAILY_DEVELOPMENT_LOG.md and the dashboard. If a day produces nothing verifiable, say so honestly. Never claim real-inverter testing.
 
 ## Priorities
 See ROADMAP.md. Next: verification statuses (Phase 3), database gaps from official manuals only, real-phone feedback from the owner, then Phases 4 to 7 of his upgrade directive and the final 12-point report.

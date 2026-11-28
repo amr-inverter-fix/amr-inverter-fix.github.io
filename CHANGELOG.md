@@ -2,6 +2,9 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.4 (2026-11-28, build r24)
+- r24: the fault data moved into a real SQLite database (inverterfix.db, 1810 records, 44 sources, tables sources/faults/steps/aliases) read in the browser with sql.js (wasm). Same records and same results: all 1810 records compared field by field (0 mismatches), verification states unchanged (V142 A615 T138 C12 B33 N870). Reproducible build (db_export_js.js, db_build.py, db_verify.py). Works offline after the first load. Fallback to the old data files if the DB fails to load. Size: DB 680 KB (169 KB gzip) plus sql.js 750 KB (359 KB gzip). Not tested on real phones.
+
 ## Release 1.3 (2026-11-28, build r23)
 - r23: verification-state badge on every fault card (verif.js, new). States: checked by hand against the official manual (142), text found automatically in an official-domain document (615), third-party copy (138), conflict: same code with two texts (12), dead source link (33), not yet checked (870). Built from db_quality_report.json (2026-11-27) matched by brand+code+name, plus a text check of the Deye US/AM2 series against its PDF. The badge says automatic checks are not tests on a device. dev.html shows the counts.
 

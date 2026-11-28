@@ -2,6 +2,9 @@
 
 One entry per cycle: analysis, plan, what was done, tests, review. Honest numbers only.
 
+## 2026-11-29 round r28 (Release 1.8)
+- Done: Livoltek (28) and Sineng (15) named faults from official manuals (data9.js, data10.js), keyword fix for both brands (3 wrong results fixed in a UI test). Skipped: ZCS Azzurro HYD manual uses the same ID01.. codes as the existing Sofar HYD records, not added as a duplicate. Next: Sigenergy (official alarm list), other brands on manufacturer domains.
+
 ## 2026-11-29 round r27 (Release 1.7)
 - Done: Hypontech HES series 22 codes (data8.js), brand keyword fix for Hypontech/Solinteg (3 wrong results fixed in a UI test). Ingeteam checked: alarm tables are not in the current manuals (separate guide, source domain not confirmed as the manufacturer), skipped. Zeversolar manuals found only on reseller domains, skipped. Next: more brands with manuals on the manufacturer's own domain.
 

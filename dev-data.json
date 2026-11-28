@@ -1,10 +1,10 @@
 {
- "version": "Release 1.7",
- "build": "2026-11-29-r27",
+ "version": "Release 1.8",
+ "build": "2026-11-29-r28",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
- "tests_run": 24,
- "tests_passed": 24,
+ "tests_run": 32,
+ "tests_passed": 32,
  "tests_failed": 0,
  "last_full_pass": "2026-11-28 (r22 checks)",
  "open_issues": [
@@ -30,14 +30,16 @@
   "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)",
   "Solinteg MHT added (29 named faults, official manual)",
   "Hypontech HES-3000~6000T added (22 codes, official manual)",
-  "Brand detection keywords for Hypontech and Solinteg (fixes 2 wrong results)"
+  "Brand detection keywords for Hypontech and Solinteg (fixes 2 wrong results)",
+  "Livoltek Hyper and Sineng SP added (43 named faults, official manuals)",
+  "Brand detection keywords for Livoltek and Sineng (fixes 2 wrong results)"
  ],
  "db": {
-  "records": 1882,
-  "brands": 47,
-  "records_without_code": 266,
+  "records": 1925,
+  "brands": 49,
+  "records_without_code": 309,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-29 (r27)",
+  "source": "db_check.js on 2026-11-29 (r28)",
   "fault_warning_pairs": 5
  },
  "next": [

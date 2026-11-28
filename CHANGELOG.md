@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.8 (2026-11-29, build r28)
+- r28 data: two new brands from official manuals, 43 named faults, no numeric codes in either manual. Livoltek Hyper 3~6kW hybrid: 28 alarms, manual section 9.1, manual pages 61-63 (data9.js). Sineng SP series PV inverter: 15 alarms, Table 6-2, manual pages 40-42 (data10.js; the PV1-PV12 string alarms are one record each). Database rebuilt: 1925 records, 49 brands. All 43 compared against the manual tables and marked "checked by hand".
+- r28 accuracy fix: brand auto-detection keywords for Livoltek and Sineng. Before: "SP-120K-BL Insulation resistance abnormal" returned an SRNE record, "Hyper 5kW EPS Short Fault" returned Hypontech code 5, "Livoltek BMS Lost" showed an extra card. After: each returns the correct Sineng/Livoltek record only. 10 queries through the real page UI in headless Chrome, 3 changed from wrong to right, 7 unchanged.
+
 ## Release 1.7 (2026-11-29, build r27)
 - r27 data: new series "Hypontech HES-3000~6000T (hybrid)": 22 codes (1-18, 21-24) from the official Hypontech HES manual, manual pages 34-38 (new data8.js, database rebuilt: 1882 records, 47 brands). All 22 compared against the manual table, marked "checked by hand". Codes 21-24 differ from the HPS series, so it is a separate series.
 - r27 accuracy fix: brand auto-detection keywords for Hypontech HPS, Hypontech HES and Solinteg (app.js BRAND_KW). Before: "Hypontech HES error 23" returned a Studer Xtender record, and "MHT-10K Hard Fault" returned Hypontech code 10. After: both return the right Hypontech/Solinteg record. Tested through the real page UI in headless Chrome (8 queries, 3 changed from wrong to right, 5 unchanged).

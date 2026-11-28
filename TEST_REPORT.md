@@ -65,3 +65,7 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r27 (Hypontech HES 22 codes + brand keyword accuracy fix)
 8 run, 8 passed, 0 failed: db_check OK (1882 records, 47 brands, same 1 duplicate group); db_build and db_verify 1882 compared, 0 mismatches; syntax check app.js; 22 codes in data8.js checked against the manual table (codes 1-18, 21-24); page loads from the SQLite database (DBSRC=sqlite, 1882 faults) in headless Chrome; UI search test with 8 queries, before the fix 3 wrong results (Hypontech HES 23 gave Studer, MHT-10K Hard Fault gave Hypontech 10, Hypontech 8 gave an extra unrelated card), after the fix all 8 give the expected record (Deye F13 and Sungrow 532 unchanged); no regression seen in those 8. Not tested: real phone, real photo, real inverter, other 40 brands' keyword behavior beyond these queries.
+
+
+## r28 (Livoltek 28 + Sineng 15 named faults, keyword fix)
+8 run, 8 passed, 0 failed: db_check OK (1925 records, 49 brands, same 1 duplicate group); db_build and db_verify 1925 compared, 0 mismatches; syntax check app.js; 28 and 15 records checked against the manual tables; page loads from SQLite (DBSRC=sqlite, 1925 faults); UI search test with 10 queries: before the keyword fix 3 wrong or extra results (SP-120K-BL insulation gave SRNE, Hyper 5kW EPS Short gave Hypontech 5, Livoltek BMS Lost extra card), after the fix all correct, the other 7 queries unchanged. Small sample, not a full regression. Not tested: real phone, real photo, real inverter.

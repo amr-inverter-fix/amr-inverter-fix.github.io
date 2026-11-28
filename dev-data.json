@@ -1,10 +1,10 @@
 {
- "version": "Release 1.6",
- "build": "2026-11-28-r26",
+ "version": "Release 1.7",
+ "build": "2026-11-29-r27",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
- "tests_run": 16,
- "tests_passed": 16,
+ "tests_run": 24,
+ "tests_passed": 24,
  "tests_failed": 0,
  "last_full_pass": "2026-11-28 (r22 checks)",
  "open_issues": [
@@ -28,14 +28,16 @@
   "db_check separates Fault/Warning pairs from real duplicates",
   "Verification-state badge on every fault card (5 states + not yet checked)",
   "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)",
-  "Solinteg MHT added (29 named faults, official manual)"
+  "Solinteg MHT added (29 named faults, official manual)",
+  "Hypontech HES-3000~6000T added (22 codes, official manual)",
+  "Brand detection keywords for Hypontech and Solinteg (fixes 2 wrong results)"
  ],
  "db": {
-  "records": 1860,
-  "brands": 46,
+  "records": 1882,
+  "brands": 47,
   "records_without_code": 266,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-28 (r26)",
+  "source": "db_check.js on 2026-11-29 (r27)",
   "fault_warning_pairs": 5
  },
  "next": [

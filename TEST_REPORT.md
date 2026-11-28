@@ -61,3 +61,7 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r26 (Solinteg MHT, 29 named faults)
 5 run, 5 passed, 0 failed: db_check OK (1860 records, 46 brands, same 1 duplicate group); db_build and db_verify 1860 compared, 0 mismatches; syntax check; 29 names in data7.js checked against the 29 rows of the manual table; headless Chrome load of index.html (see log). Not tested: real photo, real phone, real inverter.
+
+
+## r27 (Hypontech HES 22 codes + brand keyword accuracy fix)
+8 run, 8 passed, 0 failed: db_check OK (1882 records, 47 brands, same 1 duplicate group); db_build and db_verify 1882 compared, 0 mismatches; syntax check app.js; 22 codes in data8.js checked against the manual table (codes 1-18, 21-24); page loads from the SQLite database (DBSRC=sqlite, 1882 faults) in headless Chrome; UI search test with 8 queries, before the fix 3 wrong results (Hypontech HES 23 gave Studer, MHT-10K Hard Fault gave Hypontech 10, Hypontech 8 gave an extra unrelated card), after the fix all 8 give the expected record (Deye F13 and Sungrow 532 unchanged); no regression seen in those 8. Not tested: real phone, real photo, real inverter, other 40 brands' keyword behavior beyond these queries.

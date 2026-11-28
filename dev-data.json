@@ -1,10 +1,10 @@
 {
- "version": "Release 1.3",
- "build": "2026-11-28-r23",
+ "version": "Release 1.5",
+ "build": "2026-11-28-r25",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
- "tests_run": 6,
- "tests_passed": 6,
+ "tests_run": 11,
+ "tests_passed": 11,
  "tests_failed": 0,
  "last_full_pass": "2026-11-28 (r22 checks)",
  "open_issues": [
@@ -26,14 +26,15 @@
   "Anonymous usage counter (random device ID, counts only) on this dashboard",
   "Deye SG01HP3-US-AM2 series added (28 codes, official manual)",
   "db_check separates Fault/Warning pairs from real duplicates",
-  "Verification-state badge on every fault card (5 states + not yet checked)"
+  "Verification-state badge on every fault card (5 states + not yet checked)",
+  "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)"
  ],
  "db": {
-  "records": 1810,
-  "brands": 44,
+  "records": 1831,
+  "brands": 45,
   "records_without_code": 237,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-28 (r22)",
+  "source": "db_check.js on 2026-11-28 (r25)",
   "fault_warning_pairs": 5
  },
  "next": [

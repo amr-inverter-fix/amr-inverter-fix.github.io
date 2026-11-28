@@ -2,6 +2,9 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.5 (2026-11-28, build r25)
+- r25: new brand "Hypontech HPS-9000~10000 Pro": 21 fault codes (1 to 18, 21, 26, 27) from the official Hypontech manual V1.00 (hypon.com), section Full Error Code and Corrective Measures, manual pages 17-20 (new data6.js, database rebuilt: 1831 records, 45 brands). Each record compared against the manual table by hand and marked "checked by hand" in verif.js. Not added: the Hypontech HHT 3-phase hybrid series (manual found in French only on the official site; will be added only after a careful translation check).
+
 ## Release 1.4 (2026-11-28, build r24)
 - r24: the fault data moved into a real SQLite database (inverterfix.db, 1810 records, 44 sources, tables sources/faults/steps/aliases) read in the browser with sql.js (wasm). Same records and same results: all 1810 records compared field by field (0 mismatches), verification states unchanged (V142 A615 T138 C12 B33 N870). Reproducible build (db_export_js.js, db_build.py, db_verify.py). Works offline after the first load. Fallback to the old data files if the DB fails to load. Size: DB 680 KB (169 KB gzip) plus sql.js 750 KB (359 KB gzip). Not tested on real phones.
 

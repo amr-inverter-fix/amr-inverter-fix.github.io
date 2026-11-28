@@ -1,10 +1,10 @@
 {
- "version": "Release 1.5",
- "build": "2026-11-28-r25",
+ "version": "Release 1.6",
+ "build": "2026-11-28-r26",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
- "tests_run": 11,
- "tests_passed": 11,
+ "tests_run": 16,
+ "tests_passed": 16,
  "tests_failed": 0,
  "last_full_pass": "2026-11-28 (r22 checks)",
  "open_issues": [
@@ -27,14 +27,15 @@
   "Deye SG01HP3-US-AM2 series added (28 codes, official manual)",
   "db_check separates Fault/Warning pairs from real duplicates",
   "Verification-state badge on every fault card (5 states + not yet checked)",
-  "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)"
+  "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)",
+  "Solinteg MHT added (29 named faults, official manual)"
  ],
  "db": {
-  "records": 1831,
-  "brands": 45,
-  "records_without_code": 237,
+  "records": 1860,
+  "brands": 46,
+  "records_without_code": 266,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-28 (r25)",
+  "source": "db_check.js on 2026-11-28 (r26)",
   "fault_warning_pairs": 5
  },
  "next": [

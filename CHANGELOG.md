@@ -2,6 +2,9 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.6 (2026-11-28, build r26)
+- r26: new brand "Solinteg MHT hybrid inverter": 29 named faults (no numeric codes in the manual) from the official Solinteg manual, section 9.1 Error Message, manual pages 70-74 (new data7.js, database rebuilt: 1860 records, 46 brands). All 29 compared against the manual table and marked "checked by hand" in verif.js.
+
 ## Release 1.5 (2026-11-28, build r25)
 - r25: new brand "Hypontech HPS-9000~10000 Pro": 21 fault codes (1 to 18, 21, 26, 27) from the official Hypontech manual V1.00 (hypon.com), section Full Error Code and Corrective Measures, manual pages 17-20 (new data6.js, database rebuilt: 1831 records, 45 brands). Each record compared against the manual table by hand and marked "checked by hand" in verif.js. Not added: the Hypontech HHT 3-phase hybrid series (manual found in French only on the official site; will be added only after a careful translation check).
 

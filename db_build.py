@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Build inverterfix.db (SQLite) from the canonical JSON snapshot. Reproducible: fixed order, no timestamps.
+Usage: python3 db_build.py SNAPSHOT.json OUT.db"""
+import json, sqlite3, sys, os
+snap = json.load(open(sys.argv[1], encoding='utf-8')); out = sys.argv[2]
+if os.path.exists(out): os.remove(out)
+db = sqlite3.connect(out)
+db.executescript("""
+PRAGMA journal_mode=OFF; PRAGMA page_size=4096; PRAGMA user_version=1;
+CREATE TABLE sources(source_id TEXT PRIMARY KEY, name TEXT NOT NULL, doc TEXT, url TEXT, extra TEXT);
+CREATE TABLE faults(id INTEGER PRIMARY KEY, source_id TEXT NOT NULL REFERENCES sources(source_id), code TEXT NOT NULL,
+  name TEXT NOT NULL, category TEXT NOT NULL, cause TEXT, model TEXT, source_page TEXT,
+  verification TEXT NOT NULL DEFAULT 'N' CHECK(verification IN ('V','A','T','C','B','N')), has_aliases INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE steps(fault_id INTEGER NOT NULL REFERENCES faults(id), pos INTEGER NOT NULL, text TEXT NOT NULL, PRIMARY KEY(fault_id,pos)) WITHOUT ROWID;
+CREATE TABLE aliases(fault_id INTEGER NOT NULL REFERENCES faults(id), pos INTEGER NOT NULL, alias TEXT NOT NULL, PRIMARY KEY(fault_id,pos)) WITHOUT ROWID;
+CREATE INDEX faults_code ON faults(code); CREATE INDEX faults_src ON faults(source_id);
+""")
+known = {'name', 'doc', 'url'}
+for k, s in snap['src'].items():
+    extra = {x: s[x] for x in s if x not in known}
+    db.execute('INSERT INTO sources VALUES(?,?,?,?,?)', (k, s['name'], s.get('doc'), s.get('url'), json.dumps(extra, ensure_ascii=False, sort_keys=True) if extra else None))
+for i, f in enumerate(snap['faults'], 1):
+    db.execute('INSERT INTO faults(id,source_id,code,name,category,verification,has_aliases) VALUES(?,?,?,?,?,?,?)', (i, f['b'], f['c'], f['n'], f['k'], f['v'], 0 if f['a'] is None else 1))
+    for p, t in enumerate(f['s']): db.execute('INSERT INTO steps VALUES(?,?,?)', (i, p, t))
+    for p, t in enumerate(f['a'] or []): db.execute('INSERT INTO aliases VALUES(?,?,?)', (i, p, t))
+db.commit(); db.execute('VACUUM'); db.close()
+print('built', out, os.path.getsize(out), 'bytes')

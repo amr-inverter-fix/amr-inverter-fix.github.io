@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.7 (2026-11-29, build r27)
+- r27 data: new series "Hypontech HES-3000~6000T (hybrid)": 22 codes (1-18, 21-24) from the official Hypontech HES manual, manual pages 34-38 (new data8.js, database rebuilt: 1882 records, 47 brands). All 22 compared against the manual table, marked "checked by hand". Codes 21-24 differ from the HPS series, so it is a separate series.
+- r27 accuracy fix: brand auto-detection keywords for Hypontech HPS, Hypontech HES and Solinteg (app.js BRAND_KW). Before: "Hypontech HES error 23" returned a Studer Xtender record, and "MHT-10K Hard Fault" returned Hypontech code 10. After: both return the right Hypontech/Solinteg record. Tested through the real page UI in headless Chrome (8 queries, 3 changed from wrong to right, 5 unchanged).
+
 ## Release 1.6 (2026-11-28, build r26)
 - r26: new brand "Solinteg MHT hybrid inverter": 29 named faults (no numeric codes in the manual) from the official Solinteg manual, section 9.1 Error Message, manual pages 70-74 (new data7.js, database rebuilt: 1860 records, 46 brands). All 29 compared against the manual table and marked "checked by hand" in verif.js.
 

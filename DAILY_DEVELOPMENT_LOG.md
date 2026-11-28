@@ -2,6 +2,9 @@
 
 One entry per cycle: analysis, plan, what was done, tests, review. Honest numbers only.
 
+## 2026-11-29 round r27 (Release 1.7)
+- Done: Hypontech HES series 22 codes (data8.js), brand keyword fix for Hypontech/Solinteg (3 wrong results fixed in a UI test). Ingeteam checked: alarm tables are not in the current manuals (separate guide, source domain not confirmed as the manufacturer), skipped. Zeversolar manuals found only on reseller domains, skipped. Next: more brands with manuals on the manufacturer's own domain.
+
 ## 2026-11-28 round r26 (Release 1.6)
 - Done: Solinteg MHT, 29 named faults from the official manual (data7.js), 1860 records, 46 brands. Next: Ingeteam, Zeversolar, Hypontech HHT (needs translation check).
 

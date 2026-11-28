@@ -57,3 +57,7 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r25 (Hypontech HPS-9000~10000 Pro, 21 codes)
 5 run, 5 passed, 0 failed: db_check OK (1831 records, 45 brands, same 1 duplicate group as before); db_build and db_verify 1831 records compared, 0 mismatches; syntax check of app.js, sw.js, dbload.js, verif.js, data6.js; 21 codes in data6.js checked against the 21 rows of the manual table (codes 1-18, 21, 26, 27); record count never below the old 1810. Not tested: browser load of the new DB in this round (to be checked live after merge), real phone, real inverter.
+
+
+## r26 (Solinteg MHT, 29 named faults)
+5 run, 5 passed, 0 failed: db_check OK (1860 records, 46 brands, same 1 duplicate group); db_build and db_verify 1860 compared, 0 mismatches; syntax check; 29 names in data7.js checked against the 29 rows of the manual table; headless Chrome load of index.html (see log). Not tested: real photo, real phone, real inverter.

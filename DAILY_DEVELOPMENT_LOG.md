@@ -2,6 +2,9 @@
 
 One entry per cycle: analysis, plan, what was done, tests, review. Honest numbers only.
 
+## 2026-11-28 round r26 (Release 1.6)
+- Done: Solinteg MHT, 29 named faults from the official manual (data7.js), 1860 records, 46 brands. Next: Ingeteam, Zeversolar, Hypontech HHT (needs translation check).
+
 ## 2026-11-28 round r25 (Release 1.5)
 - Done: new brand Hypontech HPS-9000~10000 Pro, 21 official codes (data6.js), 1831 records, 45 brands. Tests: 5 run, 5 passed. Next: more brands with official English manuals (Ingeteam, Solinteg, Zeversolar candidates), Hypontech HHT series after translation check.
 

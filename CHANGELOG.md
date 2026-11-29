@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.5 (2026-11-29, build r35)
+- r35 data: new brand EG4 (12kPV hybrid), 38 named LCD faults and alarms (15 faults, 23 alarms; the guide has no numeric codes) from the official EG4 12kPV Troubleshooting & Maintenance Guide v1.2.8, sections 4.3.1 and 4.4 (data17.js). Rows whose meaning/steps were ambiguous in the extracted text were left out (Model fault, Bus short circuit, Relay fault, Vbus over range, M8/M3 Tx, M8 Rx, Bus sample, Inconsistent).
+- r35 accuracy: brand keywords for EG4 / 12kPV. Tested through the real page UI in headless Chrome (9 queries): all 6 EG4 queries return the right EG4 record; FIMER, Tigo, Deye controls unchanged. Not tested on a real phone.
+
 ## Release 2.4 (2026-11-29, build r34)
 - r34 data: new brand FIMER PVS-330-TL, 42 alarms (IDs 2001-2077) from the official FIMER PVS-330-TL Inverter Alarm Manual (data16.js). Only alarms whose sections were fully readable were added; alarm 2080 and IDs 2081-61440 are not included yet. Steps are the manual suggestions; severity and impact as stated in the manual.
 - r34 accuracy: brand keywords for PVS-330 / PVS330 / fimer pvs. Tested through the real page UI in headless Chrome (8 queries): 5 PVS-330 queries return the right record; Tigo, SAJ, Deye controls unchanged. Not tested on a real phone.

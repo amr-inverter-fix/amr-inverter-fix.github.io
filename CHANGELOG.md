@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.4 (2026-11-29, build r34)
+- r34 data: new brand FIMER PVS-330-TL, 42 alarms (IDs 2001-2077) from the official FIMER PVS-330-TL Inverter Alarm Manual (data16.js). Only alarms whose sections were fully readable were added; alarm 2080 and IDs 2081-61440 are not included yet. Steps are the manual suggestions; severity and impact as stated in the manual.
+- r34 accuracy: brand keywords for PVS-330 / PVS330 / fimer pvs. Tested through the real page UI in headless Chrome (8 queries): 5 PVS-330 queries return the right record; Tigo, SAJ, Deye controls unchanged. Not tested on a real phone.
+
 ## Release 2.3 (2026-11-29, build r33)
 - r33 data: new brand SAJ (Sununo Plus 1-6K), 37 error codes from the official SAJ user manual V6.02, Chapter 7 Table 7.1 (manual pages 42-44) (data15.js). Steps come from the matching row of Table 7.2 where it has one; for codes without a row the record says the manual gives no specific steps. The table text was garbled by the PDF extraction for some rows (codes 51-86), so those names follow the readable part of each row. Database rebuilt: 2097 records, 54 brands. Not page-image checked.
 - r33 accuracy fix: brand keywords for SAJ plus full-word aliases ("No Grid Error" for "No Grid Err"). Before the alias fix, "SAJ no grid error" returned no match; after: 2 cards (master and slave). 8 queries through the real page UI in headless Chrome, Tigo and Deye controls unchanged. Not tested on a real phone.

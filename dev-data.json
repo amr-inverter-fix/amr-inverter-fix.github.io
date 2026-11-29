@@ -1,6 +1,6 @@
 {
  "version": "Release 2.3",
- "build": "2026-11-29-r33",
+ "build": "2026-11-29-r34",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
  "tests_run": 32,
@@ -35,11 +35,11 @@
   "Brand detection keywords for Livoltek and Sineng (fixes 2 wrong results)"
  ],
  "db": {
-  "records": 2097,
-  "brands": 54,
-  "records_without_code": 309,
+  "records": 2139,
+  "brands": 55,
+  "records_without_code": 324,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-29 (r33)",
+  "source": "db_check.js on 2026-11-29 (r34)",
   "fault_warning_pairs": 5
  },
  "next": [

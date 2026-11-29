@@ -50,7 +50,7 @@ function diagnose(text,brandSel,codeSel){
   text=arDigits(text||'');codeSel=arDigits(codeSel||'');
   var full=(text||'')+' '+(codeSel||'');
   var brands=brandSel?[brandSel]:detectBrands(full);
-  var nums=(full.match(brands.length?/\b\d{2,4}\b/g:/\b\d{3,4}\b/g)||[]).map(Number);
+  var nums=(full.match(brands.length?/\b\d{2,6}\b/g:/\b\d{3,4}\b/g)||[]).map(Number);
   if(brands.length&&/^\s*\d\s*$/.test(codeSel||''))nums.push(+codeSel);
   if(brands.length&&!nums.length&&!/\d/.test(brandSel?'':'')){var tt=(text||'').trim(),m1=tt.match(/(?:^|\s)(\d)\s*$/);if(m1&&(tt.match(/\d/g)||[]).length===1&&nums.indexOf(+m1[1])<0)nums.push(+m1[1])}
   var seen={},res=[];
@@ -77,7 +77,7 @@ function diagnose(text,brandSel,codeSel){
     else if(pre.length>5&&pre!==nn&&nt.indexOf(' '+pre+' ')>=0) add(f,'name match',2.8);
     else if(main.length>6&&nt.indexOf(' '+main+' ')>=0) add(f,'name match',2.5);
   });
-  var codeTok=(full.match(/\b[A-Za-z]{0,3}-?\d{2,4}\b/g)||[]).length>0;
+  var codeTok=(full.match(/\b[A-Za-z]{0,3}-?\d{2,6}\b/g)||[]).length>0;
   if(!res.length&&!codeTok&&nt.trim().length>6){
     var tk=nt.trim().split(' ').filter(function(w){return w.length>3});
     if(tk.length>=2){F.forEach(function(f){
@@ -226,7 +226,7 @@ function renderList(q){
 }
 var fbs=$('fbrand'),fcs=$('fcat');Object.keys(SRC).forEach(function(k){var op=document.createElement('option');op.value=k;op.textContent=SRC[k].name;fbs.appendChild(op)});Object.keys(CATS).forEach(function(k){var op=document.createElement('option');op.value=k;op.textContent=CATS[k];fcs.appendChild(op)});
 $('filter').oninput=function(){renderList(this.value)};fbs.onchange=fcs.onchange=($('fsort')||{}).onchange=function(){renderList($('filter').value)};renderList('');
-(function(){var f=$('foot'),n=Object.keys(SRC).map(function(k){return SRC[k].name});f.textContent='';var bm=document.createElement('p');bm.textContent='build 2026-11-29-r73 (sw inv-v93)';bm.className='muted';var p=document.createElement('p');p.textContent='القاعدة: '+F.length+' عطل من '+n.length+' شركات. البحث بالكود بيشتغل من غير إنترنت بعد أول فتح. قراءة الصورة (OCR) بتحتاج إنترنت.';var d=document.createElement('details');d.className='brl';var sm=document.createElement('summary');sm.textContent='📋 الشركات والمصادر الرسمية ('+n.length+')';d.appendChild(sm);var q=document.createElement('div');q.className='srclist';Object.keys(SRC).forEach(function(k){var r=document.createElement('div');r.className='srow';var b=document.createElement('b');b.textContent=SRC[k].name+' ('+F.filter(function(x){return x.b===k}).length+')';var m=document.createElement('div');m.className='muted';m.textContent=SRC[k].doc;var a=document.createElement('a');a.href=SRC[k].url;a.target='_blank';a.rel='noopener';a.textContent='فتح الدليل الرسمي';r.appendChild(b);r.appendChild(m);r.appendChild(a);q.appendChild(r)});d.appendChild(q);f.appendChild(p);f.appendChild(bm);f.appendChild(d)})();
+(function(){var f=$('foot'),n=Object.keys(SRC).map(function(k){return SRC[k].name});f.textContent='';var bm=document.createElement('p');bm.textContent='build 2026-11-29-r74 (sw inv-v93)';bm.className='muted';var p=document.createElement('p');p.textContent='القاعدة: '+F.length+' عطل من '+n.length+' شركات. البحث بالكود بيشتغل من غير إنترنت بعد أول فتح. قراءة الصورة (OCR) بتحتاج إنترنت.';var d=document.createElement('details');d.className='brl';var sm=document.createElement('summary');sm.textContent='📋 الشركات والمصادر الرسمية ('+n.length+')';d.appendChild(sm);var q=document.createElement('div');q.className='srclist';Object.keys(SRC).forEach(function(k){var r=document.createElement('div');r.className='srow';var b=document.createElement('b');b.textContent=SRC[k].name+' ('+F.filter(function(x){return x.b===k}).length+')';var m=document.createElement('div');m.className='muted';m.textContent=SRC[k].doc;var a=document.createElement('a');a.href=SRC[k].url;a.target='_blank';a.rel='noopener';a.textContent='فتح الدليل الرسمي';r.appendChild(b);r.appendChild(m);r.appendChild(a);q.appendChild(r)});d.appendChild(q);f.appendChild(p);f.appendChild(bm);f.appendChild(d)})();
 
 function ocrAmb(t){var out=[];(t.match(/[A-Za-z0-9]{2,}/g)||[]).forEach(function(w){if(/[0-9]/.test(w)&&/[A-Za-z]/.test(w)||/^[0-9OIlSBZ]{2,}$/.test(w)&&/[OIlSBZ]/.test(w)){var m=w.match(/[OoIlSsBZz01258]/g);if(m)out.push(w)}});return out.filter(function(v,i,a){return a.indexOf(v)===i}).slice(0,8)}
 function matchBrand(b){b=String(b||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ');if(!b.trim())return '';var GEN={solar:1,inverter:1,power:1,energy:1,new:1,electric:1,technology:1,tech:1,mpp:0};var hit=[];Object.keys(SRC).forEach(function(k){var t=(String(SRC[k].name)+' '+k).toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(function(w){return w.length>=3&&!GEN[w]});if(t.some(function(w){return (' '+b+' ').indexOf(' '+w+' ')>=0}))hit.push(k)});return hit.length===1?hit[0]:''}

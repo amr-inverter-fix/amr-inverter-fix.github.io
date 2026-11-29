@@ -2,6 +2,9 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.44 (2026-11-29, build r74)
+- Search fix: when a brand is picked, codes with 5 or 6 digits are now read (SMA event numbers such as 10250, 10114, 10283). Before, only 2 to 4 digit numbers were read, so these codes showed no match. Tested in headless Chrome on the real page: sample of 266 coded records, brand picked plus code typed: top-1 257 to 264, top-3 259 to 266, records not in top 3 from 7 to 0. Details and limits in retrieval_metrics.json (synthetic queries made by the developer, not real inverter screens). No data record changed. Not a device test.
+
 ## Release 2.43 (2026-11-29, build r73)
 Review-only round: Growatt SPH 3000-6000TL-HU 15 records and Felicity IVEM-II 27 records A to V after a record-by-record comparison against the official manuals (both files supplied through the parent). Growatt SPH: each record name and each of its steps was read next to the Error Message / Description / Suggestion table (manual pages 65-68); all 15 steps match the table (the app adds short clarifications to some names, for example the 60 V and 42 V limits and the lead-acid and lithium notes, which are in the Description column). Felicity: each code, name and remedy was read next to the fault code table (manual 358-010386-01, pages 22-24 images checked in r62, text re-read in this round); remedies for 40-42 and 54-65 are the shared table rows. The app adds the icon or LED indication to some names (from the manual Description column). Category is the app own grouping. V here means checked record by record against the official manual (meaning relayed by the parent at 19:46 after Amr answered 1). It is NOT a device test.
 - Verification column now: V 620, A 1746, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

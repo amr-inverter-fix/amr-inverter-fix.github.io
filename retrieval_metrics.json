@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "method": "Rank of the expected record in the full result list, local matching engine, no AI. Set A: hand-written cases, all authored by the developer (no independent review). Set B: synthetic, one query per coded record, \"<brand> <code>\"; it measures code lookup only and is easier than real photos or free text. Not evidence of accuracy on real inverter screens.",
  "set_A_handwritten": {
   "n": 72,
@@ -22,6 +22,55 @@
   "not_found": 0
  },
  "set_B_brands_below_0_9_hit_at_3": [],
- "records": 1684,
- "brands": 41
+ "records": 2401,
+ "brands": 60,
+ "previous_run_2026-11-27": {
+  "generated": "2026-11-27",
+  "method": "Rank of the expected record in the full result list, local matching engine, no AI. Set A: hand-written cases, all authored by the developer (no independent review). Set B: synthetic, one query per coded record, \"<brand> <code>\"; it measures code lookup only and is easier than real photos or free text. Not evidence of accuracy on real inverter screens.",
+  "set_A_handwritten": {
+   "n": 72,
+   "P_at_1": 0.958,
+   "Hit_at_3": 1,
+   "Hit_at_5": 1,
+   "MRR": 0.979,
+   "not_found": 0
+  },
+  "set_A_negative_cases": {
+   "n": 1,
+   "false_positive": 0
+  },
+  "set_B_synthetic_code_lookup": {
+   "n": 1364,
+   "P_at_1": 0.993,
+   "Hit_at_3": 1,
+   "Hit_at_5": 1,
+   "MRR": 0.996,
+   "not_found": 0
+  },
+  "set_B_brands_below_0_9_hit_at_3": [],
+  "records": 1684,
+  "brands": 41
+ },
+ "run_2026-11-29_ui_sample": {
+  "method": "Headless Chrome on the real index.html. Sample: every 9th coded record of the 2401 (n=266). Query: brand picked in the brand box plus the code typed in the code box. Hit means the expected record name appears among the result cards. Developer-authored harness, synthetic queries, not real inverter screens.",
+  "before_fix": {
+   "n": 266,
+   "top1": 257,
+   "top3": 259,
+   "not_in_top3": 7,
+   "note": "all 7 misses were SMA 5-digit event codes (for example 10250): the code parser only read 2-4 digit numbers when a brand was known"
+  },
+  "after_fix": {
+   "n": 266,
+   "top1": 264,
+   "top3": 266,
+   "not_in_top3": 0
+  },
+  "free_text_without_brand_box": {
+   "n": 266,
+   "top1": 226,
+   "top3": 228,
+   "note": "query was the first word of the brand name plus the code. Misses are mostly brand families that share a first word (Deye and Deye US, Fimer, GoodWe hybrid), so this number is a harness limit, not a measured user result. Unchanged by the fix."
+  }
+ }
 }

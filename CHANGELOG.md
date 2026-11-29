@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.29 (2026-11-29, build r59)
+Review-only round: Axpert VM III 3 and SolarEdge 3 records N to A (match official manuals). REAL DEFECT FIXED in SolarEdge: codes 2xE and 2xF were merged. The manual has 2xE = AC voltage surge and 2xF = DC overvoltage (system normally eliminates it; turn OFF the inverter switch, check strings, re-commission). A wrong duplicate 2xE record (merged text, id 602, verification C) was REMOVED and logged; 2xF record rewritten from the manual. 2x1A and 2x1C category corrected to internal. MIN_RECORDS lowered 2402 to 2401 only because of this logged removal. Not V.
+- Verification column now: V 429, A 1587, T 138, C 11, B 33, N 203 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.28 (2026-11-29, build r58)
 Review-only round: 21 records N to A by text match with official manuals: Enphase IQ7A 5 (LED table), Solis 25-50K 4 (Table 9.1), KACO NX3 M2 4 (section 10.5), SMA STP TL-30 4 (event list), SRNE HESP 4 (fault table, codes 45, 52, 56, 57). No corrections. Not V.
 - Verification column now: V 429, A 1581, T 138, C 12, B 33, N 209 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -21,7 +21,7 @@ for (const f of faults) { if (!f.c) continue; const k = f.b + '|' + f.c + '|' + 
 for (const k in seen) { const [b, c, t] = k.split('|'); if (t === 'F' && seen[b + '|' + c + '|W']) pairs.add(b + '|' + c); }
 const noSrc = faults.filter(f => !src[f.b]).length;
 const noSteps = faults.filter(f => !f.s || !f.s.length).length;
-const MIN_RECORDS = 2402; // never allow the database to shrink silently
+const MIN_RECORDS = 2401; // never allow the database to shrink silently
 const res = { records: faults.length, brands: brands.size, brands_with_source: Object.keys(src).length, records_without_code: noCode, duplicate_brand_code_groups: dups.size, fault_warning_pairs: pairs.size, duplicate_list: [...dups], records_without_source: noSrc, records_without_steps: noSteps, min_records_guard: MIN_RECORDS };
 console.log(JSON.stringify(res));
 let bad = [];

@@ -52,3 +52,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r38 (09:05: 19 records N to A (Growatt, Sungrow official documents).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.
 
 - r39 (09:15: Fronius GEN24 added (7 records, 2184 total, 57 brands).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.
+
+- r40 (09:25: SMA Sunny Island added (110 records, 2294 total, 58 brands).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.

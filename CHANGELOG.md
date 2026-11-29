@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.53 (2026-11-29, build r83)
+- V promotion (record-by-record comparison with the official Hoymiles HMS-300/350/400/450/500-1T single-phase microinverter manual, section 6.1 Troubleshooting List): Hoymiles 21 of 21 (codes 121, 124, 125, 127, 129, 130, 141 to 149, 205, 207, 209, 213, 215, 216). Every code, name and handling step was read against the table; a word-coverage script found 0 words in the records that are absent from the manual page. Defects found: none. Not in the app because new records are frozen: manual code range 301-314 (device failure). The manual covers the HMS-xxx-1T family; other Hoymiles families were not compared. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 1246, A 1120, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.52 (2026-11-29, build r82)
 - V promotion (record-by-record comparison with the official REFUsol 20K-3T/25K-3T/33K-3T/50K-4T manual, alarm table, IDs 01 to 69): REFUsol 41 of 41. Every code, name, description and solution was read against the table; merged Solution cells (01-04, 06-07, 10-11, 15-24, 49-55, 65-70) were checked, and the 57-59 merged cell was checked on the rendered page image. Defect found and fixed: records 58 and 59 lacked the first sentence of the shared 57-59 Solution cell. Not in the app, because new records are frozen: manual IDs 25, 26, 27, 70, 71, 74 to 77 and 81 to 97 (logged here for later). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1225, A 1141, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

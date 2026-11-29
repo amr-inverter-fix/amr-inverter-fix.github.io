@@ -237,3 +237,9 @@ Buttons, links, inputs and selects without an accessible name: 0. Images without
 
 ## r82 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1225 A1141 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r83 printed report check (headless Chrome, CDP printToPDF)
+Search Hoymiles code 141, open the report from the result card, print to PDF: 2 A4 pages, header, reference number, date, brand, code and fault name present in the PDF text. Print dialog itself not exercised (window.print replaced in the test), emulated browser only.
+
+## r83 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1246 A1120 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

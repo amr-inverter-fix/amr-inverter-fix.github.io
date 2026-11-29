@@ -69,3 +69,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r28 (Livoltek 28 + Sineng 15 named faults, keyword fix)
 8 run, 8 passed, 0 failed: db_check OK (1925 records, 49 brands, same 1 duplicate group); db_build and db_verify 1925 compared, 0 mismatches; syntax check app.js; 28 and 15 records checked against the manual tables; page loads from SQLite (DBSRC=sqlite, 1925 faults); UI search test with 10 queries: before the keyword fix 3 wrong or extra results (SP-120K-BL insulation gave SRNE, Hyper 5kW EPS Short gave Hypontech 5, Livoltek BMS Lost extra card), after the fix all correct, the other 7 queries unchanged. Small sample, not a full regression. Not tested: real phone, real photo, real inverter.
+
+## r29 (2026-11-29)
+- db_check OK (1970 records, 50 brands), db_verify 0 mismatches. Headless Chrome UI: 6 Sigenergy queries correct, 4 control queries unchanged. No real-phone test.

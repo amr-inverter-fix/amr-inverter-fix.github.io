@@ -30,3 +30,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Honest gaps: no real-phone test; print dialog behavior on the owner's phone unverified; AI read daily limit hit during testing.
 
 - Process (19:07): owner approved the dev-branch workflow. Branches `dev` and `stable-r20` created, publish and merge rules in HANDOFF.md.
+
+- r29 (02:35): Sigenergy added from the official Alarm list (45 records, 1970 total, 50 brands). Brand keywords added and tested through the page UI. db_verify 0 mismatches. Not tested on a real phone.

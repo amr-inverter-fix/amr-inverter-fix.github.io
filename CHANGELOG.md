@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.0 (2026-11-29, build r30)
+- r30 data: new series "GoodWe hybrid ET / EH / ES / BT (app error codes)", 28 records from the official GoodWe Troubleshooting Guide V1.0 (2023-03-10), section 4.3: 23 numeric codes (00-31 as shown in the app; codes 09/17/29 are one record) plus 5 named faults without a code (data12.js). Not added: codes 05 and 14 (Auto test) because the guide gives no cause or steps ("N/A"), and the system/battery tables in section 5 (no error codes). Database rebuilt: 1998 records, 51 brands. Checked against the extracted table text, not page images.
+- r30 accuracy fix: brand keywords for the GoodWe hybrid series (GoodWe ET/EH/ES/BT/SBP, PV Master, SolarGo). Tested through the real page UI in headless Chrome (10 queries): "GoodWe ET 10", "GoodWe ES ground I failure", "GW10K-ET 09" return the new series. Known limit: "GoodWe ET error 13" shows both GoodWe families (an older DNS-series record first), since code 13 exists in both. Not tested on a real phone.
+
 ## Release 1.9 (2026-11-29, build r29)
 - r29 data: new brand Sigenergy (SigenStor), 45 codes from the official Sigenergy "Alarm list" PDF v04 (2024-11-18): inverter 1001-1027, battery 2001-2008, all-in-one 3001-3015 (not all), gateway 4001/4004 (data11.js). Not added: EV charger 5xxx, codes 3009/3010/4003 (text unclear in the extracted PDF). Database rebuilt: 1970 records, 50 brands. Marked "checked by hand" against the extracted table text, not against page images.
 - r29 accuracy fix: brand keywords for Sigenergy/SigenStor/mySigen. Tested through the real page UI in headless Chrome: 6 Sigenergy queries each returned the right record; 4 older-brand control queries unchanged. Not tested on a real phone.

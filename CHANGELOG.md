@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.28 (2026-11-29, build r58)
+Review-only round: 21 records N to A by text match with official manuals: Enphase IQ7A 5 (LED table), Solis 25-50K 4 (Table 9.1), KACO NX3 M2 4 (section 10.5), SMA STP TL-30 4 (event list), SRNE HESP 4 (fault table, codes 45, 52, 56, 57). No corrections. Not V.
+- Verification column now: V 429, A 1581, T 138, C 12, B 33, N 209 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.27 (2026-11-29, build r57)
 Review-only round: EPEVER IPower 5 LED/buzzer records N to A (match the official IPower manual LED table and troubleshooting chapter 7). No corrections. Not V.
 - Verification column now: V 429, A 1560, T 138, C 12, B 33, N 230 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

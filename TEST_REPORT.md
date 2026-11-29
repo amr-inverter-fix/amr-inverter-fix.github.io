@@ -75,3 +75,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r30 (2026-11-29)
 - db_check OK (1998 records, 51 brands), db_verify 0 mismatches. Headless Chrome UI (page loaded directly): 10 queries, new GoodWe series found; one query (ET 13) shows both GoodWe families. No real-phone test.
+
+## r31 (2026-11-29)
+- db_check OK (2035 records, 52 brands), db_verify 0 mismatches. Headless Chrome UI: 10 queries, Anern found; controls unchanged. No real-phone test.

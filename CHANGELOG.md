@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.1 (2026-11-29, build r31)
+- r31 data: new brand Anern (IP65 single-phase hybrid inverter), 37 records from the official anern.com user manual: 30 fault codes (01-99, section 5.5) and 7 named warnings (section 5.6) (data13.js). The manual gives only the event name and a one-line description per code, no repair steps, so each record says so instead of inventing steps. Database rebuilt: 2035 records, 52 brands. The 2000-fault milestone is passed; "all verified" is not (about 870 older records are still unchecked). Checked against the extracted table text, not page images.
+- r31 accuracy fix: brand keywords for Anern. Tested through the real page UI in headless Chrome (10 queries): 6 Anern queries return the Anern record; GoodWe, Axpert, Sigenergy, Deye controls unchanged. "AN-SCI02 07 overload" shows the warning card first and the fault card second. Not tested on a real phone.
+
 ## Release 2.0 (2026-11-29, build r30)
 - r30 data: new series "GoodWe hybrid ET / EH / ES / BT (app error codes)", 28 records from the official GoodWe Troubleshooting Guide V1.0 (2023-03-10), section 4.3: 23 numeric codes (00-31 as shown in the app; codes 09/17/29 are one record) plus 5 named faults without a code (data12.js). Not added: codes 05 and 14 (Auto test) because the guide gives no cause or steps ("N/A"), and the system/battery tables in section 5 (no error codes). Database rebuilt: 1998 records, 51 brands. Checked against the extracted table text, not page images.
 - r30 accuracy fix: brand keywords for the GoodWe hybrid series (GoodWe ET/EH/ES/BT/SBP, PV Master, SolarGo). Tested through the real page UI in headless Chrome (10 queries): "GoodWe ET 10", "GoodWe ES ground I failure", "GW10K-ET 09" return the new series. Known limit: "GoodWe ET error 13" shows both GoodWe families (an older DNS-series record first), since code 13 exists in both. Not tested on a real phone.

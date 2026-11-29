@@ -228,3 +228,9 @@ Widths 320, 360 and 412 px: page scrollWidth equals viewport width before and af
 
 ## r80 load speed measurement (headless Chrome, local server, CPU throttled 4x, 3 loads)
 DOMContentLoaded 146 to 222 ms, load event 146 to 295 ms. Measurement only, no code change in this round. Local server, not real network or a real phone.
+
+## r81 accessibility audit (headless Chrome, CDP, 190 focusable elements)
+Buttons, links, inputs and selects without an accessible name: 0. Images without alt attribute: 0. html lang=ar, dir=rtl. No code change needed. Automated name check only, not a screen reader test.
+
+## r81 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1184 A1182 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.39 (2026-11-29, build r69)
+Review-only round: FoxESS H1/AC1 G2 70 records A to V after a real record-by-record comparison against the official FoxESS H1-AC1-G2 manual v1.6 (file supplied through the parent). Method: script check that each record name and each manual step line occurs word for word in the manual text (70 of 70 names, all step lines; the name Bat Relay Short Circuit is wrapped across table lines in the manual), then a manual look at the table layout (description above the name, remedy bullets beside it). No duplicate names. The category label (battery, grid, internal and so on) is the app own grouping, not printed in the manual. The app-added line Qualified technician only is not manual text. V here means checked record by record against the official manual (as defined in the app). It is NOT a device test and was not tested on a real inverter.
+- Verification column now: V 499, A 1867, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.38 (2026-11-29, build r68)
 Review-only round: Axpert VM III 10 records C to A (Fault 01, 02, 03, 04, 07 and Warning 01, 02, 03, 04, 07) and SolarEdge 2xE C to A, compared with the manuals already used (Voltronic Axpert VM III 4K/6K TWIN manual v1.1, Fault Reference Code and Warning Indicator tables; SolarEdge error codes guide v1.3). The C mark (same code with two texts) came from an old automatic pass; the code and name text in the manual is single and matches. Fixes: Axpert fault 01, 02, 03, 07 steps now carry the remedy from the manual Trouble Shooting table instead of a placeholder line; SolarEdge 2xE name no longer ends with the half sentence If the fault persists. The Axpert warnings have no remedy in the manual tables (description and beep only). Not V.
 - Verification column now: V 429, A 1937, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

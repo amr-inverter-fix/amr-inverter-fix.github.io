@@ -222,3 +222,9 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r79 mobile layout check (headless Chrome, CDP emulation)
 Widths 320, 360 and 412 px: page scrollWidth equals viewport width before and after a search, and no element extends past the right edge. Result: no horizontal overflow at any width. Emulated viewport only, not a real phone.
+
+## r80 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1133 A1233 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r80 load speed measurement (headless Chrome, local server, CPU throttled 4x, 3 loads)
+DOMContentLoaded 146 to 222 ms, load event 146 to 295 ms. Measurement only, no code change in this round. Local server, not real network or a real phone.

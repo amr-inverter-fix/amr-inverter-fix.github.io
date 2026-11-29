@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.50 (2026-11-29, build r80)
+- V promotion (record-by-record comparison with the official Delta RPI-M15A/M20A manual, section 7, Tables 7-1 error, 7-2 warning, 7-3 fault): Delta 43 of 43. The manual lists names only, no numeric codes, so the code field is empty. All 43 names match the manual tables; every step was compared with the Action column by a word-coverage script and by hand. Defects found: the closing line 'If it persists, contact Delta service.' was not in the manual and is now labelled 'Added note (not from the manual)'; the NTC1-4 and Temperature Low records now carry the component references from the manual (RTM1, RTB1, RTG1, RTH1). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 1133, A 1233, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.49 (2026-11-29, build r79)
 - V promotion (record-by-record comparison with the official StecaGrid 20000/23000 3ph manual, section 7.5 List of Fault Messages): Steca 54 of 54. The manual table is a three-column layout (name, description, action) that the text extraction interleaves, so the check was done by hand for all 54 records (code, name, description and action read against the block of each code); a word-coverage script was used only as a screen and was not relied on. Defects found: none. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1090, A 1276, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

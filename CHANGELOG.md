@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.13 (2026-11-29, build r43)
+Verified-share round: 116 N records moved to A by reading full official PDFs (EPEVER UPower-Hi 30, SRNE HESP 53, Steca StecaGrid 33). Code and name found in the official table.
+- Verification column now: V 429, A 1256, T 138, C 12, B 33, N 534 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.12 (2026-11-29, build r42)
 - r42 data: new series SMA Sunny Boy US (3.0-US to 7.7-US), 59 events with corrective measures (data21.js) from the official SMA manual SBx1SPUS40, Event messages table (manuals.sma.de); the whole table was readable, informational events without corrective measures are not included. Marked A (text from the official page). Brand count reaches 60 (target). Keywords for Sunny Boy US models added; tested through the real page UI (7 queries). Known limits: a query such as 'Sunny Boy 5.0-US 3501' shows both the older SMA record and the new series record; the plain query 'Sunny Boy 3.0 error' finds nothing (no keyword for it).
 - Verification column now: V 429, A 1140, T 138, C 12, B 33, N 650 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

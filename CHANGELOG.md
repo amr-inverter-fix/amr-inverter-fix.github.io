@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.8 (2026-11-29, build r38)
+- r38 verification: 19 records moved from N to A: Growatt TL/MTL troubleshooting document (18 of 18: named faults match numbered headings, error codes 100-122 match their sections) and Sungrow SG2-8K G2 Premium error list (code 201, bus voltage too low). Text match, not a device test.
+- Verification column now: V 429, A 915, T 138, C 12, B 33, N 650 (total 2177). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.7 (2026-11-29, build r37)
 - r37 verification: 144 records moved from N to A: SolarEdge (115 of 118; code and description found in the same row of the official SolarEdge error-code table) and Delta RPI-M15A/M20A (29 of 43; fault name found as a table cell in the official manual). 3 SolarEdge and 14 Delta records did not match and stay N.
 - Verification column now: V 429, A 896, T 138, C 12, B 33, N 669 (total 2177). This is a text match against the official page, not a device test. Not tested on a real phone.

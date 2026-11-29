@@ -39,4 +39,5 @@ Object.assign(window.VER,{"mi4xhj":"A","wh6vc2":"A","pjj7sz":"A","rxmkpd":"A","s
 Object.assign(window.VER,{"1rhijxy":"A","1euyl6a":"A"});
 Object.assign(window.VER,{"17qi181":"A","1frt5wm":"A","1pleu74":"A","x2gkxe":"A","1t8pgjm":"A","16k1sha":"A","5d5x4s":"A","f37mng":"A","1rclav1":"A","95a3pr":"A","mprvty":"A","1qgnozh":"A","prfmja":"A","1k4ij5r":"A","12v71rm":"A","1268rs3":"A","r9h4in":"A","y20jx5":"A","14vy2ae":"A","9076mp":"A","wtboeg":"A","oi6re3":"A","snv278":"A","1ievm3d":"A","ok67ux":"A","1339a89":"A","1t1lfne":"A"});
 Object.assign(window.VER,{"i394cm":"A","6fi6vc":"A","7zl1rn":"A","1dcftxs":"A","5k94v6":"A"});
+Object.assign(window.VER,{"1hzap8x":"A","wkbk8g":"A"});
 window.VERH=function(s){var x=5381;for(var i=0;i<s.length;i++)x=((x*33)^s.charCodeAt(i))>>>0;return x.toString(36)};

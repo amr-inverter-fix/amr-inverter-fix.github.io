@@ -106,3 +106,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r65 (12:44: r65 Sol-Ark 33 B to A): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r66 (12:50: r66 Huawei 47 T to A from official support site, 13 names, 38 steps from the page): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r67 (12:57: r67 SOFAR 59 T to A, ID73/74 swap fixed, ID07 and ID82 remedies fixed): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

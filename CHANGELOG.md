@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.19 (2026-11-29, build r49)
+Review round (no new records): Deye SUN-5/12K-SG04LP3 25 N records compared with the official manual PDF (read in full): code and name found in the fault table. No corrections needed. The 25 moved N to A (text match, not V).
+- Verification column now: V 429, A 1486, T 138, C 12, B 33, N 304 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.18 (2026-11-29, build r48)
 Review round (no new records): REFUsol 20K-50K 22 N records compared with the official user manual PDF (read in full): code and identifier checked in the alarm table, descriptions in the app are short paraphrases of the official ones. No corrections needed. The 22 moved N to A (text match, not V).
 - Verification column now: V 429, A 1461, T 138, C 12, B 33, N 329 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

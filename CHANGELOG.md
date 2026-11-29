@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.7 (2026-11-29, build r37)
+- r37 verification: 144 records moved from N to A: SolarEdge (115 of 118; code and description found in the same row of the official SolarEdge error-code table) and Delta RPI-M15A/M20A (29 of 43; fault name found as a table cell in the official manual). 3 SolarEdge and 14 Delta records did not match and stay N.
+- Verification column now: V 429, A 896, T 138, C 12, B 33, N 669 (total 2177). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.6 (2026-11-29, build r36)
 - r36 verification: 57 records moved from "not yet checked" (N) to "found in an official file by automatic check" (A): Victron VE.Bus error codes (23 of 25, code and name found on the official Victron page), SMA (21 of 26, code and name found in the official SMA manual page) and KOSTAL (all 12, code and name found in the official event list PDF). 6 records did not match and stay N (Victron 30 and 31, SMA 3601, 3701, 6001-6438, 6501-6511). This is a text match on code and name, not a device test. Not-yet-checked is now 813 (was 870); verified V+A is 1181 of 2177. dev-data.json verification counts were stale (V 142) and are corrected to the database values.
 - r36 UI test (headless Chrome, 5 queries): Kostal 5023 shows the 🔎 status, Victron 30 still shows ❔. Not tested on a real phone.

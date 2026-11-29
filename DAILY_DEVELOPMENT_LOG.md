@@ -76,3 +76,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r50 (10:12: r50 Afore review, 16 N to A, A33 range fixed): x N now 288. db_verify 0 mismatches. Not tested on a real phone.
 
 - r51 (10:22: r51 CPS review, 15 N to A): x N now 273. db_verify 0 mismatches. Not tested on a real phone.
+
+- r52 (10:30: r52 Delta review, 14 N to A): x N now 259. db_verify 0 mismatches. Not tested on a real phone.

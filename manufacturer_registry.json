@@ -209,8 +209,8 @@
   {
    "brand_key": "fronius",
    "name": "Fronius (Symo / Primo / Eco, SnapINverter)",
-   "document": "Fronius Symo Operating Instructions, doc no. 42,0410,2028, status codes (classes 1 to 6). GEN24/Tauro use different lists",
-   "url": "https://www.fronius.com/en/~/downloads/Solar%20Energy/Operating%20Instructions/42,0410,2028.pdf",
+   "document": "Fronius Symo / Eco e-Manual 4204101909, status codes. GEN24/Tauro use different lists",
+   "url": "https://manuals.fronius.com/html/4204101909/en.html",
    "host": "www.fronius.com",
    "http_status": 200,
    "source_class": "official_domain",

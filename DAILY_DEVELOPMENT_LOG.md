@@ -60,3 +60,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r42 (09:42: SMA Sunny Boy US added (59 records, 2402 total, 60 brands).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.
 
 - r43 (09:15: 116 N to A from full official PDFs (EPEVER UP-Hi, SRNE, Steca).): x N now 534. db_verify 0 mismatches. Not tested on a real phone.
+
+- r44 (09:23: Fronius review: 89 N to A, 10 names fixed, 457 corrected, source URL corrected.): x N now 445. db_verify 0 mismatches. Not tested on a real phone.

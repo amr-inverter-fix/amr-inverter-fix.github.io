@@ -136,3 +136,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r81 (01:32: r81 INVT V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r82 (01:42: r82 REFUsol V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r83 (01:52: r83 Hoymiles V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -124,3 +124,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r75 (00:34: r75 V review Kostal, SolarEdge, Studer): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r76 (00:50: r76 V review ABB): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r77 (00:58: r77 offline fix, review findings): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

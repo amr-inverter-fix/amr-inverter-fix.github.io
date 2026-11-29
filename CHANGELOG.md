@@ -2,6 +2,11 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.47 (2026-11-29, build r77)
+- Offline improvement (tested): verif.js was missing from the service worker precache list (index loads it through dbload.js before the worker controls the page, so it was not cached either). Added it. Test in headless Chrome over the real site files: cache list before had 11 files without verif.js, after has verif.js; going offline and reloading shows the app with 2398 verification entries loaded and 136 brand options. No real-phone test.
+- Review: no V promotion this round. Findings: SRNE manual lists only code, name and a short description, so most of the 57 SRNE steps are not from the manual (logged). Fronius needs the class 3-12 status pages, only class 1 is available locally.
+- Verification column now: V 979, A 1387, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.46 (2026-11-29, build r76)
 - V promotion (record-by-record comparison with the official ABB UNO-DM manual, chapter 8 Alarm Messages): ABB 79 of 80. Method: script finds the manual block of each code and measures how much of each name and fix step is in that block (all 79 at 85 percent or more, or read by hand); 9 flagged records and a random 10 of the rest were read by hand against the manual. W005 stays A (see REVIEW_DEFECT_LOG.md). Note: 'Switch the inverter off (AC and DC) and back on' adds the words (AC and DC) to the manual's 'switched off and back on'. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 979, A 1387, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -234,3 +234,6 @@ Buttons, links, inputs and selects without an accessible name: 0. Images without
 
 ## r81 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1184 A1182 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r82 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1225 A1141 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

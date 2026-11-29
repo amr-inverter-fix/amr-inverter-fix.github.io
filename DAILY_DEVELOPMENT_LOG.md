@@ -92,3 +92,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r58 (11:06: r58 Enphase/Solis/KACO/SMA/SRNE review, 21 N to A): x N now 209. db_verify 0 mismatches. Not tested on a real phone.
 
 - r59 (11:12: r59 Axpert+SolarEdge review, 2xE duplicate removed (logged), 2xF fixed, MIN_RECORDS 2401): x N now 203. db_verify 0 mismatches. Not tested on a real phone.
+
+- r60 (11:20: r60 FoxESS/SolaX/Megarevo/Growatt SPH review from supplied manual text, 164 N to A, Megarevo 42 name fixed): x N now 39. db_verify 0 mismatches. Not tested on a real phone.

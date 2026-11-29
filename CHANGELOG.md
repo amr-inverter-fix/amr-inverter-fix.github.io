@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.11 (2026-11-29, build r41)
+- r41 data: new series SMA Sunny Tripower CORE1-US, 49 events with corrective measures (data20.js) from the official SMA manual STPxx-US-41, Event messages table (manuals.sma.de); the whole table was readable, informational events without corrective measures are not included. Marked A (text from the official page). Keywords for CORE1 / STP 50-40 added; tested through the real page UI (6 queries). Known limit: a query like 'SMA Core1 3501' shows both the older SMA record and the CORE1 record.
+- Verification column now: V 429, A 1081, T 138, C 12, B 33, N 650 (total 2343). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.10 (2026-11-29, build r40)
 - r40 data: new series SMA Sunny Island, 110 event messages with corrective measures (data19.js) from the official SMA Sunny Island manual SI-12, Event Messages table (manuals.sma.de). Only rows with corrective measures that were fully readable are included (the first part of the table; the rest was beyond the reader limit). Marked A (text from the official page). Keywords for Sunny Island added; tested through the real page UI (6 queries): Sunny Island 6612, 7101, 1405 return the right records; SMA 3501 and Fronius GEN24 controls unchanged.
 - Verification column now: V 429, A 1032, T 138, C 12, B 33, N 650 (total 2294). This is a text match against the official page, not a device test. Not tested on a real phone.

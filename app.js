@@ -106,7 +106,7 @@ function stepAr(t){if(!t)return '';if(window.STEPAR&&window.STEPAR[t])return win
   var R=window.STEPAR_RULES||[];
   for(var i=0;i<R.length;i++){var m=t.match(R[i][0]);if(m){try{return R[i][1](m)}catch(e){}}}
   return ''}
-var VRF={V:['✅','متراجع يدويًا على الدليل الرسمي'],A:['🔎','نصه لقيناه في ملف رسمي (فحص آلي، مش اختبار على جهاز)'],T:['⚠️','من نسخة طرف تالت، والرسمي لسه مش متأكد'],C:['⚖️','نفس الكود له نصين مختلفين، راجع الدليل'],B:['⚠️','رابط الدليل ميت، والخطوات من نسخة قديمة'],N:['❔','لسه ما اتراجعتش على الدليل']};
+var VRF={V:['✅','متراجع يدويًا على الدليل الرسمي'],A:['🔎','نصه لقيناه في ملف رسمي'],T:['⚠️','من نسخة طرف تالت، والرسمي لسه مش متأكد'],C:['⚖️','نفس الكود له نصين مختلفين، راجع الدليل'],B:['⚠️','رابط الدليل ميت، والخطوات من نسخة قديمة'],N:['❔','لسه ما اتراجعتش على الدليل']};
 function vstate(f){try{return (window.VER&&window.VER[window.VERH(f.b+'|'+f.c+'|'+f.n)])||'N'}catch(e){return 'N'}}
 function card(f,why){
   var s=SRC[f.b],sv=SEV[f.k]||'m',isf=favs().indexOf(fkey(f))>=0;

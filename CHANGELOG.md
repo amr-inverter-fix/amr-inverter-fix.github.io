@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.17 (2026-11-29, build r47)
+Review round (no new records): Schneider Conext SW 30 N records compared with the official Owner's Guide PDF (read in full): code, name, thresholds, escalation rules and remedies checked against the fault table. No corrections needed. The 30 moved N to A (text match plus detail check on sampled rows F1, F2, F44, F47 to F49, F57, F59, F63, F69, F79, F86, F88 to F90, W92, W93; not V).
+- Verification column now: V 429, A 1439, T 138, C 12, B 33, N 351 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.16 (2026-11-29, build r46)
 Review round (no new records): MUST PV1800 PRO 43 N records compared with the official manual PDF (scanned text, read by OCR, 32 pages). Names of 07, 57, 58 corrected: the fault reference table lists 57 as Inverter control current sensor error and 58 as Inverter output voltage is too low, the troubleshooting table lists them as internal components failed and output abnormal. The 43 moved N to A (text match, not V). Remedy text was compared only for the codes shown in the troubleshooting table.
 - Verification column now: V 429, A 1409, T 138, C 12, B 33, N 381 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

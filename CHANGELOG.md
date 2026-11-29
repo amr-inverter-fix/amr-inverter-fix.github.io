@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.36 (2026-11-29, build r66)
+Review-only round: Huawei SUN2000 47 of 67 records T to A, compared with the official Huawei support site Inverter Alarm Reference (EDOC1100345192, one page per alarm, page update dates 2026-01). The old source was a third-party copy of Issue 01 (2023-12-13); the source entry now points to the official site. 13 names changed to the official wording (for example 2093 Abnormal DC switch is DC Switch Status Abnormal, 2099 to 2101 Local Access Certificate is App Communication Certificate). 38 records had only a placeholder step; their steps now come from the official page (cause plus suggestions, capped at 8 lines). 20 records stay T: 14 (2004, 2005, 2032, 2036, 2038, 2040, 2061, 2077, 2088, 2089, 2104 to 2107) were only found in a different Huawei document (Smart Power Control System Alarm Reference), and 6 (2003, 2021, 2063, 2067, 2068, 2103) were only found in non-English editions. Not V.
+- Verification column now: V 429, A 1867, T 91, C 11, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.35 (2026-11-29, build r65)
 Review-only round: Sol-Ark 12K 33 records B to A, compared one by one (code, name, cause and remedy) with the Sol-Ark 12K Indoor Legacy manual (September 21, 2020), Error Codes table pages 36-37, fetched directly from sol-ark.com. All 33 match. This is the legacy 12K model; newer Sol-Ark models may differ. Not V.
 - Verification column now: V 429, A 1820, T 138, C 11, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

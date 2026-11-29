@@ -81,3 +81,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r32 (2026-11-29)
 - db_check OK (2060 records, 53 brands), db_verify 0 mismatches. Headless Chrome UI: 10 queries, Tigo found; controls unchanged. No real-phone test.
+
+## r33 (2026-11-29)
+- db_check OK (2097 records, 54 brands), db_verify 0 mismatches. Headless Chrome UI: 8 queries, SAJ found; 'SAJ no grid error' 0 cards before alias fix, 2 after; controls unchanged. No real-phone test.

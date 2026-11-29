@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.3 (2026-11-29, build r33)
+- r33 data: new brand SAJ (Sununo Plus 1-6K), 37 error codes from the official SAJ user manual V6.02, Chapter 7 Table 7.1 (manual pages 42-44) (data15.js). Steps come from the matching row of Table 7.2 where it has one; for codes without a row the record says the manual gives no specific steps. The table text was garbled by the PDF extraction for some rows (codes 51-86), so those names follow the readable part of each row. Database rebuilt: 2097 records, 54 brands. Not page-image checked.
+- r33 accuracy fix: brand keywords for SAJ plus full-word aliases ("No Grid Error" for "No Grid Err"). Before the alias fix, "SAJ no grid error" returned no match; after: 2 cards (master and slave). 8 queries through the real page UI in headless Chrome, Tigo and Deye controls unchanged. Not tested on a real phone.
+
 ## Release 2.2 (2026-11-29, build r32)
 - r32 data: new brand Tigo (EI Inverter, US), 25 records from the official Tigo Help Center article "EI Inverter (US) - Fault and Warning Codes" (data14.js): 22 numeric codes (201-207, 302-304, 401-420, 607; codes 404, 405 and 607 are used by both a warning and a fault, so each is one record) and 3 named faults whose code is missing in the article. Database rebuilt: 2060 records, 53 brands. Checked against the extracted article text. The article's attached code spreadsheet was not read.
 - r32 accuracy fix: brand keywords for Tigo. Tested through the real page UI in headless Chrome (10 queries): 6 Tigo queries return the Tigo record; Anern, GoodWe, Sigenergy, Deye controls unchanged. Not tested on a real phone.

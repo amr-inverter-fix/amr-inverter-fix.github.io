@@ -126,3 +126,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r76 (00:50: r76 V review ABB): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r77 (00:58: r77 offline fix, review findings): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r78 (01:05: r78 SRNE rewrite and V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

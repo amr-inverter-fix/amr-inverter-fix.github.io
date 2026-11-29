@@ -1,4 +1,4 @@
-# Handoff for the daily development agent (updated 2026-11-28, Release 2.3, build r51)
+# Handoff for the daily development agent (updated 2026-11-28, Release 2.3, build r52)
 
 Live site: https://amr-inverter-fix.github.io/ . Repo: amr-inverter-fix/amr-inverter-fix.github.io . Dashboard: /dev.html . Worker (image reading): https://inverter-vision.amr-abdelhamid-engineer.workers.dev (owner's Cloudflare account; the key lives only in the Worker settings and the vault, never print it).
 

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.22 (2026-11-29, build r52)
+Review-only round: Delta RPI 14 records N to A (names, causes and actions found in the official Delta RPI M15A-M20A manual, Tables 7-1 and 7-2). Delta records have no numeric code, the manual lists messages by name only. No corrections. Not V.
+- Verification column now: V 429, A 1531, T 138, C 12, B 33, N 259 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.21 (2026-11-29, build r51)
 Review-only round: CPS 15 records N to A (text match of alarm/protection names, definitions and causes with the official CPS 36kW manual, Table 7-2, pp.83-89). No corrections. Not V.
 - Verification column now: V 429, A 1517, T 138, C 12, B 33, N 273 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

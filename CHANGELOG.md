@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.31 (2026-11-29, build r61)
+Review-only round: Hoymiles 130 Offline and 209 No input (PV-1) N to A, text match against official HMS-300-500-1T manual (fetched directly, troubleshooting alarm table). GoodWe DT/SDT manual fetched; its 2 N records (No display, Wi-Fi module fails to connect) are symptoms with no listed failure state and stay N. Not V.
+- Verification column now: V 429, A 1753, T 138, C 11, B 33, N 37 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.30 (2026-11-29, build r60)
 Review-only round: 164 records N to A (code and name text match) using full official-manual text archives supplied through the parent (not fetched by this agent; the browser cannot reach those hosts): FoxESS H1/AC1 G2 70 (section 9.1; all 70 names and all manual steps found), SolaX X3-PRO G2 38 (12.2 tables 12-1 and 12-2), Megarevo R12-R16KLNA-P6 41 (section 11 table), Growatt SPH 3000-6000TL-HU 15 (section 8.1, two-column layout checked by hand pairing). One correction: Megarevo code 42 Gfci fault name said residual current device fault, the manual says only that the inverter may be damaged; name fixed. Some steps in these records add general safety advice that is not manual text (for example shock-risk lines); this is checked in the later detail round. Not V.
 - Verification column now: V 429, A 1751, T 138, C 11, B 33, N 39 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

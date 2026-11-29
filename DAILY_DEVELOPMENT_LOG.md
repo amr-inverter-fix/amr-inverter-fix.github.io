@@ -32,3 +32,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Process (19:07): owner approved the dev-branch workflow. Branches `dev` and `stable-r20` created, publish and merge rules in HANDOFF.md.
 
 - r29 (02:35): Sigenergy added from the official Alarm list (45 records, 1970 total, 50 brands). Brand keywords added and tested through the page UI. db_verify 0 mismatches. Not tested on a real phone.
+
+- r30 (03:40): GoodWe hybrid ET/ES app codes added from the official Troubleshooting Guide (28 records, 1998 total, 51 brands). Keywords added and tested via page UI. db_verify 0 mismatches. Not tested on a real phone.

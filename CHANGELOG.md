@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.15 (2026-11-29, build r45)
+Review round (no new records): Steca StecaGrid 21 N records compared with the official manual PDF (read in full). Code 0A0174 was corrupted by a PDF extraction error (name 4,667 characters of unrelated manual text, step 1,901 characters); rewritten to the official 'P15V aux. supply PS: P15V supply voltage at the power section is too low.' / 'Please contact Service.'. All 21 moved N to A (text match, not V).
+- Verification column now: V 429, A 1366, T 138, C 12, B 33, N 424 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.14 (2026-11-29, build r44)
 Review round (no new records): Fronius 89 N records compared with the official e-Manual 4204101909. 10 names corrected to the official wording, code 457 was described wrongly (official: Grid voltage relay fault) and is fixed including its step, source link corrected (the cited PDF has no code table). The 89 moved N to A (text match, not V). Details beyond code, name and remedy were not compared.
 - Verification column now: V 429, A 1345, T 138, C 12, B 33, N 445 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -64,3 +64,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r44 (09:23: Fronius review: 89 N to A, 10 names fixed, 457 corrected, source URL corrected.): x N now 445. db_verify 0 mismatches. Not tested on a real phone.
 
 - r45 (09:29: Steca review: 21 N to A, corrupted record 0A0174 repaired.): x N now 424. db_verify 0 mismatches. Not tested on a real phone.
+
+- r46 (09:41: MUST review: 43 N to A, names of 07/57/58 corrected.): x N now 381. db_verify 0 mismatches. Not tested on a real phone.

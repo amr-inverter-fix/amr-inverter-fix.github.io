@@ -116,3 +116,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r70 (20:00: r70 SolaX G2 38 A to V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r71 (20:50: r71 Megarevo 41 steps rewritten to the manual, A to V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r72 (21:10: r72 scope lines for 14 Huawei PCS records and 12 old SolaX X3 records): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

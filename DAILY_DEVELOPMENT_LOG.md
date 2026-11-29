@@ -96,3 +96,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r60 (11:20: r60 FoxESS/SolaX/Megarevo/Growatt SPH review from supplied manual text, 164 N to A, Megarevo 42 name fixed): x N now 39. db_verify 0 mismatches. Not tested on a real phone.
 
 - r61 (11:25: r61 Hoymiles 2 N to A; GoodWe 2 stay N): x N now 37. db_verify 0 mismatches. Not tested on a real phone.
+
+- r62 (11:35: r62 Felicity 27 N to A from page images, 4 text fixes): x N now 10. db_verify 0 mismatches. Not tested on a real phone.

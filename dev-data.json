@@ -1,6 +1,6 @@
 {
  "version": "Release 2.3",
- "build": "2026-11-29-r61",
+ "build": "2026-11-29-r62",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
  "tests_run": 32,
@@ -13,7 +13,7 @@
   "1 possible real duplicate: SolarEdge 2xE (two different texts); 237 records without code are named faults, not a defect",
   "Verification statuses (Phase 3) not started",
   "Daily AI read limit is 150 (temporary, restore to 30 when the owner says)",
-  "37 records not yet checked against their official document (fresh automatic check planned)"
+  "10 records not yet checked against their official document (fresh automatic check planned)"
  ],
  "improvements_done": [
   "Camera/gallery flow inside the Capture tab",
@@ -39,11 +39,11 @@
   "brands": 60,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-29 (r61)",
+  "source": "db_check.js on 2026-11-29 (r62)",
   "fault_warning_pairs": 5
  },
  "next": [
-  "Fresh automatic check of all brands against their official PDFs to shrink the 37 not-yet-checked",
+  "Fresh automatic check of all brands against their official PDFs to shrink the 10 not-yet-checked",
   "Verification statuses per record (Phase 3)",
   "Official-manual check of fault 39 on Axpert",
   "Re-run the 18-photo regression after any Worker change"
@@ -76,12 +76,12 @@
  ],
  "verification": {
   "V": 429,
-  "A": 1753,
+  "A": 1780,
   "T": 138,
   "C": 12,
   "B": 33,
-  "N": 37,
-  "checked_by_text": 2182,
-  "source": "inverterfix.db verification column, counted 2026-11-29 (r61)"
+  "N": 10,
+  "checked_by_text": 2209,
+  "source": "inverterfix.db verification column, counted 2026-11-29 (r62)"
  }
 }

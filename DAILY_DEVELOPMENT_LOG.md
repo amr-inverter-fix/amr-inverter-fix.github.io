@@ -68,3 +68,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r46 (09:41: MUST review: 43 N to A, names of 07/57/58 corrected.): x N now 381. db_verify 0 mismatches. Not tested on a real phone.
 
 - r47 (09:47: Schneider review: 30 N to A.): x N now 351. db_verify 0 mismatches. Not tested on a real phone.
+
+- r48 (09:53: REFUsol review: 22 N to A.): x N now 329. db_verify 0 mismatches. Not tested on a real phone.

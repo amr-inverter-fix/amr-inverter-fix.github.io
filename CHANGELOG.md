@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.18 (2026-11-29, build r48)
+Review round (no new records): REFUsol 20K-50K 22 N records compared with the official user manual PDF (read in full): code and identifier checked in the alarm table, descriptions in the app are short paraphrases of the official ones. No corrections needed. The 22 moved N to A (text match, not V).
+- Verification column now: V 429, A 1461, T 138, C 12, B 33, N 329 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.17 (2026-11-29, build r47)
 Review round (no new records): Schneider Conext SW 30 N records compared with the official Owner's Guide PDF (read in full): code, name, thresholds, escalation rules and remedies checked against the fault table. No corrections needed. The 30 moved N to A (text match plus detail check on sampled rows F1, F2, F44, F47 to F49, F57, F59, F63, F69, F79, F86, F88 to F90, W92, W93; not V).
 - Verification column now: V 429, A 1439, T 138, C 12, B 33, N 351 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

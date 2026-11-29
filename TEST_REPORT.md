@@ -216,3 +216,9 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r78 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1036 A1330 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r79 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1090 A1276 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r79 mobile layout check (headless Chrome, CDP emulation)
+Widths 320, 360 and 412 px: page scrollWidth equals viewport width before and after a search, and no element extends past the right edge. Result: no horizontal overflow at any width. Emulated viewport only, not a real phone.

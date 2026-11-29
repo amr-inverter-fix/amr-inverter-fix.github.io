@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.46 (2026-11-29, build r76)
+- V promotion (record-by-record comparison with the official ABB UNO-DM manual, chapter 8 Alarm Messages): ABB 79 of 80. Method: script finds the manual block of each code and measures how much of each name and fix step is in that block (all 79 at 85 percent or more, or read by hand); 9 flagged records and a random 10 of the rest were read by hand against the manual. W005 stays A (see REVIEW_DEFECT_LOG.md). Note: 'Switch the inverter off (AC and DC) and back on' adds the words (AC and DC) to the manual's 'switched off and back on'. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 979, A 1387, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.45 (2026-11-29, build r75)
 - Review quality system added (REVIEW_QUALITY_SYSTEM.md, REVIEW_DEFECT_LOG.md): per-record checklist, acceptance criteria, sampling, defect log.
 - V promotion by record-by-record comparison with the official manuals (code, name, fix text; each record checked against the row of its own code by script, odd lines by hand): Kostal 129 (event list G1/G2; one defect fixed in 5055: a table footnote mark was glued into a step), SolarEdge 117 (2 records, 2x1A and 2x1C, stay A: the manual gives no name for them), Studer 34 of 66 (the other 32 stay A: manual table breaks across pages, not yet hand-checked). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.

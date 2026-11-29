@@ -165,3 +165,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r60 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V429 A1751 T138 C11 B33 N39. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r61 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V429 A1753 T138 C11 B33 N37. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

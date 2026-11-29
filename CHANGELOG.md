@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.48 (2026-11-29, build r78)
+- SRNE 57 records rewritten to the official HESP 16-20kW manual (7.1 Fault Codes: name, description, affects output; 7.2 Troubleshooting: cause and remedy for 11 codes) and promoted A to V (record-by-record comparison; every manual-labelled line checked word by word against the manual text). The manual has no fix steps for the other 46 codes, so those records now show the manual description plus the manual's general text; the earlier advice is kept only as lines labelled 'Added note (not from the manual)'. Decision to use this approach: parent relay 01:00 (user standing instruction 'do the right thing, do not ask me' for design details). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 1036, A 1330, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.47 (2026-11-29, build r77)
 - Offline improvement (tested): verif.js was missing from the service worker precache list (index loads it through dbload.js before the worker controls the page, so it was not cached either). Added it. Test in headless Chrome over the real site files: cache list before had 11 files without verif.js, after has verif.js; going offline and reloading shows the app with 2398 verification entries loaded and 136 brand options. No real-phone test.
 - Review: no V promotion this round. Findings: SRNE manual lists only code, name and a short description, so most of the 57 SRNE steps are not from the manual (logged). Fronius needs the class 3-12 status pages, only class 1 is available locally.

@@ -104,3 +104,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r64 (11:38: r64 Victron 2 N to A): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r65 (12:44: r65 Sol-Ark 33 B to A): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r66 (12:50: r66 Huawei 47 T to A from official support site, 13 names, 38 steps from the page): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.34 (2026-11-29, build r64)
+Review-only round: Victron VE.Bus 30 and 31 Ghost errors N to A, text match with the official VE.Bus error codes page (heading Error 30 and 31 - Ghost errors, same description and remedy). Not V. Remaining N 3: GoodWe 2 and APsystems 1, kept N because the manuals list no failure state.
+- Verification column now: V 429, A 1787, T 138, C 11, B 33, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.33 (2026-11-29, build r63)
 Review-only round: Growatt XH 3 (Warning 204, 207, 404) and INVT XG100-150KTR-PRO 2 (alarm ranges 01-01 to 01-10 fan speed low, 03-01 to 03-20 string current) N to A, text match against the official manuals fetched directly (Growatt XH troubleshooting table, INVT Table 7-2). Not V.
 - Verification column now: V 429, A 1785, T 138, C 11, B 33, N 5 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

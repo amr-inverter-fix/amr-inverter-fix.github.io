@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.27 (2026-11-29, build r57)
+Review-only round: EPEVER IPower 5 LED/buzzer records N to A (match the official IPower manual LED table and troubleshooting chapter 7). No corrections. Not V.
+- Verification column now: V 429, A 1560, T 138, C 12, B 33, N 230 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.26 (2026-11-29, build r56)
 Review-only round: APsystems DS3 4 LED-state records N to A (match manual sections 6.1.2 and 6.1.3). The 5th record (Startup: no ten green blinks) stays N: the manual only states that ten blinks mean a good startup and lists no failure state. Not V.
 - Verification column now: V 429, A 1555, T 138, C 12, B 33, N 235 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -50,3 +50,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r37 (09:00: 144 records N to A (SolarEdge, Delta official documents, code+name text match).): x N now 669. db_verify 0 mismatches. Not tested on a real phone.
 
 - r38 (09:05: 19 records N to A (Growatt, Sungrow official documents).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.
+
+- r39 (09:15: Fronius GEN24 added (7 records, 2184 total, 57 brands).): x N now 650. db_verify 0 mismatches. Not tested on a real phone.

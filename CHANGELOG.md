@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.9 (2026-11-29, build r39)
+- r39 data: new series Fronius Primo GEN24 / Symo GEN24, 7 state codes (1001, 1024, 1030, 1036, 1112, 1175, 1196) with reasons and solutions from the official Fronius GEN24 state-code support page (data18.js). Marked A (text copied from the official page). Keywords for GEN24 added; tested through the real page UI (6 queries): GEN24 queries return the GEN24 records, Fronius Symo 102 and 107 still return the SnapINverter records. The page's Solar.web group 994-999 has no description and is not included.
+- Verification column now: V 429, A 922, T 138, C 12, B 33, N 650 (total 2184). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.8 (2026-11-29, build r38)
 - r38 verification: 19 records moved from N to A: Growatt TL/MTL troubleshooting document (18 of 18: named faults match numbered headings, error codes 100-122 match their sections) and Sungrow SG2-8K G2 Premium error list (code 201, bus voltage too low). Text match, not a device test.
 - Verification column now: V 429, A 915, T 138, C 12, B 33, N 650 (total 2177). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -40,3 +40,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r32 (05:40): Tigo EI Inverter added (25 records, 2060 total, 53 brands) from the official help article. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
 
 - r33 (06:40): SAJ Sununo Plus added (37 records, 2097 total, 54 brands). Aliases fix tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
+
+- r34 (07:40): FIMER PVS-330-TL added (42 records, 2139 total, 55 brands) from the official alarm manual. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.

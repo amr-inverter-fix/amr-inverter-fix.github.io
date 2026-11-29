@@ -87,3 +87,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r34 (2026-11-29)
 - db_check OK (2139 records, 55 brands), db_verify 0 mismatches. Headless Chrome UI: 8 queries, PVS-330 found; controls unchanged. No real-phone test.
+
+## r35 (2026-11-29)
+- db_check OK (2177 records, 56 brands), db_verify 0 mismatches. Headless Chrome UI: 9 queries, EG4 found; controls unchanged. No real-phone test.

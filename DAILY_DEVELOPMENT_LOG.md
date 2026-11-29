@@ -42,3 +42,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r33 (06:40): SAJ Sununo Plus added (37 records, 2097 total, 54 brands). Aliases fix tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
 
 - r34 (07:40): FIMER PVS-330-TL added (42 records, 2139 total, 55 brands) from the official alarm manual. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
+
+- r35 (08:40): EG4 12kPV added (38 named faults/alarms, 2177 total, 56 brands) from the official troubleshooting guide. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.

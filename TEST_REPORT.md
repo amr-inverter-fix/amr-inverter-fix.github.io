@@ -90,3 +90,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r35 (2026-11-29)
 - db_check OK (2177 records, 56 brands), db_verify 0 mismatches. Headless Chrome UI: 9 queries, EG4 found; controls unchanged. No real-phone test.
+
+## r36 (2026-11-29)
+- db_check OK (2177 records, 56 brands), db_verify 0 mismatches. Verification column: V429 A752 T138 C12 B33 N813. Headless Chrome UI: Kostal 5023 shows A badge, Victron 30 stays N. No real-phone test.

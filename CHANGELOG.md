@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.16 (2026-11-29, build r46)
+Review round (no new records): MUST PV1800 PRO 43 N records compared with the official manual PDF (scanned text, read by OCR, 32 pages). Names of 07, 57, 58 corrected: the fault reference table lists 57 as Inverter control current sensor error and 58 as Inverter output voltage is too low, the troubleshooting table lists them as internal components failed and output abnormal. The 43 moved N to A (text match, not V). Remedy text was compared only for the codes shown in the troubleshooting table.
+- Verification column now: V 429, A 1409, T 138, C 12, B 33, N 381 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.15 (2026-11-29, build r45)
 Review round (no new records): Steca StecaGrid 21 N records compared with the official manual PDF (read in full). Code 0A0174 was corrupted by a PDF extraction error (name 4,667 characters of unrelated manual text, step 1,901 characters); rewritten to the official 'P15V aux. supply PS: P15V supply voltage at the power section is too low.' / 'Please contact Service.'. All 21 moved N to A (text match, not V).
 - Verification column now: V 429, A 1366, T 138, C 12, B 33, N 424 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

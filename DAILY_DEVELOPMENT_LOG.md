@@ -44,3 +44,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r34 (07:40): FIMER PVS-330-TL added (42 records, 2139 total, 55 brands) from the official alarm manual. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
 
 - r35 (08:40): EG4 12kPV added (38 named faults/alarms, 2177 total, 56 brands) from the official troubleshooting guide. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
+
+- r36 (08:50): 57 records N -> A (Victron, SMA, KOSTAL official pages, code+name text match). N now 813. db_verify 0 mismatches. Not tested on a real phone.

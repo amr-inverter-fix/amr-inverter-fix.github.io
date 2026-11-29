@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.6 (2026-11-29, build r36)
+- r36 verification: 57 records moved from "not yet checked" (N) to "found in an official file by automatic check" (A): Victron VE.Bus error codes (23 of 25, code and name found on the official Victron page), SMA (21 of 26, code and name found in the official SMA manual page) and KOSTAL (all 12, code and name found in the official event list PDF). 6 records did not match and stay N (Victron 30 and 31, SMA 3601, 3701, 6001-6438, 6501-6511). This is a text match on code and name, not a device test. Not-yet-checked is now 813 (was 870); verified V+A is 1181 of 2177. dev-data.json verification counts were stale (V 142) and are corrected to the database values.
+- r36 UI test (headless Chrome, 5 queries): Kostal 5023 shows the 🔎 status, Victron 30 still shows ❔. Not tested on a real phone.
+
 ## Release 2.5 (2026-11-29, build r35)
 - r35 data: new brand EG4 (12kPV hybrid), 38 named LCD faults and alarms (15 faults, 23 alarms; the guide has no numeric codes) from the official EG4 12kPV Troubleshooting & Maintenance Guide v1.2.8, sections 4.3.1 and 4.4 (data17.js). Rows whose meaning/steps were ambiguous in the extracted text were left out (Model fault, Bus short circuit, Relay fault, Vbus over range, M8/M3 Tx, M8 Rx, Bus sample, Inconsistent).
 - r35 accuracy: brand keywords for EG4 / 12kPV. Tested through the real page UI in headless Chrome (9 queries): all 6 EG4 queries return the right EG4 record; FIMER, Tigo, Deye controls unchanged. Not tested on a real phone.

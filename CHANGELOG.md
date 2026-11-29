@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.23 (2026-11-29, build r53)
+Review-only round: Studer Xtender 8 records N to A (number and name match the official Xtender manual, chapter 15 Troubleshooting table). No corrections. Not V.
+- Verification column now: V 429, A 1539, T 138, C 12, B 33, N 251 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.22 (2026-11-29, build r52)
 Review-only round: Delta RPI 14 records N to A (names, causes and actions found in the official Delta RPI M15A-M20A manual, Tables 7-1 and 7-2). Delta records have no numeric code, the manual lists messages by name only. No corrections. Not V.
 - Verification column now: V 429, A 1531, T 138, C 12, B 33, N 259 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -98,3 +98,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r61 (11:25: r61 Hoymiles 2 N to A; GoodWe 2 stay N): x N now 37. db_verify 0 mismatches. Not tested on a real phone.
 
 - r62 (11:35: r62 Felicity 27 N to A from page images, 4 text fixes): x N now 10. db_verify 0 mismatches. Not tested on a real phone.
+
+- r63 (11:36: r63 Growatt XH 3 and INVT 2 N to A): x N now 5. db_verify 0 mismatches. Not tested on a real phone.

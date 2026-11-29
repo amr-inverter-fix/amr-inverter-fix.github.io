@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.2 (2026-11-29, build r32)
+- r32 data: new brand Tigo (EI Inverter, US), 25 records from the official Tigo Help Center article "EI Inverter (US) - Fault and Warning Codes" (data14.js): 22 numeric codes (201-207, 302-304, 401-420, 607; codes 404, 405 and 607 are used by both a warning and a fault, so each is one record) and 3 named faults whose code is missing in the article. Database rebuilt: 2060 records, 53 brands. Checked against the extracted article text. The article's attached code spreadsheet was not read.
+- r32 accuracy fix: brand keywords for Tigo. Tested through the real page UI in headless Chrome (10 queries): 6 Tigo queries return the Tigo record; Anern, GoodWe, Sigenergy, Deye controls unchanged. Not tested on a real phone.
+
 ## Release 2.1 (2026-11-29, build r31)
 - r31 data: new brand Anern (IP65 single-phase hybrid inverter), 37 records from the official anern.com user manual: 30 fault codes (01-99, section 5.5) and 7 named warnings (section 5.6) (data13.js). The manual gives only the event name and a one-line description per code, no repair steps, so each record says so instead of inventing steps. Database rebuilt: 2035 records, 52 brands. The 2000-fault milestone is passed; "all verified" is not (about 870 older records are still unchecked). Checked against the extracted table text, not page images.
 - r31 accuracy fix: brand keywords for Anern. Tested through the real page UI in headless Chrome (10 queries): 6 Anern queries return the Anern record; GoodWe, Axpert, Sigenergy, Deye controls unchanged. "AN-SCI02 07 overload" shows the warning card first and the fault card second. Not tested on a real phone.

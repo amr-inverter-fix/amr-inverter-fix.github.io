@@ -78,3 +78,6 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 
 ## r31 (2026-11-29)
 - db_check OK (2035 records, 52 brands), db_verify 0 mismatches. Headless Chrome UI: 10 queries, Anern found; controls unchanged. No real-phone test.
+
+## r32 (2026-11-29)
+- db_check OK (2060 records, 53 brands), db_verify 0 mismatches. Headless Chrome UI: 10 queries, Tigo found; controls unchanged. No real-phone test.

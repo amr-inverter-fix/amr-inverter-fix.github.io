@@ -36,3 +36,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r30 (03:40): GoodWe hybrid ET/ES app codes added from the official Troubleshooting Guide (28 records, 1998 total, 51 brands). Keywords added and tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
 
 - r31 (04:40): Anern IP65 hybrid added (37 records, 2035 total, 52 brands) from the official manual. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.
+
+- r32 (05:40): Tigo EI Inverter added (25 records, 2060 total, 53 brands) from the official help article. Keywords tested via page UI. db_verify 0 mismatches. Not tested on a real phone.

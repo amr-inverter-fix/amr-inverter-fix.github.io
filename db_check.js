@@ -5,7 +5,7 @@ const fs = require('fs'), vm = require('vm');
 const ctx = { window: {}, console };
 ctx.window.window = ctx.window;
 vm.createContext(ctx);
-for (const f of ['data.js', 'data2.js', 'data3.js', 'data4.js', 'data5.js', 'data6.js', 'data7.js', 'data8.js', 'data9.js', 'data10.js', 'data11.js', 'data12.js', 'data13.js']) {
+for (const f of ['data.js', 'data2.js', 'data3.js', 'data4.js', 'data5.js', 'data6.js', 'data7.js', 'data8.js', 'data9.js', 'data10.js', 'data11.js', 'data12.js', 'data13.js', 'data14.js']) {
   if (!fs.existsSync(f)) continue;
   try { vm.runInContext('var window=this.window;' + fs.readFileSync(f, 'utf8'), ctx); }
   catch (e) { console.log('LOAD_ERROR ' + f + ': ' + e.message); process.exit(1); }
@@ -21,7 +21,7 @@ for (const f of faults) { if (!f.c) continue; const k = f.b + '|' + f.c + '|' + 
 for (const k in seen) { const [b, c, t] = k.split('|'); if (t === 'F' && seen[b + '|' + c + '|W']) pairs.add(b + '|' + c); }
 const noSrc = faults.filter(f => !src[f.b]).length;
 const noSteps = faults.filter(f => !f.s || !f.s.length).length;
-const MIN_RECORDS = 2035; // never allow the database to shrink silently
+const MIN_RECORDS = 2060; // never allow the database to shrink silently
 const res = { records: faults.length, brands: brands.size, brands_with_source: Object.keys(src).length, records_without_code: noCode, duplicate_brand_code_groups: dups.size, fault_warning_pairs: pairs.size, duplicate_list: [...dups], records_without_source: noSrc, records_without_steps: noSteps, min_records_guard: MIN_RECORDS };
 console.log(JSON.stringify(res));
 let bad = [];

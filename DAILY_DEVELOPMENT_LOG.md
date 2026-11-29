@@ -132,3 +132,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r79 (01:10: r79 Steca V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r80 (01:25: r80 Delta V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r81 (01:32: r81 INVT V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

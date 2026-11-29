@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.21 (2026-11-29, build r51)
+Review-only round: CPS 15 records N to A (text match of alarm/protection names, definitions and causes with the official CPS 36kW manual, Table 7-2, pp.83-89). No corrections. Not V.
+- Verification column now: V 429, A 1517, T 138, C 12, B 33, N 273 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.20 (2026-11-29, build r50)
 Review-only round: Afore 16 grouped range records N to A (text match of codes and names to the official manual, pages 39-44). Range A33-A49 corrected to A33-A56 (Pv1-Pv24 AbnormalFault, per manual). Not V.
 - Verification column now: V 429, A 1502, T 138, C 12, B 33, N 288 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

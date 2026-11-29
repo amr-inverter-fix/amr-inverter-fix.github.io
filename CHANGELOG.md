@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.10 (2026-11-29, build r40)
+- r40 data: new series SMA Sunny Island, 110 event messages with corrective measures (data19.js) from the official SMA Sunny Island manual SI-12, Event Messages table (manuals.sma.de). Only rows with corrective measures that were fully readable are included (the first part of the table; the rest was beyond the reader limit). Marked A (text from the official page). Keywords for Sunny Island added; tested through the real page UI (6 queries): Sunny Island 6612, 7101, 1405 return the right records; SMA 3501 and Fronius GEN24 controls unchanged.
+- Verification column now: V 429, A 1032, T 138, C 12, B 33, N 650 (total 2294). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.9 (2026-11-29, build r39)
 - r39 data: new series Fronius Primo GEN24 / Symo GEN24, 7 state codes (1001, 1024, 1030, 1036, 1112, 1175, 1196) with reasons and solutions from the official Fronius GEN24 state-code support page (data18.js). Marked A (text copied from the official page). Keywords for GEN24 added; tested through the real page UI (6 queries): GEN24 queries return the GEN24 records, Fronius Symo 102 and 107 still return the SnapINverter records. The page's Solar.web group 994-999 has no description and is not included.
 - Verification column now: V 429, A 922, T 138, C 12, B 33, N 650 (total 2184). This is a text match against the official page, not a device test. Not tested on a real phone.

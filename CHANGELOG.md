@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 1.9 (2026-11-29, build r29)
+- r29 data: new brand Sigenergy (SigenStor), 45 codes from the official Sigenergy "Alarm list" PDF v04 (2024-11-18): inverter 1001-1027, battery 2001-2008, all-in-one 3001-3015 (not all), gateway 4001/4004 (data11.js). Not added: EV charger 5xxx, codes 3009/3010/4003 (text unclear in the extracted PDF). Database rebuilt: 1970 records, 50 brands. Marked "checked by hand" against the extracted table text, not against page images.
+- r29 accuracy fix: brand keywords for Sigenergy/SigenStor/mySigen. Tested through the real page UI in headless Chrome: 6 Sigenergy queries each returned the right record; 4 older-brand control queries unchanged. Not tested on a real phone.
+
 ## Release 1.8 (2026-11-29, build r28)
 - r28 data: two new brands from official manuals, 43 named faults, no numeric codes in either manual. Livoltek Hyper 3~6kW hybrid: 28 alarms, manual section 9.1, manual pages 61-63 (data9.js). Sineng SP series PV inverter: 15 alarms, Table 6-2, manual pages 40-42 (data10.js; the PV1-PV12 string alarms are one record each). Database rebuilt: 1925 records, 49 brands. All 43 compared against the manual tables and marked "checked by hand".
 - r28 accuracy fix: brand auto-detection keywords for Livoltek and Sineng. Before: "SP-120K-BL Insulation resistance abnormal" returned an SRNE record, "Hyper 5kW EPS Short Fault" returned Hypontech code 5, "Livoltek BMS Lost" showed an extra card. After: each returns the correct Sineng/Livoltek record only. 10 queries through the real page UI in headless Chrome, 3 changed from wrong to right, 7 unchanged.

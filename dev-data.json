@@ -1,6 +1,6 @@
 {
  "version": "Release 2.3",
- "build": "2026-11-29-r68",
+ "build": "2026-11-29-r69",
  "updated": "2026-11-28T19:42:00+02:00",
  "last_test_run": "2026-11-28",
  "tests_run": 32,
@@ -39,7 +39,7 @@
   "brands": 60,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-29 (r68)",
+  "source": "db_check.js on 2026-11-29 (r69)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -75,13 +75,13 @@
   }
  ],
  "verification": {
-  "V": 429,
-  "A": 1937,
+  "V": 499,
+  "A": 1867,
   "T": 138,
   "C": 12,
   "B": 33,
   "N": 3,
   "checked_by_text": 2366,
-  "source": "inverterfix.db verification column, counted 2026-11-29 (r68)"
+  "source": "inverterfix.db verification column, counted 2026-11-29 (r69)"
  }
 }

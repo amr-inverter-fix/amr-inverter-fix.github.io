@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.35 (2026-11-29, build r65)
+Review-only round: Sol-Ark 12K 33 records B to A, compared one by one (code, name, cause and remedy) with the Sol-Ark 12K Indoor Legacy manual (September 21, 2020), Error Codes table pages 36-37, fetched directly from sol-ark.com. All 33 match. This is the legacy 12K model; newer Sol-Ark models may differ. Not V.
+- Verification column now: V 429, A 1820, T 138, C 11, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.34 (2026-11-29, build r64)
 Review-only round: Victron VE.Bus 30 and 31 Ghost errors N to A, text match with the official VE.Bus error codes page (heading Error 30 and 31 - Ghost errors, same description and remedy). Not V. Remaining N 3: GoodWe 2 and APsystems 1, kept N because the manuals list no failure state.
 - Verification column now: V 429, A 1787, T 138, C 11, B 33, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

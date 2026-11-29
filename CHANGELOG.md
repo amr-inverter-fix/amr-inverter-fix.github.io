@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.38 (2026-11-29, build r68)
+Review-only round: Axpert VM III 10 records C to A (Fault 01, 02, 03, 04, 07 and Warning 01, 02, 03, 04, 07) and SolarEdge 2xE C to A, compared with the manuals already used (Voltronic Axpert VM III 4K/6K TWIN manual v1.1, Fault Reference Code and Warning Indicator tables; SolarEdge error codes guide v1.3). The C mark (same code with two texts) came from an old automatic pass; the code and name text in the manual is single and matches. Fixes: Axpert fault 01, 02, 03, 07 steps now carry the remedy from the manual Trouble Shooting table instead of a placeholder line; SolarEdge 2xE name no longer ends with the half sentence If the fault persists. The Axpert warnings have no remedy in the manual tables (description and beep only). Not V.
+- Verification column now: V 429, A 1937, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.37 (2026-11-29, build r67)
 Review-only round: SOFAR HYD-ES 59 records T to A, compared code by code with the official SOFAR HYD 3K~6K-ES User Manual V1.0 (2022-03-25), Table 7-1 Eventlist, downloaded from the official SOFAR download site (the old source was a reseller copy). All 59 codes exist in the manual. Defects fixed: ID73 and ID74 were swapped (the manual has ID73 incorrect input mode and ID74 input current too high, unrecoverable hardware fault); ID07 wrongly said the manual gives no remedy (the manual says check whether the grid voltage fluctuates greatly); ID82 wrongly said no remedy (the manual says make sure the grid frequency is within the acceptable range). Names changed to this edition: ID07, 48, 60, 67, 75, 76, 81, 82, 83, 84, 85, 94. Many records carry app-added lines Qualified technician only, which are not manual text. Not V.
 - Verification column now: V 429, A 1926, T 32, C 11, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

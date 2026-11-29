@@ -112,3 +112,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r68 (13:02: r68 Axpert 10 and SolarEdge 2xE C to A, 4 Axpert remedies from the manual table): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r69 (19:50: r69 FoxESS 70 A to V (word for word check against manual v1.6)): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r70 (20:00: r70 SolaX G2 38 A to V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -84,3 +84,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r54 (10:42: r54 Solplanet review, 7 N to A, 61/62 text fixed): x N now 244. db_verify 0 mismatches. Not tested on a real phone.
 
 - r55 (10:49: r55 ABB review, 5 N to A): x N now 239. db_verify 0 mismatches. Not tested on a real phone.
+
+- r56 (10:55: r56 APsystems review, 4 N to A, 1 kept N): x N now 235. db_verify 0 mismatches. Not tested on a real phone.

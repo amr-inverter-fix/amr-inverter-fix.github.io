@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.26 (2026-11-29, build r56)
+Review-only round: APsystems DS3 4 LED-state records N to A (match manual sections 6.1.2 and 6.1.3). The 5th record (Startup: no ten green blinks) stays N: the manual only states that ten blinks mean a good startup and lists no failure state. Not V.
+- Verification column now: V 429, A 1555, T 138, C 12, B 33, N 235 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.25 (2026-11-29, build r55)
 Review-only round: ABB/FIMER UNO-DM 5 records N to A (codes, messages and causes match the official product manual, maintenance chapter alarm table: SET COUNTRY, Missing Grid, W010, W011, E001). No corrections. Not V.
 - Verification column now: V 429, A 1551, T 138, C 12, B 33, N 239 (total 2402). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -264,3 +264,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r145 (15:27: search fix): Search fix and fixed test set N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r146 (15:52: update and offline test): Update and offline test, load timing N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r147 (16:17: tap targets): Tap targets and tab label size N now 3. db_verify 0 mismatches. Not tested on a real phone.

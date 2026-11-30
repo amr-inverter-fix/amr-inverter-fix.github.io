@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.93 (2026-11-29, build r123)
+UI improvement. The search showed only the first 8 matches and gave no sign that more existed. It now adds one line under the cards when the total is higher: first 8 of N, with a hint to type the full code or pick the brand. Measured in headless Chrome at 360 px width: query Output overload with no brand shows 8 of 13, query Overload shows 8 of 11, single-code and two-card searches show no line (no false notes), no horizontal overflow in any of the 5 checks. Desktop headless Chrome only, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482. No new brand this round: KSTAR KSG-25-40KT manual has no fault table, E5KS-D22 table appears to repeat the E4KT codes already in the app (not added to avoid duplicates).
+- Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.92 (2026-11-29, build r122)
 Search ranking fix. When a query matched several records with the same score (for example the text Output overload, which matches the alias Overload of many brands), the longer, more specific alias or name now ranks higher. Measured in headless Chrome, no brand selected, 56 queries for the 31 Alpha ESS codes (31 by code, 25 by name with spaces): found 55 to 56, top-1 50 to 54. Control set of 113 name-only queries (/tmp/nocode.json style): found 107 and top-1 93 before and after, no regression. Desktop headless Chrome only, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482.
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.

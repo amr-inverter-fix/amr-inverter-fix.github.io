@@ -45,3 +45,4 @@
 | 2026-11-30 | r121 | solinteg | 29 | 0 | none |
 | 2026-11-30 | r122 | alphaess (new) | 31 | 0 | none; names and steps checked as substrings of the manual text and the table pages viewed as images |
 | 2026-11-30 | r126 | zcs (new) | V | 0 | new brand, 121 records added from the official manual, merged solution cells checked on the page images |
+| 2026-11-30 | r128 | zcs1ph (new) | V | 0 | new brand, 125 records from the official 1PH manual section 12; merged cells checked on page images; ID865, ID903 (no solution), ID100, ID189, ID401-432 (reserved) and unreadable blank rows left out |

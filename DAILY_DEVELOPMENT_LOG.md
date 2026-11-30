@@ -224,3 +224,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r125 (09:52: r126 zcs added, prefixed-code search): Zucchetti ZCS brand and ID-style code search N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r126 (10:06: r127 spaced alias search): Spaced and camel-case name aliases N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r127 (10:32: r128 zcs1ph added): Zucchetti ZCS 1-phase HYD3000-HYD6000-ZP1 brand N now 3. db_verify 0 mismatches. Not tested on a real phone.

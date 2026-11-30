@@ -228,3 +228,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r127 (10:32: r128 zcs1ph added): Zucchetti ZCS 1-phase HYD3000-HYD6000-ZP1 brand N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r128 (11:10: r129 spelling correction): Spelling correction in search N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r129 (11:30: r130 filler-word retry): Search ignores filler words N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.100 (2026-11-29, build r130)
+When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in any order. Headless Chrome, 113 no-code queries with the word order reversed: found 89 to 105, top-1 65 to 80. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98. Filler-word set went 99 to 104 found as a side effect. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.99 (2026-11-29, build r129)
 When a text query finds nothing, search retries without conversational filler words (my, shows, please, help, inverter, and similar) before the other fallbacks. Headless Chrome, 113 queries from the no-code set wrapped as 'my inverter shows ... please help': found 81 to 99, top-1 67 to 82. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3). Note: the ZCS 3PH HYD30000-60000 ZSR manual was checked and not added, because its table has misaligned description cells.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

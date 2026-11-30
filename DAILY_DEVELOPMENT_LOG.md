@@ -230,3 +230,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r128 (11:10: r129 spelling correction): Spelling correction in search N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r129 (11:30: r130 filler-word retry): Search ignores filler words N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r130 (11:41: r131 word-order-free name match): Search matches name words in any order N now 3. db_verify 0 mismatches. Not tested on a real phone.

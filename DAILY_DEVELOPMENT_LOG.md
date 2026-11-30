@@ -154,3 +154,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r90 (03:03: r90 APsystems 4 V, input attributes): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r91 (03:15: r91 GoodWe 17 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r92 (03:25: r92 Victron 25 V, focus ring): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

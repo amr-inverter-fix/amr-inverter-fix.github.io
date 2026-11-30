@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.62 (2026-11-29, build r92)
+Release 2.62: Victron 25 records promoted to V by record-by-record comparison of code, name and fix text with the official VE.Bus Error Codes page (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). Added a visible keyboard focus ring.
+- Verification column now: V 1428, A 938, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.61 (2026-11-29, build r91)
 r91: GoodWe 17 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Two unlabelled extras removed from steps.
 - Verification column now: V 1403, A 963, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

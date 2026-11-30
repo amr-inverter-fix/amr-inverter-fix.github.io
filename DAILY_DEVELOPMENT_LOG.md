@@ -196,3 +196,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r111 (06:52: Fronius 96 V, 2 fixed. No non-data improvement kept this round.): Fronius review r111 N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r112 (07:03: Huawei 47 V, 28 corrected. No non-data improvement kept this round.): Huawei review r112 N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r113 (07:16: Growatt SPF 25 V, 0 defects. No non-data improvement kept this round.): Growatt SPF review r113 N now 3. db_verify 0 mismatches. Not tested on a real phone.

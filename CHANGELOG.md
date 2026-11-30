@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.122 (2026-11-29, build r152)
+Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 same-code groups, all Axpert Fault and Warning pairs of the same number, 0 unexplained; 362 records without a code listed by brand. ci_checks.py item 4 fails on an unexplained conflict or a stale report. PHOTO_TEST_REPORT.md gained the after-2.121 measurement. Method: script over the database; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.121 (2026-11-29, build r151)
 Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed). Number chooser: values with a decimal point also get a 'without the dot' option, and a hint about letter prefixes. The app never auto-picks a number as a fault code. Method: live-site photo run; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1. A worker prompt wording change was tried, measured with no gain, and rolled back.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

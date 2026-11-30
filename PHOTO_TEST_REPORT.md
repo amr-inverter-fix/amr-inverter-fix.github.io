@@ -30,3 +30,6 @@ The worker source has no console logging. Its only storage is a key-value counte
 
 ## Not verified
 Real phone camera tests, true codes for photos p03, p05, p06, p10, p11, p13, p15, brand of each photo.
+
+## After 2.121 (chooser change), same photos, live site
+The chooser now also offers a value without the decimal point. p06 offers 2018, p10 offers 2592, p15 offers 533: the true value is selectable on 3 of 3. p13 (S11) is still read as 511 by the AI and stays OPEN (the hint tells the user to type a lettered code by hand). The AI read itself did not change.

@@ -274,3 +274,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r150 (17:02: 2.120 test hardening for CI; ai_consent_test 14/14 local, db_verify 0 mismatches.): CI browser tests hardened N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r151 (17:31: 2.121 photo report and chooser dot option): Photo test report plus decimal-point choice in the number chooser N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r152 (17:46: 2.122 conflict report): Conflict report and CI conflict check N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.57 (2026-11-29, build r87)
+r87: EPEVER UP-Hi 30 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also a prefers-reduced-motion rule in style.css.
+- Verification column now: V 1327, A 1039, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.56 (2026-11-29, build r86)
 r86: EPEVER IPower 5 and Enphase 5 moved to V (10). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Enphase flashing red record now includes the IQ 7A voltage exception from the manual.
 - Verification column now: V 1297, A 1069, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

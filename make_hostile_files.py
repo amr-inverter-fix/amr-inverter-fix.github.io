@@ -1,0 +1,15 @@
+# Generates the local-only test files for hostile_file_test.js (nothing here is committed as a binary). Usage: python3 make_hostile_files.py /tmp/hostile
+import os,struct,sys,zlib
+D=sys.argv[1] if len(sys.argv)>1 else '/tmp/hostile';os.makedirs(D,exist_ok=True)
+def ch(t,d):return struct.pack('>I',len(d))+t+d+struct.pack('>I',zlib.crc32(t+d)&0xffffffff)
+def png(w,h,raw):return b'\x89PNG\r\n\x1a\n'+ch(b'IHDR',struct.pack('>IIBBBBB',w,h,8,2,0,0,0))+ch(b'IDAT',zlib.compress(raw))+ch(b'IEND',b'')
+w=h=64;raw=b''.join(b'\0'+b''.join(bytes([(x*4)%256,(y*4)%256,128]) for x in range(w)) for y in range(h))
+W=lambda n,b,m='wb':open(os.path.join(D,n),m).write(b)
+W('valid_control.png',png(w,h,raw));W('empty.jpg',b'');W('text_as.jpg','this is not an image\n'*50,'w')
+W('corrupt.jpg',b'\xff\xd8\xff\xe0'+os.urandom(3000))
+W('svg_script.png','<svg xmlns="http://www.w3.org/2000/svg" onload="window.__x=1"><script>window.__x=1</script></svg>','w')
+W('html_as.jpg','<html><script>window.__x=1</script></html>','w')
+W('big.jpg',b'\xff\xd8\xff\xe0'+os.urandom(25*1024*1024))
+W('<img src=x onerror=window.__x=1>.jpg',b'\xff\xd8\xff\xe0'+os.urandom(500))
+W('huge_dims.png',png(60000,60000,b'\0'*100))
+print('files in',D,sorted(os.listdir(D)))

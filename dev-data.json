@@ -1,12 +1,12 @@
 {
- "version": "Release 2.139",
- "build": "2026-11-30-r169",
- "updated": "2026-11-30T23:23:01+02:00",
- "last_test_run": "r168 2026-11-29",
+ "version": "Release 2.140",
+ "build": "2026-11-30-r170",
+ "updated": "2026-11-30T23:36:29+02:00",
+ "last_test_run": "r170 2026-11-30",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r168 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r170 (2026-11-30): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.140 (r170): Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), ...",
   "Release 2.139 (r169): report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and ...",
   "Release 2.138 (r168): Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted).",
   "Release 2.137 (r167): Privacy review of the shipped code (PRIVACY_REVIEW.md).",
@@ -27,15 +28,14 @@
   "Release 2.129 (r159): search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s).",
   "Release 2.128 (r158): A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull ...",
   "Release 2.127 (r157): dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ...",
-  "Release 2.126 (r156): Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) ...",
-  "Release 2.125 (r155): Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query ..."
+  "Release 2.126 (r156): Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.139 (r169)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.140 (r170)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -44,76 +44,76 @@
  ],
  "releases": [
   {
+   "v": "Release 2.140",
+   "date": "2026-11-30",
+   "build": "r170",
+   "note": "Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), devgen.py (generates dev-data.json) and the missing ma"
+  },
+  {
    "v": "Release 2.139",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r169",
    "note": "report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and verification, field fill (model, source_page, cause 0 of 27"
   },
   {
    "v": "Release 2.138",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r168",
    "note": "Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted). Found that with consent given, files the browser"
   },
   {
    "v": "Release 2.137",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r167",
    "note": "Privacy review of the shipped code (PRIVACY_REVIEW.md). Found that the consent dialog did not mention the anonymous usage ping (random device ID plus open/diag "
   },
   {
    "v": "Release 2.136",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r166",
    "note": "perf_test.js now prints the 6 slowest queries. In 2 more runs the slowest searches (139-183 ms) are no-brand nonsense queries that scan all 2728 records and fin"
   },
   {
    "v": "Release 2.135",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r165",
    "note": "Added perf_test.js and measured search time and JS heap in headless Chrome on a local server (3 runs, 308 searches each): search p50 7.4-9.2 ms, p95 25.9-34 ms,"
   },
   {
    "v": "Release 2.134",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r164",
    "note": "Corrected stale checklist row 7: UI JS errors (item 11) already run in CI through ui_matrix_test.js in the required ci-browser-ui workflow (green on the PR 145 "
   },
   {
    "v": "Release 2.133",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r163",
    "note": "Corrected the 2.132 retrieval finding: the 4 queries that returned nothing (solplanet 6, saj 1, saj 4, saj 7) were a test artifact (source full name with other "
   },
   {
    "v": "Release 2.132",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r162",
    "note": "Regenerated retrieval_metrics.json from a real headless Chrome run of the app's own main search (retrieval_metrics_gen.js, brand name + code, every 3rd coded re"
   },
   {
    "v": "Release 2.131",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r161",
    "note": "Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 sources with at least one. New values come from the "
   },
   {
    "v": "Release 2.130",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r160",
    "note": "Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the sources table (DB user_version 3, file source_meta."
   },
   {
    "v": "Release 2.129",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "build": "r159",
    "note": "search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s). A push run of ci-browser failed once on the runner "
-  },
-  {
-   "v": "Release 2.128",
-   "date": "2026-11-29",
-   "build": "r158",
-   "note": "A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull request merges into main, so Pages publishes only checke"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.139 (r169)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.140 (r170)",
   "total": 2728
  },
- "test_rounds_logged": 187
+ "test_rounds_logged": 189
 }

@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-30T20:32:04+02:00",
+ "run_at": "2026-11-30T21:51:10+02:00",
  "base_commit": "9acac1f2dffc958b2a008000f797d2545afb89d8",
  "items": [
   {
@@ -51,11 +51,15 @@
    "name": "4 conflict report: 0 unexplained same-code conflicts and CONFLICT_REPORT.md is current"
   },
   {
+   "status": "PASS",
+   "name": "16 source manual version/date: every value appears verbatim in the source doc text and is in the DB (39 sources)"
+  },
+  {
    "status": "WARN",
    "name": "6 source links reachable (64 checked, warn only: some official sites block bots)"
   }
  ],
- "pass": 12,
+ "pass": 13,
  "warn": 1,
  "fail": 0,
  "note": "written by ci_checks.py at its last local or CI run; not run on a phone"

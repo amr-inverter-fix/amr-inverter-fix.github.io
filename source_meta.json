@@ -1,0 +1,197 @@
+{
+ "growatt": {
+  "manual_version": "Ver 1.3",
+  "manual_date": "2013",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "huawei": {
+  "manual_version": null,
+  "manual_date": "2026-01",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "deye": {
+  "manual_version": null,
+  "manual_date": "2024-08-13",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "solis": {
+  "manual_version": "V1.7",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "axpert": {
+  "manual_version": "v1.1",
+  "manual_date": "2022",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "kostal": {
+  "manual_version": null,
+  "manual_date": "2025",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "sofar": {
+  "manual_version": "V1.0",
+  "manual_date": "2022-03-25",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "lux": {
+  "manual_version": null,
+  "manual_date": "2024-08-28",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "foxess": {
+  "manual_version": "V1.6",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "solaredge": {
+  "manual_version": "v1.3",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "abb": {
+  "manual_version": "RevF",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "schneider": {
+  "manual_version": "Rev 3",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "invt": {
+  "manual_version": "V1.0",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "solark": {
+  "manual_version": null,
+  "manual_date": "September 21, 2020",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "sunsynk": {
+  "manual_version": "v7",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "solplanet": {
+  "manual_version": "V03",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "refusol": {
+  "manual_version": "V02",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "growattspf": {
+  "manual_version": null,
+  "manual_date": "202109",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "growattxh": {
+  "manual_version": null,
+  "manual_date": "2022.1.24",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "studer": {
+  "manual_version": "V1.3.1",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "epever": {
+  "manual_version": "V2.4",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "growattsph": {
+  "manual_version": null,
+  "manual_date": "2024.7.15",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "enphase": {
+  "manual_version": null,
+  "manual_date": "June 16, 2020",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "epeverup": {
+  "manual_version": "V2.6",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "apsystems": {
+  "manual_version": "Rev 1.5",
+  "manual_date": "2025-03-04",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "solaxg2": {
+  "manual_version": "Version 14.0",
+  "manual_date": "2026-01-12",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "sofarep": {
+  "manual_version": "Issue 20",
+  "manual_date": "1.2025",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "srne": {
+  "manual_version": "V01",
+  "manual_date": "2025-08-11",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "deyeus": {
+  "manual_version": null,
+  "manual_date": "2025-08-15",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "hypon": {
+  "manual_version": "V1.00",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "livoltek": {
+  "manual_version": null,
+  "manual_date": "2025-07-21",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "sineng": {
+  "manual_version": "V1.1",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "sigenergy": {
+  "manual_version": "v04",
+  "manual_date": "2024-11-18",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "goodwehyb": {
+  "manual_version": "V1.0",
+  "manual_date": "2023-03-10",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "saj": {
+  "manual_version": "V6.02",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "fimerpvs": {
+  "manual_version": "Issue 01",
+  "manual_date": "2026-05-11",
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "eg4": {
+  "manual_version": "v1.2.8",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "zcs": {
+  "manual_version": "Rev. 1.4",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ },
+ "zcs1ph": {
+  "manual_version": "Rev. 1.0",
+  "manual_date": null,
+  "basis": "text of the doc field in this repo (recorded at review time); not re-read from the PDF"
+ }
+}

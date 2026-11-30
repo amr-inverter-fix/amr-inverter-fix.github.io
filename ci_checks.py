@@ -44,6 +44,13 @@ for f in glob.glob('*.js')+glob.glob('*.md')+glob.glob('*.json')+glob.glob('*.ht
 ok('14 no API keys or secrets in files',not hits,str(hits))
 rc1,o1=run('python3 conflict_report.py --unexplained'); rc2,o2=run('python3 conflict_report.py --check')
 ok('4 conflict report: 0 unexplained same-code conflicts and CONFLICT_REPORT.md is current',rc1==0 and o1.strip()=='0' and rc2==0,'unexplained '+o1.strip()+' report_current '+str(rc2==0))
+meta=json.load(open('source_meta.json',encoding='utf-8')); bad=[]
+for k,m in meta.items():
+    r=db.execute('select doc,manual_version,manual_date from sources where source_id=?',(k,)).fetchone()
+    if not r: bad.append(k+' missing source'); continue
+    for i,f in ((1,'manual_version'),(2,'manual_date')):
+        if m.get(f) and (m[f] not in (r[0] or '') or r[i]!=m[f]): bad.append(k+' '+f)
+ok('16 source manual version/date: every value appears verbatim in the source doc text and is in the DB (%d sources)'%len(meta),not bad,str(bad))
 # warn-only: source link reachability
 urls=sorted({u for (u,) in db.execute("select url from sources where url like 'http%'")})
 dead=[]

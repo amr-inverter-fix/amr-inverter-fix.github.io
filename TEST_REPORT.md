@@ -290,3 +290,9 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r90 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1386 A980 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r91 (2026-11-30)
+- GoodWe 17 compared with manual section 6 Troubleshooting (table read in layout text, rows and the grouped "Inverter Failure" row checked). Faithful except 2 unlabelled extras, removed and logged. The 2 GoodWe symptom records stay N. No non-data improvement this round.
+
+## r91 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1403 A963 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

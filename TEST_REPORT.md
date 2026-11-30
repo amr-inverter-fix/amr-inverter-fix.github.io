@@ -326,3 +326,13 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r94 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1483 A883 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r95 (2026-11-30)
+- Growatt XH (MIN/MIC TL-XH) 23 records compared with manual sections 11.2 to 11.4 (system fault, inverter warning, inverter fault tables, read in layout text; the two-column page layout checked so each solution sits with its own code). Faithful, no defects. Only spelling normalisations (multimeter, kOhm). Manual Warning 405 (firmware not consistent) has no record in the app; frozen, not added.
+- Improvement: skip-to-content link for keyboard users. Tested in headless Chrome: first Tab focuses the link (visible at top 8 px, 171x50), Enter moves focus to the main content, next Tab goes to the first control inside it; hidden off-screen when not focused. No overflow at 320/360/412 px. Not tested with a real screen reader or phone.
+
+## r95 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1506 A860 T32 C0 B0 N3.
+
+## r95 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1506 A860 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

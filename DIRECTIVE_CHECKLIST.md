@@ -8,7 +8,7 @@ Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Re
 | 2.2 | One generator for all reports | PARTIAL | report_gen.py makes current_status.json + CURRENT_STATUS.md; dev-data.json by devgen.py; db_quality_report.json and retrieval_metrics.json are not regenerated yet (marked HISTORICAL) |
 | 2.3 | Auto counts of records, brands, V/A/T/C/B/N | PASS | current_status.json (2728 / 64 / V2690 A3 T32 C0 B0 N3) |
 | 2.4 | Time, version, commit SHA on each report | PARTIAL | time, version, build, base commit present; the release commit SHA cannot exist before the commit |
-| 2.5 | Old reports not used as current | PASS | HISTORICAL banner on 6 files; consistency_check.py requires it |
+| 2.5 | Old reports not used as current | PASS | HISTORICAL banner on 5 files, 1 large file listed in historical_reports.json; consistency_check.py requires it |
 | 2.6 | Automatic cross-file number check | PASS | consistency_check.py; negative test: a wrong count made it exit FAIL |
 | 2.7 | Publish fails on a real conflict | PARTIAL | check is mandatory in my release pipeline before upload; the GitHub Action does not run it yet (workflow edit pending, section 7) |
 | 2.8 | Keep historical reports, mark them | PASS | files kept, banner added, no deletion |

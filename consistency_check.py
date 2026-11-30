@@ -24,6 +24,7 @@ else:
     eq('footer build vs dev-data',m.group(1),st['build']); eq('footer sw vs sw.js',m.group(2),st['sw_cache'])
 # stale-number scan: files that are not historical must not state other record counts
 hist=re.compile(r'HISTORICAL',re.I)
+HL=json.load(open('historical_reports.json'))['files']
 for f in ['HANDOFF.md','ROADMAP.md','CURRENT_STATUS.md','README.md']:
     try: t=open(f).read()
     except Exception: continue
@@ -31,7 +32,7 @@ for f in ['HANDOFF.md','ROADMAP.md','CURRENT_STATUS.md','README.md']:
         if int(m.group(1))!=n and not hist.search(t[:400]): bad.append('%s states %s but data has %d'%(f,m.group(0),n))
 for f in ['db_quality_report.json','retrieval_metrics.json','RELEASE_NOTES.md','INVERTER_FIX_TEST_REPORT.md','DEVELOPMENT_PROGRESS.md','INVERTER_FIX_ENGINEERING_AUDIT.md']:
     t=open(f).read(600)
-    if not hist.search(t): bad.append(f+' has no HISTORICAL banner')
+    if f not in HL and not hist.search(t): bad.append(f+' has no HISTORICAL banner')
 if bad:
     print('CONSISTENCY FAIL'); [print(' -',x) for x in bad]; sys.exit(1)
 print('CONSISTENCY OK records',n,'brands',b,dbver)

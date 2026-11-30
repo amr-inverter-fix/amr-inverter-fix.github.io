@@ -310,3 +310,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r168 (23:18: hostile file test): hostile file test, undecodable files no longer uploaded N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r169 (23:27: db_quality_current): current data-quality report generated N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r170 (23:39: release tools in repo): release tools moved into the repo N now 3. db_verify 0 mismatches. Not tested on a real phone.

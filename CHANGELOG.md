@@ -2,384 +2,388 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
-## Release 2.139 (2026-11-29, build r169)
+## Release 2.140 (2026-11-30, build r170)
+Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), devgen.py (generates dev-data.json) and the missing make_hostile_files.py (named in 2.138 but never uploaded) to the repo. devgen output is unchanged except the time stamp. Also corrected the release date label of 95 changelog entries and 94 test-report headings from 2026-11-29 to 2026-11-30: my release script had written a fixed 2026-11-29 for every release; the new date is the Cairo date of the first commit that added each entry (git history). Method: running the scripts and comparing output, git log; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
+## Release 2.139 (2026-11-30, build r169)
 report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and verification, field fill (model, source_page, cause 0 of 2728; review_method 2690), 5 duplicate source+code pairs, manual version 33 and date 23 of 64 sources. consistency_check.py fails if it disagrees with the data (negative control: tampered total flagged). The old db_quality_report.json (2026-11-27) stays unchanged as HISTORICAL. Method: generated from the DB; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.138 (2026-11-29, build r168)
+## Release 2.138 (2026-11-30, build r168)
 Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted). Found that with consent given, files the browser cannot decode as an image (empty, text or html renamed .jpg, corrupt jpg, svg renamed .png, huge-dimension png, odd file names) were uploaded to the AI worker unchanged. Fixed: such files are not sent, the user sees the existing image-not-supported message. A valid image is still sent once. Method: automated headless test; category is the app's own grouping; there is no device test; no fault record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.137 (2026-11-29, build r167)
+## Release 2.137 (2026-11-30, build r167)
 Privacy review of the shipped code (PRIVACY_REVIEW.md). Found that the consent dialog did not mention the anonymous usage ping (random device ID plus open/diag event) sent after accept and remember, and that the forget button left the stored device ID. Fixed: the dialog now says it in Arabic and English, and forget also deletes the ID. ai_consent_test.js 14/14 passes. Method: code read and automated headless test; category is the app's own grouping; there is no device test; no fault record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.136 (2026-11-29, build r166)
+## Release 2.136 (2026-11-30, build r166)
 perf_test.js now prints the 6 slowest queries. In 2 more runs the slowest searches (139-183 ms) are no-brand nonsense queries that scan all 2728 records and find nothing; the slowest real query was sungrow 002 at 85-98 ms. Method: automatic timing run, desktop headless, local server; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.135 (2026-11-29, build r165)
+## Release 2.135 (2026-11-30, build r165)
 Added perf_test.js and measured search time and JS heap in headless Chrome on a local server (3 runs, 308 searches each): search p50 7.4-9.2 ms, p95 25.9-34 ms, max 160-205 ms; heap 6.5-7.4 MB after load, 10.6-11.5 MB after the searches. Desktop headless only, not a phone, no network. Method: automatic timing run; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.134 (2026-11-29, build r164)
+## Release 2.134 (2026-11-30, build r164)
 Corrected stale checklist row 7: UI JS errors (item 11) already run in CI through ui_matrix_test.js in the required ci-browser-ui workflow (green on the PR 145 head). Note text in ci_checks.py updated. Method: reading the workflow files and the GitHub run results; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.133 (2026-11-29, build r163)
+## Release 2.133 (2026-11-30, build r163)
 Corrected the 2.132 retrieval finding: the 4 queries that returned nothing (solplanet 6, saj 1, saj 4, saj 7) were a test artifact (source full name with other digits before a single-digit code), not an app defect; typed as saj 1 etc. the right record is returned. New measured numbers on 727 queries: P@1 0.945, Hit@3 1.0, MRR 0.972, 0 not found. Method: automatic search run only; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.132 (2026-11-29, build r162)
+## Release 2.132 (2026-11-30, build r162)
 Regenerated retrieval_metrics.json from a real headless Chrome run of the app's own main search (retrieval_metrics_gen.js, brand name + code, every 3rd coded record, 727 queries): P@1 0.939, Hit@3 0.994, MRR 0.967, 4 not found (single-character numeric codes: solplanet 6, saj 1, saj 4, saj 7), logged as an open defect. Method: automatic search run only; category is the app's own grouping; there is no device test; no record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.131 (2026-11-29, build r161)
+## Release 2.131 (2026-11-30, build r161)
 Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 sources with at least one. New values come from the PDF cover pages (anern, hypones, afore, steca, read with pdftotext on 2026-11-30) or the URL file name (sungrow). ci_checks.py item 16 checks each value against its stored evidence; a test with 3 invented values flagged all 3. One candidate (Hoymiles V1.4) was rejected because it labels an installation map sheet. Per-record model, page and cause remain empty. Method: comparison of each value with its evidence; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.130 (2026-11-29, build r160)
+## Release 2.130 (2026-11-30, build r160)
 Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the sources table (DB user_version 3, file source_meta.json). Values are copied only from the doc text already stored for each source; ci_checks.py item 16 fails if a value is missing from that text (negative control run: an invented value for SMA was flagged). The values were not re-read from the PDFs in this release. Per-record model, page and cause remain empty. Method: comparison of each value with the stored doc text; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.129 (2026-11-29, build r159)
+## Release 2.129 (2026-11-30, build r159)
 search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s). A push run of ci-browser failed once on the runner with a start-up TypeError while the pull-request run on the same commit passed; with the new CI gate that blocked PR 140 until the job was re-run. Cause identified from the job log; the fix is not provable by a single run, only by future CI results. Row 2.7 note updated with the observed block. No app code change. Method: manual review of logs and settings; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.128 (2026-11-29, build r158)
+## Release 2.128 (2026-11-30, build r158)
 A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull request merges into main, so Pages publishes only checked code. Checked on the GitHub page and in the public rules API. Row 2.7 of DIRECTIVE_CHECKLIST.md is PASS (with limit): a blocked merge was not yet observed. No app code change. Method: manual review of settings and API output; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.127 (2026-11-29, build r157)
+## Release 2.127 (2026-11-30, build r157)
 dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ci_last_run.json, which ci_checks.py writes. Row 11 of DIRECTIVE_CHECKLIST.md set to PASS (with limit): the file is from the run made before publishing, not a live Actions feed. Method: ran ci_checks.py and compared the card to its output; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.126 (2026-11-29, build r156)
+## Release 2.126 (2026-11-30, build r156)
 Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) by a faulty edit; they are PARTIAL again. Real count: 6 PASS, 11 PARTIAL of 17 rows, 67.6% with PASS=1 and PARTIAL=0.5. No app code change. Method: manual review of each row's evidence; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.125 (2026-11-29, build r155)
+## Release 2.125 (2026-11-30, build r155)
 Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query shows all of them (54/54 PASS, with a wrong-brand control proving the test can fail). Checklist row 5 set to PASS with a stated limit. Method: headless Chrome UI queries over the app's own fault list; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.124 (2026-11-29, build r154)
+## Release 2.124 (2026-11-30, build r154)
 Search results are now grouped: confirmed (exact code or exact name) and approximate (text similarity or Arabic words) under a separate heading telling the user to verify name and brand. Added separation_test.js (9/9 PASS; fails on the previous build). search_test.js unchanged (exact 122/122, name-only 69/69, negative 10/10, cross-brand 60/60). Method: headless Chrome UI queries; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.123 (2026-11-29, build r153)
+## Release 2.123 (2026-11-30, build r153)
 Added xss_test.js (typed, stored and URL payloads, 12/12 PASS, includes a canary proving the test can fail). The N state label is now a clear warning: not yet reviewed against the official manual, treat as preliminary. The 3 N symptom records (GoodWe 2, APsystems 1) are kept by the user's decision at 17:53, nothing deleted. Method: headless Chrome over the live app files; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.122 (2026-11-29, build r152)
+## Release 2.122 (2026-11-30, build r152)
 Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 same-code groups, all Axpert Fault and Warning pairs of the same number, 0 unexplained; 362 records without a code listed by brand. ci_checks.py item 4 fails on an unexplained conflict or a stale report. PHOTO_TEST_REPORT.md gained the after-2.121 measurement. Method: script over the database; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.121 (2026-11-29, build r151)
+## Release 2.121 (2026-11-30, build r151)
 Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed). Number chooser: values with a decimal point also get a 'without the dot' option, and a hint about letter prefixes. The app never auto-picks a number as a fault code. Method: live-site photo run; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1. A worker prompt wording change was tried, measured with no gain, and rolled back.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.120 (2026-11-29, build r150)
+## Release 2.120 (2026-11-30, build r150)
 ai_consent_test.js and ui_matrix_test.js wait longer for Chrome and print Chrome errors on failure; added ci-browser-ui workflow (runs both tests). No app or data change. Records unchanged 2728.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.119 (2026-11-29, build r149)
+## Release 2.119 (2026-11-30, build r149)
 Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with accept once, accept and remember, or decline. Decline or no choice sends nothing and manual code search keeps working. The usage ping now only runs after remembered consent. Added ai_consent_test.js (14 checks with the AI service requests intercepted). Fixed brand and title touching in list rows and added a gap check to ui_matrix_test.js. Headless emulation only, no real phone. Records unchanged 2728.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.118 (2026-11-29, build r148)
+## Release 2.118 (2026-11-30, build r148)
 Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so devices on Android 9 or older do not show empty boxes. Checked in headless emulation only, no real phone. Other icons are Unicode 6 to 8 and unchanged. Records unchanged 2728.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.117 (2026-11-29, build r147)
+## Release 2.117 (2026-11-30, build r147)
 No data change. Visible UI: browse list rows and the how-to-photograph row are now at least 40px high (were 24px) and the bottom tab labels are 12px (were 10.88px). Found by the new ui_matrix_test.js (5 widths x 5 tabs x light/dark = 50 views): before 42 views with small tap targets and 50 with small text; after 0 and 0, no horizontal overflow, no JS errors. Headless Chrome emulation only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.116 (2026-11-29, build r146)
+## Release 2.116 (2026-11-30, build r146)
 No data change. Added sw_update_test.js: serve the 2.112 build, replace files with the current build, check that one reload shows the new build and cache name, the old cache is deleted, records load, then reload offline and check page and DB load from cache (5/5 PASS). Added load_timing.js: DB ready median 256 ms with schema v2 vs 259 ms with v1 (local, headless Chrome, cold cache, 5 runs). cdpv 240/240 re-run. Headless Chrome only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.115 (2026-11-29, build r145)
+## Release 2.115 (2026-11-30, build r145)
 No data change. Added search_test.js (fixed set: exact code, name only, must-return-nothing, cross-brand leak). It found that the full name of SMA Sunny Island 1413 did not show in the top 8 because short phrase aliases scored like codes; fixed by capping those aliases below a full-name match. After: exact 122/122, name only 69/69, negative 10/10, cross-brand 60/60. Controls unchanged. Headless Chrome only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.114 (2026-11-29, build r144)
+## Release 2.114 (2026-11-30, build r144)
 No data change. SQLite schema v2: each record gets a stable uid (hash of brand, code, name), model_confirmed (0 for all, no model is claimed) and review_method (manual_comparison for V). Old columns identical to v1, checked by comparison. model, source_page, cause stay empty because the data holds no per-record value. DB size 1081344 to 1167360 bytes. Controls unchanged. Headless Chrome only, no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.113 (2026-11-29, build r143)
+## Release 2.113 (2026-11-30, build r143)
 No data change. Added ci_checks.py: JS syntax of all files, JSON, SQLite integrity, SQLite equals source data, duplicate ids and empty-step records, verification classes, service worker file list, report regeneration and cross-file consistency, secret scan, source link reachability (warning only). Browser-based checks (search tests, UI errors) are not in CI yet. No device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.112 (2026-11-29, build r142)
+## Release 2.112 (2026-11-30, build r142)
 No data change. Added report_gen.py (writes current_status.json and CURRENT_STATUS.md from the real data) and consistency_check.py (fails when files disagree on records, brands, V/A/T/C/B/N, version, build, service worker cache). Six old reports got a HISTORICAL banner; stale record counts removed from HANDOFF and ROADMAP. DIRECTIVE_CHECKLIST.md maps the owner's directive items to PASS/FAIL/PARTIAL. Checked by script only; headless Chrome not needed, no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.111 (2026-11-29, build r141)
+## Release 2.111 (2026-11-30, build r141)
 No data change. The PDF report no longer embeds the user's inverter screen image, and the printed report no longer carries the device-test line (Amr 18:46 and 19:46). Checked in headless Chrome only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.110 (2026-11-29, build r140)
+## Release 2.110 (2026-11-30, build r140)
 Removed all OCR: the footer sentence that named it, the unused OCR code in app.js, and the files tesseract.min.js, worker.min.js, worker_v8.js and the old unlinked beta/ copy. Image reading is by the AI path only; code search still works offline. Photo flow checked in headless Chrome with a mocked network (file goes to the AI endpoint, no script errors). No fault data removed.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.109 (2026-11-29, build r139)
+## Release 2.109 (2026-11-30, build r139)
 Visible UI (redesign stage 4): the no-result message is a card with an icon, a title and a hint, and the offline status line is readable in dark theme. Checked with headless Chrome screenshots at 360px, light and dark. Search test unchanged (113 set 107/93). No data change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.108 (2026-11-29, build r138)
+## Release 2.108 (2026-11-30, build r138)
 Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps are a connected timeline, the action buttons fit one row at 360px, and the card link button is readable in dark theme. Checked with headless Chrome screenshots at 360px, light and dark. Search test unchanged (113 set 107/93). No data change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.107 (2026-11-29, build r137)
+## Release 2.107 (2026-11-30, build r137)
 Visible UI: on screens 900px and wider the content column is 880px (was 680px) with larger hero text and stat tiles. At 360px and below the hero, buttons and stat tiles use tighter sizes (320px checked). Checked with headless Chrome screenshots at 1280px and 320px. Search test unchanged (113 set 107/93). No data change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.106 (2026-11-29, build r136)
+## Release 2.106 (2026-11-30, build r136)
 Visible UI: the brand strip is now a toggle button (count and selected brand shown, aria-expanded, state remembered, animated, respects reduced motion) that opens a two-column brand grid. The result card header was rebuilt (code chip, right-aligned title, favourite button in the corner, spacing and type tokens). Checked with headless Chrome screenshots at 360px. Search tests unchanged (113 set 107/93, 240 mixed 240/240, typo 84, brand-in-text 100). No data change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.105 (2026-11-29, build r135)
+## Release 2.105 (2026-11-30, build r135)
 Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme buttons sit in their own row (44px touch size kept). Checked with headless Chrome screenshots at 360px, light and dark. No data or search change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.104 (2026-11-29, build r134)
+## Release 2.104 (2026-11-30, build r134)
 When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius). 70 test queries in headless Chrome (not a real phone): found 64 to 70, top result 62 to 70. Other test sets unchanged. Records unchanged.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.103 (2026-11-29, build r133)
+## Release 2.103 (2026-11-30, build r133)
 Search now recognises codes typed with an underscore (F_26, ID_003). 47 test queries in headless Chrome (not a real phone): found 30 to 47, top result 28 to 45. Other test sets unchanged. Records unchanged.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.102 (2026-11-29, build r132)
+## Release 2.102 (2026-11-30, build r132)
 If the last typed word is not a known word and the earlier words match a record name exactly, search now matches records that have a word starting with it (for example 'Leakage current sampl'). Headless Chrome, 47 no-code queries with the last word cut to about 70 percent: found 14 to 29, top-1 11 to 25. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98, filler set 104, reversed-order set 105, brand-in-text set 100. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.101 (2026-11-29, build r131)
+## Release 2.101 (2026-11-30, build r131)
 When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now retries with that brand selected and the brand word removed, so the name match works. Headless Chrome, 113 no-code queries prefixed with the brand name and no brand picked: found 80 to 100, top-1 65 to 81. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98, filler set 104, reversed-order set 105. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.100 (2026-11-29, build r130)
+## Release 2.100 (2026-11-30, build r130)
 When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in any order. Headless Chrome, 113 no-code queries with the word order reversed: found 89 to 105, top-1 65 to 80. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98. Filler-word set went 99 to 104 found as a side effect. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.99 (2026-11-29, build r129)
+## Release 2.99 (2026-11-30, build r129)
 When a text query finds nothing, search retries without conversational filler words (my, shows, please, help, inverter, and similar) before the other fallbacks. Headless Chrome, 113 queries from the no-code set wrapped as 'my inverter shows ... please help': found 81 to 99, top-1 67 to 82. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3). Note: the ZCS 3PH HYD30000-60000 ZSR manual was checked and not added, because its table has misaligned description cells.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.98 (2026-11-29, build r128)
+## Release 2.98 (2026-11-30, build r128)
 Search now corrects typos (1 edit, 2 edits for words of 9+ letters) in words of 5+ letters against the app's own vocabulary (names, aliases, brand words) before matching. Headless Chrome, 98 typo queries made from the 113 no-code set: found 18 to 84, top-1 16 to 71. Controls unchanged: 113 set 107 found / 93 top-1, 240 mixed 240 of 240. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.97 (2026-11-29, build r127)
+## Release 2.97 (2026-11-30, build r127)
 Added Zucchetti ZCS Azzurro 1PH HYD3000-HYD6000-ZP1 (125 records, official manual section 12; V by record-by-record comparison of code, name and fix text against the manual; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1). Left out: ID865 and ID903 (no solution in the manual), reserved entries ID100, ID189, ID401-432, and rows with no readable code. Search unchanged this round apart from the brand keywords.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.96 (2026-11-29, build r126)
+## Release 2.96 (2026-11-30, build r126)
 Search: name aliases written in camel case (FanFault3, TempFault_Bat) now also match when typed with spaces, underscores or in lower case (fan fault 3, temp fault bat). ZCS set of 10 queries: found 3 to 10 (loose check: text appears in a card). Controls unchanged: 113-query set 107 found 93 top-1, 240 mixed set 240 of 240. Data unchanged.
 - Verification column now: V 2565, A 3, T 32, C 0, B 0, N 3 (total 2603). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.95 (2026-11-29, build r125)
+## Release 2.95 (2026-11-30, build r125)
 Added Zucchetti ZCS Azzurro HYD5000-HYD20000-ZSS (121 records, official manual section 6, V by record-by-record comparison of code, name and fix text against the manual; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1). Search: with a brand selected, prefixed codes such as id42 and ID 42 now find ID042 (zcs set of 25 queries: found 9 to 23, the remaining 2 are test artefacts; controls unchanged: 113 set 107 found 93 top-1, 240 mixed set 240).
 - Verification column now: V 2565, A 3, T 32, C 0, B 0, N 3 (total 2603). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.94 (2026-11-29, build r124)
+## Release 2.94 (2026-11-30, build r124)
 Search fix. With a brand selected, a one-digit code written inside a sentence (for example code 3 on display, error 1 on screen, E8 shows) returned no result, because only digits at the end of the text were read. A single digit after code, error, fault, alarm, err, e or f is now read as the code. Measured in headless Chrome with the brand selected, 132 queries built from every one-digit code in the database (3 phrasings each): found 44 to 132. Control sets: 113 name-only queries unchanged (107 found, 93 top-1); 240 random mixed-format queries found 237 to 240. The check counts a hit when the record code appears in a result card (loose match). Desktop headless Chrome, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482. No new brand: Kehua SPI-B official PDF not reachable (the chint.it link returns an HTML page, the Kehua support page lists no PDF); third-party copies are not used.
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.93 (2026-11-29, build r123)
+## Release 2.93 (2026-11-30, build r123)
 UI improvement. The search showed only the first 8 matches and gave no sign that more existed. It now adds one line under the cards when the total is higher: first 8 of N, with a hint to type the full code or pick the brand. Measured in headless Chrome at 360 px width: query Output overload with no brand shows 8 of 13, query Overload shows 8 of 11, single-code and two-card searches show no line (no false notes), no horizontal overflow in any of the 5 checks. Desktop headless Chrome only, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482. No new brand this round: KSTAR KSG-25-40KT manual has no fault table, E5KS-D22 table appears to repeat the E4KT codes already in the app (not added to avoid duplicates).
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.92 (2026-11-29, build r122)
+## Release 2.92 (2026-11-30, build r122)
 Search ranking fix. When a query matched several records with the same score (for example the text Output overload, which matches the alias Overload of many brands), the longer, more specific alias or name now ranks higher. Measured in headless Chrome, no brand selected, 56 queries for the 31 Alpha ESS codes (31 by code, 25 by name with spaces): found 55 to 56, top-1 50 to 54. Control set of 113 name-only queries (/tmp/nocode.json style): found 107 and top-1 93 before and after, no regression. Desktop headless Chrome only, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482.
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.91 (2026-11-29, build r121)
+## Release 2.91 (2026-11-30, build r121)
 Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS SMILE-T10 Installation Manual V05.1, section 10.2.1. Method: each code, name and step was compared record by record with the manual text and the rendered table pages; merged table rows were checked on the images. Category is the app's own grouping. No device test was done. V meaning relayed by the parent at 19:46 after Amr answered 1. Battery LED tables (10.2.2, 10.2.3) are not included. Database 2482 records, 62 brands, 0 mismatches. No non-data improvement this round. Solinteg 29 re-check logged (0 defects).
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.90 (2026-11-29, build r120)
+## Release 2.90 (2026-11-30, build r120)
 SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text). All 37 codes present. Names of codes 49, 61 and 62 now use the manual's short names. Method: code-by-code comparison of names by script and of steps by reading; category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.89 (2026-11-29, build r119)
+## Release 2.89 (2026-11-30, build r119)
 Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 pass, 1 fail, plus the number of logged round sections), the last logged database check and the improvements list (latest 15 changelog entries). Checked by rendering dev.html in headless Chrome at 420px width and reading the screenshot. Removed a release-script line that wrote 'UI spot checks passed' into every TEST_REPORT round entry (it was not true for rounds without a UI test).
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.88 (2026-11-29, build r118)
+## Release 2.88 (2026-11-30, build r118)
 Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: version, build, date, record count (2401), brand count (60), T/C/B counts and the release list were never refreshed. New devgen.py rebuilds all of them from inverterfix.db and CHANGELOG.md on every release; the dashboard heading no longer has a fixed record count. Checked by reading the regenerated file. Anern 37 and SAJ 37 re-checked against official manuals (see REVIEW_DEFECT_LOG.md).
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.87 (2026-11-29, build r117)
+## Release 2.87 (2026-11-30, build r117)
 New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official KSTAR manual, sections 7.3.1 and 7.3.2 (kstarnewenergy.com). Every name and step compared with the manual text (0 of 50 unmatched); merged table rows checked on the rendered pages. BMS alarms W14-W18 and W21-W24 are not included. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Additions reopened by Amr at 07:54. Counts V 2413, A 3, T 32, N 3, total 2451, 61 brands.
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.86 (2026-11-29, build r116)
+## Release 2.86 (2026-11-30, build r116)
 Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix text): 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Search: a name phrase of 10+ characters now matches names containing it (113 sample: found 98 to 107). Counts V 2363, A 3, T 32, N 3, total 2401.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.85 (2026-11-29, build r115)
+## Release 2.85 (2026-11-30, build r115)
 Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix text): 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Search: a name phrase now finds records when no other match exists (113 sample: found 81 to 98). Counts V 2363, A 3, T 32, N 3, total 2401.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.84 (2026-11-29, build r114)
+## Release 2.84 (2026-11-30, build r114)
 Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, name, fix text). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. 1 record fixed: Livoltek EPS Short Fault. Counts V 2363, A 3, T 32, N 3, total 2401.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.83 (2026-11-29, build r113)
+## Release 2.83 (2026-11-30, build r113)
 Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault reference table and troubleshooting table): 25 now V, 0 defects. Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.82 (2026-11-29, build r112)
+## Release 2.82 (2026-11-30, build r112)
 Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages (support.huawei.com, EDOC1100345192): 47 now V, 28 corrected (one wrong current value fixed, partial text completed, stray page text removed). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2338, A 28, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.81 (2026-11-29, build r111)
+## Release 2.81 (2026-11-30, build r111)
 Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code pages (code, name, behaviour and remedy text): 96 now V, 2 fixed (311 non-manual advice labelled, 581 full manual text). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2291, A 75, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.80 (2026-11-29, build r110)
+## Release 2.80 (2026-11-30, build r110)
 SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, name and every sentence both ways). 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. No style or search change this round (search measured 117 of 117 found).
 - Verification column now: V 2195, A 171, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.79 (2026-11-29, build r109)
+## Release 2.79 (2026-11-30, build r109)
 SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows (script match per event number plus hand reading of flagged records). 3 CORE1 records fixed (one missing sentence, two code labels listing codes the manual lacks); search for those unlisted codes now returns nothing (measured). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2085, A 281, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.78 (2026-11-29, build r108)
+## Release 2.78 (2026-11-30, build r108)
 SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows. 10 records fixed: removed unlabelled extras and inline labels, added missing manual sentences. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. No style change this round.
 - Verification column now: V 1977, A 389, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.77 (2026-11-29, build r107)
+## Release 2.77 (2026-11-30, build r107)
 FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the block of the same alarm ID, cause tables read by hand). 23 records fixed: empty Impact labels, stray cause-ID fragments, missing steps of other cause IDs, missing notes. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. No style change this round.
 - Verification column now: V 1951, A 415, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.76 (2026-11-29, build r106)
+## Release 2.76 (2026-11-30, build r106)
 Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3. 7 records fixed (inline technician labels and extras replaced by manual text plus a separate technician line). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: stronger button borders under prefers-contrast more (headless Chrome emulation only).
 - Verification column now: V 1909, A 457, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.75 (2026-11-29, build r105)
+## Release 2.75 (2026-11-30, build r105)
 Lux 38 records compared one by one (code, name, fix text) with the official LXP 3-6K manual section 6.1.3. No manual defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: stronger input borders under prefers-contrast more (headless Chrome emulation only).
 - Verification column now: V 1851, A 515, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.74 (2026-11-29, build r104)
+## Release 2.74 (2026-11-30, build r104)
 Deye US 28 records compared one by one (code, name, fix text) with the official SUN-8/15K-SG01HP3-US-AM2 manual Chart 7-1. 3 records fixed (F16, F23, F20: unlabelled extras removed, technician line added). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: forced-colors button borders (headless Chrome emulation only).
 - Verification column now: V 1813, A 553, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.73 (2026-11-29, build r103)
+## Release 2.73 (2026-11-30, build r103)
 Sunsynk 28 records compared one by one (code, name, fix text) with the official LP Three-Phase IP65 manual v7 error table. 2 records fixed (F07, F10: unlabelled extra removed, technician line added). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: tabular-nums on result headings (computed style only).
 - Verification column now: V 1785, A 581, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.72 (2026-11-29, build r102)
+## Release 2.72 (2026-11-30, build r102)
 Release 2.72: EG4 38 records marked V by a record-by-record comparison of code, name and fix text with sections 4.3.1 and 4.4 of the official EG4 12kPV Troubleshooting and Maintenance Guide v1.2.8 (no manual defects; a grammar typo fixed in 23 records). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added text-wrap pretty (computed value tested in headless Chrome, no real phone).
 - Verification column now: V 1757, A 609, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.71 (2026-11-29, build r101)
+## Release 2.71 (2026-11-30, build r101)
 Release 2.71: Growatt 18 records marked V by a record-by-record comparison of code, name and fix text with the official Growatt Troubleshooting for TL&MTL Ver 1.3 (3 records gained missing manual steps). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added accent-color (computed value tested in headless Chrome, no visible effect measured).
 - Verification column now: V 1719, A 647, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.70 (2026-11-29, build r100)
+## Release 2.70 (2026-11-30, build r100)
 Release 2.70: Must 43 records marked V by a record-by-record comparison of code, name and fix text with the fault code table, warning table and Trouble Shooting page of the official Must manual (unlabelled extras relabelled as added notes). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added smooth scrolling when reduced motion is not requested (headless Chrome tested, no real phone).
 - Verification column now: V 1701, A 665, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.69 (2026-11-29, build r99)
+## Release 2.69 (2026-11-30, build r99)
 Release 2.69: Studer 32 records marked V by a record-by-record comparison of code, name and fix text with the Troubleshooting table of the official Xtender manual V1.3.1 (no defects). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added scroll-padding-bottom (headless Chrome tested, no real phone).
 - Verification column now: V 1658, A 708, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.68 (2026-11-29, build r98)
+## Release 2.68 (2026-11-30, build r98)
 Release 2.68: SOFAR 59 records marked V by a record-by-record comparison of code, name and fix text with Table 7-1 of the official HYD 3K~6K-ES manual (38 records cleaned of unlabelled extras). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added format-detection telephone=no (headless Chrome tested, no real phone).
 - Verification column now: V 1626, A 740, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.67 (2026-11-29, build r97)
+## Release 2.67 (2026-11-30, build r97)
 Release 2.67: Sol-Ark 12K 33 records promoted to V by record-by-record comparison of code, name and fix text with the official manual error code table (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). No defects. text-size-adjust 100%.
 - Verification column now: V 1567, A 799, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.66 (2026-11-29, build r96)
+## Release 2.66 (2026-11-30, build r96)
 Release 2.66: Axpert 28 records promoted to V by record-by-record comparison of code, name and fix text with the official manual (fault list p40, warning list p41, Trouble Shooting table p45) (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 11 fault records gained the manual's remedy rows. touch-action manipulation on controls.
 - Verification column now: V 1534, A 832, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.65 (2026-11-29, build r95)
+## Release 2.65 (2026-11-30, build r95)
 Release 2.65: Growatt XH 23 records promoted to V by record-by-record comparison of code, name and fix text with the official manual sections 11.2 to 11.4 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). No defects. Skip-to-content link for keyboard users.
 - Verification column now: V 1506, A 860, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.64 (2026-11-29, build r94)
+## Release 2.64 (2026-11-30, build r94)
 Release 2.64: Deye SG04LP3 25 records promoted to V by record-by-record comparison of code, name and fix text with the official manual Chart 7-1 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 5 unlabelled extras removed or labelled, 1 missing manual step added. Search key on phone keyboards.
 - Verification column now: V 1483, A 883, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.63 (2026-11-29, build r93)
+## Release 2.63 (2026-11-30, build r93)
 Release 2.63: Schneider Conext SW 30 records promoted to V by record-by-record comparison of code, name and fix text with the official manual 975-0638-01-03 tables 5-3 and 5-4 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 7 small non-manual extras removed. Larger touch targets on phones.
 - Verification column now: V 1458, A 908, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.62 (2026-11-29, build r92)
+## Release 2.62 (2026-11-30, build r92)
 Release 2.62: Victron 25 records promoted to V by record-by-record comparison of code, name and fix text with the official VE.Bus Error Codes page (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). Added a visible keyboard focus ring.
 - Verification column now: V 1428, A 938, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.61 (2026-11-29, build r91)
+## Release 2.61 (2026-11-30, build r91)
 r91: GoodWe 17 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Two unlabelled extras removed from steps.
 - Verification column now: V 1403, A 963, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.60 (2026-11-29, build r90)
+## Release 2.60 (2026-11-30, build r90)
 r90: APsystems 4 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also autocorrect off on the code and search inputs.
 - Verification column now: V 1386, A 980, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.59 (2026-11-29, build r89)
+## Release 2.59 (2026-11-30, build r89)
 r89: Solis 27 moved to V after fixing one wrong record (UN-G-V01/02) and removing unlabelled extras from 9 steps. Method: record-by-record comparison of code, name and fix text against the official manual (rendered table page). Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1382, A 984, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.58 (2026-11-29, build r88)
+## Release 2.58 (2026-11-30, build r88)
 r88: Afore 28 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual (rendered table pages). Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1355, A 1011, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.57 (2026-11-29, build r87)
+## Release 2.57 (2026-11-30, build r87)
 r87: EPEVER UP-Hi 30 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also a prefers-reduced-motion rule in style.css.
 - Verification column now: V 1327, A 1039, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.56 (2026-11-29, build r86)
+## Release 2.56 (2026-11-30, build r86)
 r86: EPEVER IPower 5 and Enphase 5 moved to V (10). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Enphase flashing red record now includes the IQ 7A voltage exception from the manual.
 - Verification column now: V 1297, A 1069, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.55 (2026-11-29, build r85)
+## Release 2.55 (2026-11-30, build r85)
 r85: CPS 15 and Solplanet 11 moved to V (26). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also meta description and noscript message in index.html.
 - Verification column now: V 1287, A 1079, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.54 (2026-11-29, build r84)
+## Release 2.54 (2026-11-30, build r84)
 - V promotion (record-by-record comparison with the official KACO blueplanet 3.0 to 20.0 NX3 M2 manual, sections 10.5 Error code and the LED table): KACO 15 of 15 (No LED, Melted terminals, E03, E05, E34, E35, E36, E37, E38, E40, E46, E48, E65, E69, W165). All steps were read against the manual; the manual's merged blocks (E03-E05, E34/E48, E36/E38) are shared by the paired records as in the manual. Defects found: none. The manual covers the NX3 M2 family only. Category is the app's own grouping. No device test. Re-check of older V brands this round: Kostal 129 of 129 still match by script. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1261, A 1105, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.53 (2026-11-29, build r83)
+## Release 2.53 (2026-11-30, build r83)
 - V promotion (record-by-record comparison with the official Hoymiles HMS-300/350/400/450/500-1T single-phase microinverter manual, section 6.1 Troubleshooting List): Hoymiles 21 of 21 (codes 121, 124, 125, 127, 129, 130, 141 to 149, 205, 207, 209, 213, 215, 216). Every code, name and handling step was read against the table; a word-coverage script found 0 words in the records that are absent from the manual page. Defects found: none. Not in the app because new records are frozen: manual code range 301-314 (device failure). The manual covers the HMS-xxx-1T family; other Hoymiles families were not compared. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1246, A 1120, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.52 (2026-11-29, build r82)
+## Release 2.52 (2026-11-30, build r82)
 - V promotion (record-by-record comparison with the official REFUsol 20K-3T/25K-3T/33K-3T/50K-4T manual, alarm table, IDs 01 to 69): REFUsol 41 of 41. Every code, name, description and solution was read against the table; merged Solution cells (01-04, 06-07, 10-11, 15-24, 49-55, 65-70) were checked, and the 57-59 merged cell was checked on the rendered page image. Defect found and fixed: records 58 and 59 lacked the first sentence of the shared 57-59 Solution cell. Not in the app, because new records are frozen: manual IDs 25, 26, 27, 70, 71, 74 to 77 and 81 to 97 (logged here for later). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1225, A 1141, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.51 (2026-11-29, build r81)
+## Release 2.51 (2026-11-30, build r81)
 - V promotion (record-by-record comparison with the official INVT three-phase grid-connected inverter manual, chapter 7 Fault isolation, Table 7-1 fault codes and Table 7-2 alarm codes): INVT 51 of 51 (47 fault records, 4 alarm records covering fan 01-01 to 01-10, 02-01, 02-02 and string current 03-01 to 03-20). Script check: the 47 fault display codes in Table 7-1 equal the 47 fault codes in the app, both directions; all 32 alarm display codes of Table 7-2 are covered by the 4 alarm records. Names were read against the manual by hand. The manual gives no remedy for any code, only a request to contact the supplier with model, serial number, versions and fault code, which is exactly what each record says. Defects found: none. Note: display code 33-04 is used by the manual for both underfrequency level 2 and overfrequency level 2, kept as one record that says so. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1184, A 1182, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.50 (2026-11-29, build r80)
+## Release 2.50 (2026-11-30, build r80)
 - V promotion (record-by-record comparison with the official Delta RPI-M15A/M20A manual, section 7, Tables 7-1 error, 7-2 warning, 7-3 fault): Delta 43 of 43. The manual lists names only, no numeric codes, so the code field is empty. All 43 names match the manual tables; every step was compared with the Action column by a word-coverage script and by hand. Defects found: the closing line 'If it persists, contact Delta service.' was not in the manual and is now labelled 'Added note (not from the manual)'; the NTC1-4 and Temperature Low records now carry the component references from the manual (RTM1, RTB1, RTG1, RTH1). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1133, A 1233, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.49 (2026-11-29, build r79)
+## Release 2.49 (2026-11-30, build r79)
 - V promotion (record-by-record comparison with the official StecaGrid 20000/23000 3ph manual, section 7.5 List of Fault Messages): Steca 54 of 54. The manual table is a three-column layout (name, description, action) that the text extraction interleaves, so the check was done by hand for all 54 records (code, name, description and action read against the block of each code); a word-coverage script was used only as a screen and was not relied on. Defects found: none. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1090, A 1276, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.48 (2026-11-29, build r78)
+## Release 2.48 (2026-11-30, build r78)
 - SRNE 57 records rewritten to the official HESP 16-20kW manual (7.1 Fault Codes: name, description, affects output; 7.2 Troubleshooting: cause and remedy for 11 codes) and promoted A to V (record-by-record comparison; every manual-labelled line checked word by word against the manual text). The manual has no fix steps for the other 46 codes, so those records now show the manual description plus the manual's general text; the earlier advice is kept only as lines labelled 'Added note (not from the manual)'. Decision to use this approach: parent relay 01:00 (user standing instruction 'do the right thing, do not ask me' for design details). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1036, A 1330, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.47 (2026-11-29, build r77)
+## Release 2.47 (2026-11-30, build r77)
 - Offline improvement (tested): verif.js was missing from the service worker precache list (index loads it through dbload.js before the worker controls the page, so it was not cached either). Added it. Test in headless Chrome over the real site files: cache list before had 11 files without verif.js, after has verif.js; going offline and reloading shows the app with 2398 verification entries loaded and 136 brand options. No real-phone test.
 - Review: no V promotion this round. Findings: SRNE manual lists only code, name and a short description, so most of the 57 SRNE steps are not from the manual (logged). Fronius needs the class 3-12 status pages, only class 1 is available locally.
 - Verification column now: V 979, A 1387, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.46 (2026-11-29, build r76)
+## Release 2.46 (2026-11-30, build r76)
 - V promotion (record-by-record comparison with the official ABB UNO-DM manual, chapter 8 Alarm Messages): ABB 79 of 80. Method: script finds the manual block of each code and measures how much of each name and fix step is in that block (all 79 at 85 percent or more, or read by hand); 9 flagged records and a random 10 of the rest were read by hand against the manual. W005 stays A (see REVIEW_DEFECT_LOG.md). Note: 'Switch the inverter off (AC and DC) and back on' adds the words (AC and DC) to the manual's 'switched off and back on'. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 979, A 1387, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
 
-## Release 2.45 (2026-11-29, build r75)
+## Release 2.45 (2026-11-30, build r75)
 - Review quality system added (REVIEW_QUALITY_SYSTEM.md, REVIEW_DEFECT_LOG.md): per-record checklist, acceptance criteria, sampling, defect log.
 - V promotion by record-by-record comparison with the official manuals (code, name, fix text; each record checked against the row of its own code by script, odd lines by hand): Kostal 129 (event list G1/G2; one defect fixed in 5055: a table footnote mark was glued into a step), SolarEdge 117 (2 records, 2x1A and 2x1C, stay A: the manual gives no name for them), Studer 34 of 66 (the other 32 stay A: manual table breaks across pages, not yet hand-checked). Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 900, A 1466, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

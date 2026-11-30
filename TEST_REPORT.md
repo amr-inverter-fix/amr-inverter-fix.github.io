@@ -205,25 +205,25 @@ Run: 7 checks, 6 passed, 1 failed and fixed (the open ping was skipped by an onL
 ## r73 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V620 A1746 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r75 (2026-11-29)
+## r75 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V900 A1466 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r76 (2026-11-29)
+## r76 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V979 A1387 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r77 (2026-11-29)
+## r77 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V979 A1387 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r78 (2026-11-29)
+## r78 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1036 A1330 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r79 (2026-11-29)
+## r79 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1090 A1276 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r79 mobile layout check (headless Chrome, CDP emulation)
 Widths 320, 360 and 412 px: page scrollWidth equals viewport width before and after a search, and no element extends past the right edge. Result: no horizontal overflow at any width. Emulated viewport only, not a real phone.
 
-## r80 (2026-11-29)
+## r80 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1133 A1233 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r80 load speed measurement (headless Chrome, local server, CPU throttled 4x, 3 loads)
@@ -232,69 +232,69 @@ DOMContentLoaded 146 to 222 ms, load event 146 to 295 ms. Measurement only, no c
 ## r81 accessibility audit (headless Chrome, CDP, 190 focusable elements)
 Buttons, links, inputs and selects without an accessible name: 0. Images without alt attribute: 0. html lang=ar, dir=rtl. No code change needed. Automated name check only, not a screen reader test.
 
-## r81 (2026-11-29)
+## r81 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1184 A1182 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r82 (2026-11-29)
+## r82 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1225 A1141 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r83 printed report check (headless Chrome, CDP printToPDF)
 Search Hoymiles code 141, open the report from the result card, print to PDF: 2 A4 pages, header, reference number, date, brand, code and fault name present in the PDF text. Print dialog itself not exercised (window.print replaced in the test), emulated browser only.
 
-## r83 (2026-11-29)
+## r83 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1246 A1120 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r84 regression re-check of older V brands (scripts run against the live data)
 Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and ABB blocks re-read by the same scripts, no change found. Automated re-check only.
 
-## r84 (2026-11-29)
+## r84 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1261 A1105 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r85 (2026-11-30)
 - Non-data improvement: index.html gets a meta description and a noscript message. Mobile overflow test at 320/360/412 px: no overflow, 0 wide cards. Print report test: pdf 113352 bytes, report built (1725 chars).
 - CPS 15: word-coverage script over manual Table 7-2 plus hand check; only connective words differ. Solplanet 11: hand check against the troubleshooting table; code 6 is listed in both the presumable list and the permanent fault group in the manual, so both records are faithful.
 
-## r85 (2026-11-29)
+## r85 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1287 A1079 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r86 (2026-11-30)
 - EPEVER IPower 5 and Enphase 5 compared by hand with the manual LED table, protection table, troubleshooting table and the Enphase LED, DC Resistance Low and Inoperable Microinverter sections. One defect (IQ 7A voltage exception), fixed and logged. No non-data improvement this round.
 
-## r86 (2026-11-29)
+## r86 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1297 A1069 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r87 (2026-11-30)
 - EPEVER UP-Hi 30 compared with manual table 5.1 (checked on the rendered page 52: code column is 7-segment 3-character codes, indicators, buzzer) and 5.2 Solutions. No defects. The manual also lists 4 BMS status rows (full charge, charge protection, discharge protection, limit current) that the app does not have; not added (records frozen).
 - Improvement: style.css prefers-reduced-motion rule. Tested: page loads with the rule, no horizontal overflow at 320/360/412 px, 1 result card rendered at each width. The reduced-motion effect itself was not measured.
 
-## r87 (2026-11-29)
+## r87 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1327 A1039 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r88 (2026-11-30)
 - Afore 28 records compared with the fault tables on manual pages 39-45 (rendered pages read; merged Description and Solution cells checked, including A22-A56, B09-B32, E01-E60 groups). Names, groupings, descriptions and solutions match. No defects. The manual also lists E56-E60 and F01-F20 rows that the app does not have; not added (records frozen).
 - No non-data improvement this round. ABB checker script re-run as a partial re-check: it only lists the flagged records already reviewed by hand in r76; I did not re-read all 79.
 
-## r88 (2026-11-29)
+## r88 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1355 A1011 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r89 (2026-11-30)
 - Solis 27 compared with manual Table 9.1 (rendered page 46-47 read, merged rows checked). One defect: UN-G-V01/02 had the OV-G-V cable advice instead of the manual row it shares with OV-G-F, UN-G-F and G-IMP. Fixed. Also 9 steps lost unlabelled extras. The manual also lists the "No power" and "LCD show initializing" rows that the app does not have; not added (records frozen). Defect logged in REVIEW_DEFECT_LOG.md.
 - No non-data improvement this round.
 
-## r89 (2026-11-29)
+## r89 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1382 A984 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r90 (2026-11-30)
 - APsystems 4 LED records compared with manual sections 6.1.1 to 6.5 (LED table, GFDI, ECU_APP, installer EMA, safety notes). Faithful, no defects. The fifth APsystems record (startup, no ten green blinks) stays N on purpose: the manual gives no failure state for it.
 - Improvement: the code and search inputs now have autocapitalize, autocorrect off and spellcheck off, so phone keyboards do not change codes like E36. Tested: attributes present in the served page (2 inputs), page loads, 1 result card and no overflow at 320/360/412 px. Not tested on a real phone keyboard.
 
-## r90 (2026-11-29)
+## r90 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1386 A980 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r91 (2026-11-30)
 - GoodWe 17 compared with manual section 6 Troubleshooting (table read in layout text, rows and the grouped "Inverter Failure" row checked). Faithful except 2 unlabelled extras, removed and logged. The 2 GoodWe symptom records stay N. No non-data improvement this round.
 
-## r91 (2026-11-29)
+## r91 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1403 A963 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r92 (2026-11-30)
@@ -304,7 +304,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r92 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1428 A938 T32 C0 B0 N3.
 
-## r92 (2026-11-29)
+## r92 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1428 A938 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r93 (2026-11-30)
@@ -314,7 +314,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r93 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1458 A908 T32 C0 B0 N3.
 
-## r93 (2026-11-29)
+## r93 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1458 A908 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r94 (2026-11-30)
@@ -324,7 +324,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r94 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1483 A883 T32 C0 B0 N3.
 
-## r94 (2026-11-29)
+## r94 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1483 A883 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r95 (2026-11-30)
@@ -334,7 +334,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r95 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1506 A860 T32 C0 B0 N3.
 
-## r95 (2026-11-29)
+## r95 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1506 A860 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r96 (2026-11-30)
@@ -344,7 +344,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r96 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1534 A832 T32 C0 B0 N3.
 
-## r96 (2026-11-29)
+## r96 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1534 A832 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r97 (2026-11-30)
@@ -355,7 +355,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r97 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Expected column: V1567 A799 T32 C0 B0 N3.
 
-## r97 (2026-11-29)
+## r97 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1567 A799 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r98 (2026-11-30)
@@ -363,7 +363,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: format-detection telephone=no meta tag (stops mobile browsers turning code numbers into phone links). Tested in headless Chrome: tag present in the page; overflow test at 320, 360, 412 px shows no wide elements. Effect on a real phone not tested.
 - db_check OK, db_verify 0 mismatches. Expected column: V1626 A740 T32 C0 B0 N3.
 
-## r98 (2026-11-29)
+## r98 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1626 A740 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r99 (2026-11-30)
@@ -371,7 +371,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: html scroll-padding-bottom 86px (bottom nav height 68px plus 18px) so a focused field is not hidden under the bottom nav. Tested in headless Chrome: computed value 86px; overflow test at 320, 360, 412 px shows no wide elements. Scrolling behaviour on a real phone not tested.
 - db_check OK, db_verify 0 mismatches. Expected column: V1658 A708 T32 C0 B0 N3.
 
-## r99 (2026-11-29)
+## r99 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1658 A708 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r100 (2026-11-30)
@@ -379,7 +379,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: html scroll-behavior smooth when the user has not asked for reduced motion. Tested in headless Chrome: computed value smooth; overflow test at 320, 360, 412 px shows no wide elements. Feel on a real phone not tested.
 - db_check OK, db_verify 0 mismatches. Expected column: V1701 A665 T32 C0 B0 N3.
 
-## r100 (2026-11-29)
+## r100 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1701 A665 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r101 (2026-11-30)
@@ -387,7 +387,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: accent-color on the page root. Computed value rgb(15,122,85) tested on all inputs and selects in headless Chrome; overflow test at 320, 360, 412 px shows no wide elements. The app has no checkbox, radio or range control, so no visible effect was found; this is a style default only, not a measured gain.
 - db_check OK, db_verify 0 mismatches. Expected column: V1719 A647 T32 C0 B0 N3.
 
-## r101 (2026-11-29)
+## r101 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1719 A647 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r102 (2026-11-30)
@@ -395,7 +395,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: text-wrap pretty on result list items. Tested in headless Chrome: computed value pretty on a result item; overflow test at 320, 360, 412 px shows no wide elements. Chrome only balances line ends when it supports the property; effect on real phones not tested.
 - db_check OK, db_verify 0 mismatches. Expected column: V1757 A609 T32 C0 B0 N3.
 
-## r102 (2026-11-29)
+## r102 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1757 A609 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r103 (2026-11-30)
@@ -403,7 +403,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: tabular-nums on result headings. Only the computed style was checked in headless Chrome (tabular-nums); measured digit width did not change (48.375 px for 1111 and 0000), so no visible effect was shown. Counted as a small style hardening, not a measured improvement. Existing overflow-wrap test (360 px, 120-char unbroken text) shows no horizontal overflow.
 - db_check OK, db_verify 0 mismatches. Expected column: V1785 A581 T32 C0 B0 N3.
 
-## r103 (2026-11-29)
+## r103 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1785 A581 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r104 (2026-11-30)
@@ -411,7 +411,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: forced-colors (high contrast mode) border for buttons and chips. Tested in headless Chrome with forced-colors emulation: button border 0px none before, 1px solid after; with the rule switched off as a control, 0px again. Not tested on a real phone or a real Windows high contrast theme.
 - db_check OK, db_verify 0 mismatches. Expected column: V1813 A553 T32 C0 B0 N3.
 
-## r104 (2026-11-29)
+## r104 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1813 A553 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r105 (2026-11-30)
@@ -419,7 +419,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: stronger input borders when the system asks for more contrast (prefers-contrast: more). Tested in headless Chrome with the media feature emulated: code input border 1px before, 2px after. Not tested on a real phone.
 - db_check OK, db_verify 0 mismatches. Expected column: V1851 A515 T32 C0 B0 N3.
 
-## r105 (2026-11-29)
+## r105 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1851 A515 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r106 (2026-11-30)
@@ -427,7 +427,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Change: stronger borders on chips and buttons under prefers-contrast: more. Headless Chrome with the media feature emulated: chip border 1px light grey before, 2px dark after. Not tested on a real phone.
 - db_check OK, db_verify 0 mismatches. Expected column: V1909 A457 T32 C0 B0 N3.
 
-## r106 (2026-11-29)
+## r106 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1909 A457 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r107 (2026-11-30)
@@ -435,7 +435,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Improvement: none kept this round. scrollbar-gutter stable was tested in headless Chrome (900 px window, 4000 px content): input width 616 px before and after, no measurable layout shift in either case, so it was reverted and not claimed.
 - db_check OK, db_verify 0 mismatches. Expected column: V1951 A415 T32 C0 B0 N3.
 
-## r107 (2026-11-29)
+## r107 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1951 A415 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r108 (2026-11-30)
@@ -444,7 +444,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Improvement: none kept. Line length on a 1600 px window was measured in headless Chrome: content already capped at 680 px, about 57 characters per line at 16 px, so no change was needed.
 - db_check OK, db_verify 0 mismatches. Expected column: V1977 A389 T32 C0 B0 N3.
 
-## r108 (2026-11-29)
+## r108 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V1977 A389 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r109 (2026-11-30)
@@ -452,7 +452,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Improvement (search accuracy): codes 3403 and 3804 no longer return a CORE1 card (headless Chrome, brand smacore1: 3403 1 result before, 0 after; 3804 1 before, 0 after; 3404 and 3805 still 1). Comma code lists use the existing app range logic.
 - db_check OK, db_verify 0 mismatches. Expected column: V2085 A281 T32 C0 B0 N3.
 
-## r109 (2026-11-29)
+## r109 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2085 A281 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r110 (2026-11-30)
@@ -460,197 +460,200 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 - Improvement: none kept. Search was measured in headless Chrome for all 117 Sunny Island codes (first and last code of each range, brand smasi selected): 117 found, 117 in first place, so nothing to fix.
 - db_check OK, db_verify 0 mismatches. Expected column: V2195 A171 T32 C0 B0 N3.
 
-## r110 (2026-11-29)
+## r110 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2195 A171 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 - r111 review: Fronius 96 compared, V2291 A75 T32 N3. Improvement: none kept this round (nothing measured).
 
-## r111 (2026-11-29)
+## r111 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2291 A75 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
-## r112 (2026-11-29)
+## r112 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2338 A28 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 - r112 review: Huawei 47 compared, V2338 A28 T32 N3. Improvement: none kept this round (nothing measured).
 
-## r113 (2026-11-29)
+## r113 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 - r113 review: Growatt SPF 25 compared, V2363 A3 T32 N3. Improvement: none kept this round (nothing measured).
 
 ## r114 (2026-11-30)
 Re-check of older V: Sineng 15, Livoltek 28 vs manuals (side-by-side). 1 defect fixed. Counts V 2363 A 3 T 32 N 3 total 2401, db_verify 0 mismatches. Search measurement in headless Chrome (120 sampled no-code records searched by their own name): 119 found, 119 first; 2 misses were generic word "Warning" not an alias (expected). No improvement kept this round.
 
-## r114 (2026-11-29)
+## r114 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r115 (2026-11-30)
 Search change (app.js, fuzzy name fallback): when no result, a phrase whose 2+ words (over 3 letters) all appear in a record name now matches. Headless Chrome, 113 sampled records searched by first 3 words of the name, no code: before found 81, top-1 67; after found 98, top-1 79. Fallback only runs when there was no result, so existing hits are unchanged. Not tested on a real phone.
 
-## r115 (2026-11-29)
+## r115 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r116 (2026-11-30)
 Search change (app.js): when nothing else matched, a typed phrase of 10+ characters that appears inside a record name now matches it. Headless Chrome, same 113 records searched by first 3 words of name (no code): r114 found 81 / top-1 67; r115 found 98 / top-1 79; r116 found 107 / top-1 93. Remaining misses are prefixes shared by many records (Kostal 1, SolarEdge 5). Only runs when there was no result. Not tested on a real phone.
 
-## r116 (2026-11-29)
+## r116 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r117 (2026-11-30)
 New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official KSTAR manual (sections 7.3.1 and 7.3.2). Method: every name and step line checked against the manual text by script (0 of 50 unmatched), merged table rows checked on rendered pages 124-128. Headless Chrome: brand appears in the selector; searches F07 (code, brand picked), W11 (text, brand picked), "kstar E5KT F13" and "KSTAR W08" (no brand picked) each returned the right record as the only result. MIN_RECORDS raised to 2451. V 2413, A 3, T 32, N 3, total 2451. Not tested on a real phone or device.
 
-## r117 (2026-11-29)
+## r117 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 
 ## r118 (2026-11-30)
 - Re-checked Anern 37 and SAJ 37 against official manuals by script and by reading (no data change). Dashboard fix: dev-data.json regenerated by devgen.py; checked by reading the regenerated file and comparing live files with the repo. No headless Chrome UI test of the app this round (the boilerplate line earlier in this entry about UI spot checks did not apply). No real-phone test.
 
-## r119 (2026-11-29)
+## r119 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r120 (2026-11-29)
+## r120 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r121 (2026-11-29)
+## r121 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2444 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r122 (2026-11-29)
+## r122 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2444 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r123 (2026-11-29)
+## r123 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2444 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r124 (2026-11-29)
+## r124 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2444 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r125 (2026-11-29)
+## r125 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2565 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r126 (2026-11-29)
+## r126 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2565 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r127 (2026-11-29)
+## r127 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r128 (2026-11-29)
+## r128 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r129 (2026-11-29)
+## r129 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r130 (2026-11-29)
+## r130 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r131 (2026-11-29)
+## r131 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r132 (2026-11-29)
+## r132 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r133 (2026-11-29)
+## r133 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r134 (2026-11-29)
+## r134 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r135 (2026-11-29)
+## r135 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r136 (2026-11-29)
+## r136 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r137 (2026-11-29)
+## r137 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r138 (2026-11-29)
+## r138 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r139 (2026-11-29)
+## r139 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r140 (2026-11-29)
+## r140 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r141 (2026-11-29)
+## r141 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r142 (2026-11-29)
+## r142 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r143 (2026-11-29)
+## r143 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r144 (2026-11-29)
+## r144 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r145 (2026-11-29)
+## r145 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r146 (2026-11-29)
+## r146 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r147 (2026-11-29)
+## r147 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r148 (2026-11-29)
+## r148 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r149 (2026-11-29)
+## r149 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r150 (2026-11-29)
+## r150 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r151 (2026-11-29)
+## r151 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r152 (2026-11-29)
+## r152 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r153 (2026-11-29)
+## r153 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r154 (2026-11-29)
+## r154 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r155 (2026-11-29)
+## r155 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r156 (2026-11-29)
+## r156 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r157 (2026-11-29)
+## r157 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r158 (2026-11-29)
+## r158 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r159 (2026-11-29)
+## r159 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r160 (2026-11-29)
+## r160 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r161 (2026-11-29)
+## r161 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r162 (2026-11-29)
+## r162 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r163 (2026-11-29)
+## r163 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r164 (2026-11-29)
+## r164 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r165 (2026-11-29)
+## r165 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r166 (2026-11-29)
+## r166 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r167 (2026-11-29)
+## r167 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r168 (2026-11-29)
+## r168 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
 
-## r169 (2026-11-29)
+## r169 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.
+
+## r170 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. ci_checks CI OK. Dates of older entries corrected from git history (see changelog 2.140).

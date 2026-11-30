@@ -166,3 +166,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r96 (04:08: r96 Axpert 28 V, touch-action): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r97 (04:18: r97 Sol-Ark 33 V, text-size-adjust): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r98 (04:26: r98 SOFAR 59 V, V1626 A740 T32 N3, format-detection meta): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

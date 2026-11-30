@@ -12,12 +12,13 @@ ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete 
  if(d.method==='Page.javascriptDialogOpening'){dialogs++;send('Page.handleJavaScriptDialog',{accept:true})}
  if(d.method==='Fetch.requestPaused'){send('Fetch.failRequest',{requestId:d.params.requestId,errorReason:'Failed'})}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});
+const ready=async()=>{for(let i=0;i<150;i++){try{const r=await send('Runtime.evaluate',{expression:"document.readyState==='complete'&&typeof KB!=='undefined'&&!!KB.faults&&KB.faults.length>1000",returnByValue:true});if(r&&r.result&&r.result.result&&r.result.result.value===true)break}catch(e){}await sleep(200)}await sleep(800)};
 const ev=async e=>(await send('Runtime.evaluate',{expression:e,awaitPromise:true,returnByValue:true})).result.result.value;
 await send('Runtime.enable');await send('Page.enable');await send('Fetch.enable',{patterns:[{urlPattern:'*workers.dev*'}]});
 const P=['<img src=x onerror="window.__x=1">','<script>window.__x=1</script>','"><svg onload="window.__x=1">',"'><iframe srcdoc='<script>parent.__x=1</script>'>",'<a href="javascript:window.__x=1" id="xa">x</a>','</textarea><img src=y onerror=window.__x=1>'];
 const res=[];const check=(n,ok,e)=>{res.push(ok);console.log((ok?'PASS ':'FAIL ')+n+(e?' | '+e:''))};
 const bad=()=>ev("JSON.stringify({x:window.__x||0,img:document.querySelectorAll('img[src=x],img[src=y]').length,svg:document.querySelectorAll('svg[onload]').length,ifr:document.querySelectorAll('iframe[srcdoc]').length,jsa:document.querySelectorAll('a[href^=javascript]').length,scr:[].filter.call(document.querySelectorAll('script'),s=>/__x/.test(s.textContent)).length})");
-const load=async(u)=>{await send('Page.navigate',{url:u||url});await sleep(3500)};
+const load=async(u)=>{await send('Page.navigate',{url:u||url});await ready()};
 await ev("try{localStorage.clear()}catch(e){}");await load();
 // canary: proves the detector can fail (an unescaped insert must be seen), then the page is reloaded clean
 await ev("document.body.insertAdjacentHTML('beforeend',"+JSON.stringify(P[0])+")");await sleep(600);

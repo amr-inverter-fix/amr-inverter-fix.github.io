@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.136 (2026-11-29, build r166)
+perf_test.js now prints the 6 slowest queries. In 2 more runs the slowest searches (139-183 ms) are no-brand nonsense queries that scan all 2728 records and find nothing; the slowest real query was sungrow 002 at 85-98 ms. Method: automatic timing run, desktop headless, local server; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.135 (2026-11-29, build r165)
 Added perf_test.js and measured search time and JS heap in headless Chrome on a local server (3 runs, 308 searches each): search p50 7.4-9.2 ms, p95 25.9-34 ms, max 160-205 ms; heap 6.5-7.4 MB after load, 10.6-11.5 MB after the searches. Desktop headless only, not a phone, no network. Method: automatic timing run; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

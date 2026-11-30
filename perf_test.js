@@ -12,11 +12,11 @@ await send('Page.navigate',{url});await sleep(6000);
 const t0=Date.now();
 const ready=await ev("window.KB&&KB.faults?KB.faults.length:-1");
 const heap0=await ev("performance.memory?performance.memory.usedJSHeapSize:-1");
-const res=await ev(`(function(){var F=KB.faults,S=Object.keys(KB.src),T=[],i,q,t;var qs=[];
+const res=await ev(`(function(){var W=[],F=KB.faults,S=Object.keys(KB.src),T=[],i,q,t;var qs=[];
 for(i=0;i<F.length;i+=9){var f=F[i];if(f.c)qs.push([f.b,String(f.c)]);else qs.push([f.b,String(f.n).slice(0,30)])}
 qs.push(['','zzzzqqqq'],['','hello world how are you'],['','banana 99999999'],['','weather today in cairo']);
-qs.forEach(function(x){var b=document.getElementById('brand'),c=document.getElementById('txt');if(b)b.value=x[0];c.value=x[1];t=performance.now();document.getElementById('go').click();T.push(performance.now()-t)});
+qs.forEach(function(x){var b=document.getElementById('brand'),c=document.getElementById('txt');if(b)b.value=x[0];c.value=x[1];t=performance.now();document.getElementById('go').click();T.push(performance.now()-t);W.push([T[T.length-1],x[0]+'|'+x[1]])});
 T.sort(function(a,b){return a-b});var n=T.length;
-return JSON.stringify({n:n,p50:+T[Math.floor(n*0.5)].toFixed(1),p95:+T[Math.floor(n*0.95)].toFixed(1),max:+T[n-1].toFixed(1)})})()`);
+W.sort(function(a,b){return b[0]-a[0]});return JSON.stringify({slow:W.slice(0,6).map(function(w){return [+w[0].toFixed(0),w[1]]}),n:n,p50:+T[Math.floor(n*0.5)].toFixed(1),p95:+T[Math.floor(n*0.95)].toFixed(1),max:+T[n-1].toFixed(1)})})()`);
 const heap1=await ev("performance.memory?performance.memory.usedJSHeapSize:-1");
 console.log('PERF records '+ready+' search '+res+' heapMB_after_load '+(heap0/1048576).toFixed(1)+' heapMB_after_searches '+(heap1/1048576).toFixed(1));ch.kill();process.exit(0)})();

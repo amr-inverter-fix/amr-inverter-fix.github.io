@@ -302,3 +302,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r164 (22:38: row 7 corrected): checklist row 7 correction N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r165 (22:48: perf measured): performance measurement N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r166 (22:58: slowest queries found): slowest search queries identified N now 3. db_verify 0 mismatches. Not tested on a real phone.

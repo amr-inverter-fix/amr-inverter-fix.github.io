@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.80 (2026-11-29, build r110)
+SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, name and every sentence both ways). 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. No style or search change this round (search measured 117 of 117 found).
+- Verification column now: V 2195, A 171, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.79 (2026-11-29, build r109)
 SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows (script match per event number plus hand reading of flagged records). 3 CORE1 records fixed (one missing sentence, two code labels listing codes the manual lacks); search for those unlisted codes now returns nothing (measured). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2085, A 281, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

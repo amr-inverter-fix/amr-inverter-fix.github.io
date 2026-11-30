@@ -14,4 +14,4 @@ Method: grep and read of every network call, storage key and device API in the s
 
 Finding (2.137): the consent dialog said only that the photo or chat text is sent. The usage ping (random ID + event) after "accept and remember" was not mentioned. Fixed in 2.137: the dialog now states it in Arabic and English. The ID is random and made on the device. The existing "forget my choice" button now also deletes the stored ID (2.137; before, only the choice was cleared and the ping stopped).
 
-Open items: (1) worker side retention and logging of images, text and IDs has not been verified by me (worker gate: no changes to logging without the owner); (2) hostile-file input test not done; (3) no real phone test.
+Open items: (1) worker side retention and logging of images, text and IDs has not been verified by me (worker gate: no changes to logging without the owner); (2) hostile-file input test done in 2.138 (hostile_file_test.js 36/36, one defect fixed: undecodable files were uploaded to the AI worker when consent was given); (3) no real phone test.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.120 (2026-11-29, build r150)
+ai_consent_test.js and ui_matrix_test.js wait longer for Chrome and print Chrome errors on failure; added ci-browser-ui workflow (runs both tests). No app or data change. Records unchanged 2728.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.119 (2026-11-29, build r149)
 Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with accept once, accept and remember, or decline. Decline or no choice sends nothing and manual code search keeps working. The usage ping now only runs after remembered consent. Added ai_consent_test.js (14 checks with the AI service requests intercepted). Fixed brand and title touching in list rows and added a gap check to ui_matrix_test.js. Headless emulation only, no real phone. Records unchanged 2728.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

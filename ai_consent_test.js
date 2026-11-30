@@ -4,9 +4,10 @@
 const {spawn}=require('child_process');const fs=require('fs');
 const url=process.argv[2]||'http://localhost:8768/index.html';
 const png='/tmp/ai_consent_probe.png';fs.writeFileSync(png,Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==','base64'));
-const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--remote-debugging-port=9377','--user-data-dir=/tmp/cdpai'+Date.now(),'about:blank'],{stdio:'ignore'});
+const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--no-first-run','--remote-debugging-port=9377','--user-data-dir=/tmp/cdpai'+Date.now(),'about:blank'],{stdio:['ignore','ignore','pipe']});let cerr='';ch.stderr.on('data',d=>{cerr+=d;if(cerr.length>3000)cerr=cerr.slice(-3000)});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-(async()=>{let tabs;for(let i=0;i<40;i++){try{tabs=await (await fetch('http://127.0.0.1:9377/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+(async()=>{let tabs;for(let i=0;i<100;i++){try{tabs=await (await fetch('http://127.0.0.1:9377/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+if(!tabs){console.log('FAIL Chrome did not answer on its debug port after 30 s. Chrome stderr: '+cerr.slice(-800));process.exit(1)}
 const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
 let id=0;const pend={};let hits=[];
 ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete pend[d.id]}

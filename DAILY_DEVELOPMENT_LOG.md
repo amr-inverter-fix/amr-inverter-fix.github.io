@@ -172,3 +172,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r99 (04:38: r99 Studer 32 V, scroll-padding-bottom): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r100 (04:48: r100 Must 43 V, scroll-behavior): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r101 (04:59: r101 Growatt 18 V, accent-color): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -381,3 +381,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r100 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1701 A665 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r101 (2026-11-30)
+- Growatt 18 records compared with Troubleshooting for Growatt TL&MTL Ver 1.3 (official copy on growatt.pl, rendered text read, 21 pages): 18 V, 3 records edited.
+- Change: accent-color on the page root. Computed value rgb(15,122,85) tested on all inputs and selects in headless Chrome; overflow test at 320, 360, 412 px shows no wide elements. The app has no checkbox, radio or range control, so no visible effect was found; this is a style default only, not a measured gain.
+- db_check OK, db_verify 0 mismatches. Expected column: V1719 A647 T32 C0 B0 N3.
+
+## r101 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1719 A647 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

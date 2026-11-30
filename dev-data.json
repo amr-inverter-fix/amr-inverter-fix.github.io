@@ -1,12 +1,12 @@
 {
- "version": "Release 2.136",
- "build": "2026-11-30-r166",
- "updated": "2026-11-30T22:55:11+02:00",
- "last_test_run": "r165 2026-11-29",
+ "version": "Release 2.137",
+ "build": "2026-11-30-r167",
+ "updated": "2026-11-30T23:02:34+02:00",
+ "last_test_run": "r166 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r165 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r166 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.137 (r167): Privacy review of the shipped code (PRIVACY_REVIEW.md).",
   "Release 2.136 (r166): perf_test.js now prints the 6 slowest queries.",
   "Release 2.135 (r165): Added perf_test.js and measured search time and JS heap in headless Chrome on a local server (3 runs, 308 ...",
   "Release 2.134 (r164): Corrected stale checklist row 7: UI JS errors (item 11) already run in CI through ui_matrix_test.js in the ...",
@@ -27,15 +28,14 @@
   "Release 2.126 (r156): Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) ...",
   "Release 2.125 (r155): Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query ...",
   "Release 2.124 (r154): Search results are now grouped: confirmed (exact code or exact name) and approximate (text similarity or ...",
-  "Release 2.123 (r153): Added xss_test.js (typed, stored and URL payloads, 12/12 PASS, includes a canary proving the test can fail).",
-  "Release 2.122 (r152): Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 ..."
+  "Release 2.123 (r153): Added xss_test.js (typed, stored and URL payloads, 12/12 PASS, includes a canary proving the test can fail)."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.136 (r166)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.137 (r167)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.137",
+   "date": "2026-11-29",
+   "build": "r167",
+   "note": "Privacy review of the shipped code (PRIVACY_REVIEW.md). Found that the consent dialog did not mention the anonymous usage ping (random device ID plus open/diag "
+  },
   {
    "v": "Release 2.136",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r156",
    "note": "Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) by a faulty edit; they are PARTIAL again. Real count"
-  },
-  {
-   "v": "Release 2.125",
-   "date": "2026-11-29",
-   "build": "r155",
-   "note": "Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query shows all of them (54/54 PASS, with a wrong-brand c"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.136 (r166)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.137 (r167)",
   "total": 2728
  },
- "test_rounds_logged": 184
+ "test_rounds_logged": 185
 }

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.118 (2026-11-29, build r148)
+Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so devices on Android 9 or older do not show empty boxes. Checked in headless emulation only, no real phone. Other icons are Unicode 6 to 8 and unchanged. Records unchanged 2728.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.117 (2026-11-29, build r147)
 No data change. Visible UI: browse list rows and the how-to-photograph row are now at least 40px high (were 24px) and the bottom tab labels are 12px (were 10.88px). Found by the new ui_matrix_test.js (5 widths x 5 tabs x light/dark = 50 views): before 42 views with small tap targets and 50 with small text; after 0 and 0, no horizontal overflow, no JS errors. Headless Chrome emulation only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

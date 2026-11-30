@@ -349,3 +349,4 @@ html[data-theme=dark] .cnote{color:#ffd58a}
 html[data-theme=dark] .vrf-V,html[data-theme=dark] .vrf-A{background:rgba(43,191,138,.12)}
 
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ffd166;outline-offset:2px}

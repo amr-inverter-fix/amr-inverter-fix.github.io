@@ -296,3 +296,13 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r91 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1403 A963 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r92 (2026-11-30)
+- Victron 25 VE.Bus error records compared with the official VE.Bus Error Codes page (codes, names and every fix sentence; text checked by 6-word runs against the manual). Faithful, no defects. The only differences are dash spelling (for example "split-" and "-obviously-") and the kept Qualified technician line on code 8. Ghost errors 30 and 31 are one manual section ("Error 30 and 31").
+- Improvement: visible keyboard focus ring (3 px outline on inputs, buttons, links, summary) for keyboard users. Before: the search input had outline none and no ring. Tested in headless Chrome by pressing Tab 14 times: every focused element shows a 3 px solid outline (before, the search input showed none). No overflow at 320/360/412 px, 1 result card. Not tested with a real keyboard or phone.
+
+## r92 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1428 A938 T32 C0 B0 N3.
+
+## r92 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1428 A938 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

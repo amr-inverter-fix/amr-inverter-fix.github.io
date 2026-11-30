@@ -413,3 +413,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r104 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1813 A553 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r105 (2026-11-30)
+- Lux 38 records (22 E codes, 16 W codes) compared with section 6.1.3 (pages 42-44) of the official LXP 3-6K User Manual (luxpowertek.com, 2024.8.28): 38 V, no manual defects. Category is the app's own grouping. No device test.
+- Change: stronger input borders when the system asks for more contrast (prefers-contrast: more). Tested in headless Chrome with the media feature emulated: code input border 1px before, 2px after. Not tested on a real phone.
+- db_check OK, db_verify 0 mismatches. Expected column: V1851 A515 T32 C0 B0 N3.
+
+## r105 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1851 A515 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

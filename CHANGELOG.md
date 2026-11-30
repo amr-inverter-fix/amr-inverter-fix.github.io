@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.132 (2026-11-29, build r162)
+Regenerated retrieval_metrics.json from a real headless Chrome run of the app's own main search (retrieval_metrics_gen.js, brand name + code, every 3rd coded record, 727 queries): P@1 0.939, Hit@3 0.994, MRR 0.967, 4 not found (single-character numeric codes: solplanet 6, saj 1, saj 4, saj 7), logged as an open defect. Method: automatic search run only; category is the app's own grouping; there is no device test; no record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.131 (2026-11-29, build r161)
 Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 sources with at least one. New values come from the PDF cover pages (anern, hypones, afore, steca, read with pdftotext on 2026-11-30) or the URL file name (sungrow). ci_checks.py item 16 checks each value against its stored evidence; a test with 3 invented values flagged all 3. One candidate (Hoymiles V1.4) was rejected because it labels an installation map sheet. Per-record model, page and cause remain empty. Method: comparison of each value with its evidence; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

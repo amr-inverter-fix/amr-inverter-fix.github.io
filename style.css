@@ -462,3 +462,11 @@ main{padding-inline:20px}
 .res .cnote{border-inline-start:4px solid #f5a524}
 html[data-theme=dark] .cacts .linkbtn{background:var(--surface2);color:var(--text);border-color:var(--line)}
 @media (prefers-color-scheme:dark){html:not([data-theme=light]) .cacts .linkbtn{background:var(--surface2);color:var(--text);border-color:var(--line)}}
+/* ===== design system v2 (stage 4: empty state, home start card) ===== */
+.none{display:flex;flex-direction:column;align-items:center;gap:var(--sp2);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--sp5) var(--sp4);box-shadow:0 1px 2px rgba(10,40,30,.05),0 8px 24px rgba(10,40,30,.06)}
+.none::before{width:64px;height:64px;border-radius:50%;background:var(--surface2);display:grid;place-items:center;font-size:30px;margin:0 0 var(--sp2);content:"🔍"}
+.none .nt{font-size:var(--fs-lg);font-weight:800;line-height:1.4}
+.none .nb{color:var(--muted);font-size:var(--fs-sm);line-height:1.7;max-width:34ch}
+.skel{border-radius:var(--r-lg);height:96px}
+#offst{color:var(--muted);opacity:1}
+html[data-theme=dark] #offst,html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}

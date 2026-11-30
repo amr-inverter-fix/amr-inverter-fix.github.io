@@ -1,3 +1,5 @@
+> HISTORICAL REPORT (written 2026-11-28, releases 1.1 to 1.3). Numbers below describe that date only and are NOT the current state. Current numbers: CURRENT_STATUS.md / current_status.json.
+
 # Release notes
 
 ## Release 1.3 - 2026-11-28 (build 2026-11-28-r23)

@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Fails (exit 1) if current-state numbers disagree between files. Run from repo root."""
+import json, re, sqlite3, sys, glob
+bad=[]
+st=json.load(open('current_status.json')); dd=json.load(open('dev-data.json'))
+db=sqlite3.connect('inverterfix.db')
+n=db.execute('select count(*) from faults').fetchone()[0]; b=db.execute('select count(*) from sources').fetchone()[0]
+dbver=dict(db.execute("select verification,count(*) from faults group by 1"))
+def eq(a,x,y):
+    if x!=y: bad.append('%s: %r != %r'%(a,x,y))
+eq('records js vs sqlite',st['records_js'],n); eq('records status vs sqlite',st['records_sqlite'],n)
+eq('brands js vs sqlite',st['brands_js'],b)
+eq('dev-data records',dd['db']['records'],n); eq('dev-data brands',dd['db']['brands'],b)
+for k in 'VATCBN':
+    eq('verification '+k+' js vs sqlite',st['verification_js'][k],dbver.get(k,0))
+    eq('dev-data verification '+k,dd['verification'][k],dbver.get(k,0))
+eq('version dev-data vs status',dd['version'],st['version']); eq('build dev-data vs status',dd['build'],st['build'])
+sw=open('sw.js').read(); eq('sw cache vs status',re.search(r"var V='([^']+)'",sw).group(1),st['sw_cache'])
+app=open('app.js').read(); rn=re.search(r'r(\d+)$',st['build']).group(1)
+if ('r'+rn) not in app: bad.append('app.js build label r%s missing'%rn)
+m=re.search(r"build (\d{4}-\d\d-\d\d-r\d+) \(sw (inv-v\d+)\)",app)
+if not m: bad.append('app.js footer build label not found')
+else:
+    eq('footer build vs dev-data',m.group(1),st['build']); eq('footer sw vs sw.js',m.group(2),st['sw_cache'])
+# stale-number scan: files that are not historical must not state other record counts
+hist=re.compile(r'HISTORICAL',re.I)
+for f in ['HANDOFF.md','ROADMAP.md','CURRENT_STATUS.md','README.md']:
+    try: t=open(f).read()
+    except Exception: continue
+    for m in re.finditer(r'(\d{3,4}) (records|faults)',t):
+        if int(m.group(1))!=n and not hist.search(t[:400]): bad.append('%s states %s but data has %d'%(f,m.group(0),n))
+for f in ['db_quality_report.json','retrieval_metrics.json','RELEASE_NOTES.md','INVERTER_FIX_TEST_REPORT.md','DEVELOPMENT_PROGRESS.md','INVERTER_FIX_ENGINEERING_AUDIT.md']:
+    t=open(f).read(600)
+    if not hist.search(t): bad.append(f+' has no HISTORICAL banner')
+if bad:
+    print('CONSISTENCY FAIL'); [print(' -',x) for x in bad]; sys.exit(1)
+print('CONSISTENCY OK records',n,'brands',b,dbver)

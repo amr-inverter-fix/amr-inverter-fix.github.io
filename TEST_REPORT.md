@@ -346,3 +346,14 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r96 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1534 A832 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r97 (2026-11-30)
+- Sol-Ark 12K 33 records compared with the manual's "Sol-Ark 12K Error Codes" table (code, name, remedy text; 2-line wrapped cells and the page break between F47 and F48 checked in the layout text). Faithful, no defects. Records that say "Contact Sol-Ark (manual gives no other remedy)" match manual rows that only say to contact Sol-Ark. All 33 now V.
+- Accessibility audit of the page (headings, titles, image alt, duplicate ids, unlabelled inputs): no problems found, so no change made from it.
+- Improvement: text-size-adjust 100% so iPhone browsers do not enlarge text in landscape. Tested: computed value is 100% in headless Chrome; no overflow at 320/360/412 px. The landscape iPhone effect itself was not tested (no real device).
+
+## r97 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1567 A799 T32 C0 B0 N3.
+
+## r97 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1567 A799 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

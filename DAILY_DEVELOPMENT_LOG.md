@@ -208,3 +208,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r117 (08:05: r117 new brand KSTAR 50 records V): New brand KSTAR (50 records) N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r118 (08:35: dashboard fix): dev dashboard now regenerated from the database and changelog on every release N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r119 (08:40: dashboard counts): dev dashboard: test counts and improvements list regenerated too N now 3. db_verify 0 mismatches. Not tested on a real phone.

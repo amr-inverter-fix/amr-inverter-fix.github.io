@@ -1,12 +1,12 @@
 {
- "version": "Release 2.88",
- "build": "2026-11-30-r118",
- "updated": "2026-11-30T08:30:32+02:00",
- "last_test_run": "2026-11-28",
- "tests_run": 32,
- "tests_passed": 32,
- "tests_failed": 0,
- "last_full_pass": "2026-11-28 (r22 checks)",
+ "version": "Release 2.89",
+ "build": "2026-11-30-r119",
+ "updated": "2026-11-30T08:36:28+02:00",
+ "last_test_run": "r118 2026-11-30",
+ "tests_run": 23,
+ "tests_passed": 22,
+ "tests_failed": 1,
+ "last_full_pass": "r117 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,30 +14,28 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
-  "Camera/gallery flow inside the Capture tab",
-  "Mobile layout fixes at 360px",
-  "Approximate Arabic translation on demand",
-  "Professional text report (PDF/print) with captured image",
-  "Every print path goes to the report, A4",
-  "Scroll/touch fix (r16)",
-  "Database validation script",
-  "Anonymous usage counter (random device ID, counts only) on this dashboard",
-  "Deye SG01HP3-US-AM2 series added (28 codes, official manual)",
-  "db_check separates Fault/Warning pairs from real duplicates",
-  "Verification-state badge on every fault card (5 states + not yet checked)",
-  "Hypontech HPS-9000~10000 Pro added (21 codes, official manual)",
-  "Solinteg MHT added (29 named faults, official manual)",
-  "Hypontech HES-3000~6000T added (22 codes, official manual)",
-  "Brand detection keywords for Hypontech and Solinteg (fixes 2 wrong results)",
-  "Livoltek Hyper and Sineng SP added (43 named faults, official manuals)",
-  "Brand detection keywords for Livoltek and Sineng (fixes 2 wrong results)"
+  "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ...",
+  "Release 2.88 (r118): Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: ...",
+  "Release 2.87 (r117): New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official ...",
+  "Release 2.86 (r116): Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix ...",
+  "Release 2.85 (r115): Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix ...",
+  "Release 2.84 (r114): Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, ...",
+  "Release 2.83 (r113): Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault ...",
+  "Release 2.82 (r112): Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages ...",
+  "Release 2.81 (r111): Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code ...",
+  "Release 2.80 (r110): SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, ...",
+  "Release 2.79 (r109): SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows ...",
+  "Release 2.78 (r108): SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows.",
+  "Release 2.77 (r107): FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the ...",
+  "Release 2.76 (r106): Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3.",
+  "Release 2.75 (r105): Lux 38 records compared one by one (code, name, fix text) with the official LXP 3-6K manual section 6.1.3."
  ],
  "db": {
   "records": 2451,
   "brands": 61,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.88 (r118)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.89 (r119)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -45,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.89",
+   "date": "2026-11-29",
+   "build": "r119",
+   "note": "Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 pass, 1 fail, plus the number of logged round sections)"
+  },
   {
    "v": "Release 2.88",
    "date": "2026-11-29",
@@ -110,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r108",
    "note": "SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows. 10 records fixed: removed unlabelled extras and inline"
-  },
-  {
-   "v": "Release 2.77",
-   "date": "2026-11-29",
-   "build": "r107",
-   "note": "FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the block of the same alarm ID, cause tables read by ha"
   }
  ],
  "verification": {
@@ -126,7 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2416,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.88 (r118)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.89 (r119)",
   "total": 2451
- }
+ },
+ "test_rounds_logged": 137
 }

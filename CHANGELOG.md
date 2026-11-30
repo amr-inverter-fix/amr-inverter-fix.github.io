@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.105 (2026-11-29, build r135)
+Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme buttons sit in their own row (44px touch size kept). Checked with headless Chrome screenshots at 360px, light and dark. No data or search change.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.104 (2026-11-29, build r134)
 When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius). 70 test queries in headless Chrome (not a real phone): found 64 to 70, top result 62 to 70. Other test sets unchanged. Records unchanged.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -361,3 +361,11 @@ html{scroll-padding-bottom:calc(var(--navh) + 18px)}
 @media (forced-colors:active){button,.btn,.chip,.linkbtn,.printbtn,.sharebtn,.sharebtn2{border:1px solid ButtonText}}
 @media (prefers-contrast:more){input,select,textarea{border:2px solid currentColor}}
 @media (prefers-contrast:more){.chip,.btn,.linkbtn,.printbtn,.sharebtn,.sharebtn2{border:2px solid currentColor}}
+@media (max-width:480px){
+.hwrap{flex-wrap:wrap;row-gap:10px;column-gap:10px}
+.hwrap .hgrow{flex:1 1 calc(100% - 60px);min-width:0}
+header h1{font-size:1.3rem;line-height:1.25;white-space:nowrap}
+header p{font-size:.86rem;line-height:1.4}
+.hwrap #lng,.hwrap #fsz,.hwrap #theme{margin-inline-end:0}
+.hwrap #lng,.hwrap #fsz,.hwrap #theme{width:44px;height:44px}
+}

@@ -176,3 +176,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r101 (04:59: r101 Growatt 18 V, accent-color): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r102 (05:09: r102 EG4 38 V, text-wrap pretty): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r103 (05:20: Sunsynk 28 V, tabular-nums): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

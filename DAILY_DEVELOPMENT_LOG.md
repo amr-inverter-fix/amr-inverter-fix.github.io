@@ -216,3 +216,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r121 (09:03: r122 Alpha ESS 31 added, V 2444): Alpha ESS SMILE-T10 added (31 codes) N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r122 (09:17: r123 search tie-break, ae 56 queries top-1 50 to 54, control 113 unchanged): Search tie-break: longer matching alias or name ranks first N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r123 (09:25: r124 result count note, 5 checks no overflow): Result count note when more than 8 matches N now 3. db_verify 0 mismatches. Not tested on a real phone.

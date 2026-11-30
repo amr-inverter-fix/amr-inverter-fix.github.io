@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.125 (2026-11-29, build r155)
+Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query shows all of them (54/54 PASS, with a wrong-brand control proving the test can fail). Checklist row 5 set to PASS with a stated limit. Method: headless Chrome UI queries over the app's own fault list; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.124 (2026-11-29, build r154)
 Search results are now grouped: confirmed (exact code or exact name) and approximate (text similarity or Arabic words) under a separate heading telling the user to verify name and brand. Added separation_test.js (9/9 PASS; fails on the previous build). search_test.js unchanged (exact 122/122, name-only 69/69, negative 10/10, cross-brand 60/60). Method: headless Chrome UI queries; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

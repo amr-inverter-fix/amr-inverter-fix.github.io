@@ -1,12 +1,12 @@
 {
- "version": "Release 2.90",
- "build": "2026-11-30-r120",
- "updated": "2026-11-30T08:40:37+02:00",
- "last_test_run": "r119 2026-11-29",
+ "version": "Release 2.91",
+ "build": "2026-11-30-r121",
+ "updated": "2026-11-30T09:02:32+02:00",
+ "last_test_run": "r120 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r119 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r120 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.91 (r121): Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS ...",
   "Release 2.90 (r120): SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text).",
   "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ...",
   "Release 2.88 (r118): Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: ...",
@@ -27,15 +28,14 @@
   "Release 2.80 (r110): SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, ...",
   "Release 2.79 (r109): SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows ...",
   "Release 2.78 (r108): SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows.",
-  "Release 2.77 (r107): FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the ...",
-  "Release 2.76 (r106): Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3."
+  "Release 2.77 (r107): FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the ..."
  ],
  "db": {
-  "records": 2451,
-  "brands": 61,
+  "records": 2482,
+  "brands": 62,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.90 (r120)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.91 (r121)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.91",
+   "date": "2026-11-29",
+   "build": "r121",
+   "note": "Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS SMILE-T10 Installation Manual V05.1, section 10.2.1. M"
+  },
   {
    "v": "Release 2.90",
    "date": "2026-11-29",
@@ -108,24 +114,18 @@
    "date": "2026-11-29",
    "build": "r110",
    "note": "SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, name and every sentence both ways). 0 defects. Categor"
-  },
-  {
-   "v": "Release 2.79",
-   "date": "2026-11-29",
-   "build": "r109",
-   "note": "SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows (script match per event number plus hand reading of flag"
   }
  ],
  "verification": {
-  "V": 2413,
+  "V": 2444,
   "A": 3,
   "T": 32,
   "C": 0,
   "B": 0,
   "N": 3,
-  "checked_by_text": 2416,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.90 (r120)",
-  "total": 2451
+  "checked_by_text": 2447,
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.91 (r121)",
+  "total": 2482
  },
- "test_rounds_logged": 138
+ "test_rounds_logged": 139
 }

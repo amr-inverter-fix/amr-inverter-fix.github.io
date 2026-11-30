@@ -1,12 +1,12 @@
 {
- "version": "Release 2.93",
- "build": "2026-11-30-r123",
- "updated": "2026-11-30T09:23:54+02:00",
- "last_test_run": "r122 2026-11-29",
+ "version": "Release 2.94",
+ "build": "2026-11-30-r124",
+ "updated": "2026-11-30T09:37:11+02:00",
+ "last_test_run": "r123 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r122 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r123 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.94 (r124): Search fix.",
   "Release 2.93 (r123): UI improvement.",
   "Release 2.92 (r122): Search ranking fix.",
   "Release 2.91 (r121): Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS ...",
@@ -27,15 +28,14 @@
   "Release 2.83 (r113): Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault ...",
   "Release 2.82 (r112): Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages ...",
   "Release 2.81 (r111): Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code ...",
-  "Release 2.80 (r110): SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, ...",
-  "Release 2.79 (r109): SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows ..."
+  "Release 2.80 (r110): SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, ..."
  ],
  "db": {
   "records": 2482,
   "brands": 62,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.93 (r123)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.94 (r124)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.94",
+   "date": "2026-11-29",
+   "build": "r124",
+   "note": "Search fix. With a brand selected, a one-digit code written inside a sentence (for example code 3 on display, error 1 on screen, E8 shows) returned no result, b"
+  },
   {
    "v": "Release 2.93",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r113",
    "note": "Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault reference table and troubleshooting table): 25 now V,"
-  },
-  {
-   "v": "Release 2.82",
-   "date": "2026-11-29",
-   "build": "r112",
-   "note": "Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages (support.huawei.com, EDOC1100345192): 47 now V, 28"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2447,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.93 (r123)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.94 (r124)",
   "total": 2482
  },
- "test_rounds_logged": 141
+ "test_rounds_logged": 142
 }

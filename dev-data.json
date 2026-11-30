@@ -1,12 +1,12 @@
 {
- "version": "Release 2.97",
- "build": "2026-11-30-r127",
- "updated": "2026-11-30T10:25:48+02:00",
- "last_test_run": "r126 2026-11-29",
+ "version": "Release 2.98",
+ "build": "2026-11-30-r128",
+ "updated": "2026-11-30T11:09:29+02:00",
+ "last_test_run": "r127 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r126 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r127 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.98 (r128): Search now corrects one-letter typos in words of 5+ letters against the app's own vocabulary (names, aliases, ...",
   "Release 2.97 (r127): Added Zucchetti ZCS Azzurro 1PH HYD3000-HYD6000-ZP1 (125 records, official manual section 12; V by ...",
   "Release 2.96 (r126): Search: name aliases written in camel case (FanFault3, TempFault_Bat) now also match when typed with spaces, ...",
   "Release 2.95 (r125): Added Zucchetti ZCS Azzurro HYD5000-HYD20000-ZSS (121 records, official manual section 6, V by ...",
@@ -27,15 +28,14 @@
   "Release 2.87 (r117): New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official ...",
   "Release 2.86 (r116): Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix ...",
   "Release 2.85 (r115): Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix ...",
-  "Release 2.84 (r114): Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, ...",
-  "Release 2.83 (r113): Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault ..."
+  "Release 2.84 (r114): Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.97 (r127)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.98 (r128)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.98",
+   "date": "2026-11-29",
+   "build": "r128",
+   "note": "Search now corrects one-letter typos in words of 5+ letters against the app's own vocabulary (names, aliases, brand words) before matching. Headless Chrome, 98 "
+  },
   {
    "v": "Release 2.97",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r117",
    "note": "New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official KSTAR manual, sections 7.3.1 and 7.3.2 (kstarnewenergy."
-  },
-  {
-   "v": "Release 2.86",
-   "date": "2026-11-29",
-   "build": "r116",
-   "note": "Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix text): 0 defects. Category is the app's own groupin"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.97 (r127)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.98 (r128)",
   "total": 2728
  },
- "test_rounds_logged": 145
+ "test_rounds_logged": 146
 }

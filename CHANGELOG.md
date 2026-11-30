@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.146 (2026-12-01, build r176)
+Added generate_reports.py as one entry point for five current reports. Its --check mode regenerates in isolation and rejects stale content without overwriting it; CI previously ran report_gen.py first and could repair a tampered report before comparison. Negative control: +1 records_js rejected with exit 1, restored output passes. Retrieval measurements remain separate, so item 2.2 stays PARTIAL. Corrected stale row 10 wording about tests already in CI. No app logic or record changed. Method: generation comparison and negative control; category is the app own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.145 (2026-12-01, build r175)
 Documentation only, no app or data change. Checklist row 7 now records the GitHub results of workflow ci-browser-extra: first run failed on a test timing problem (fixed in 2.144), then push and pull_request runs passed all four tests. Method: GitHub check-run status read through the API; category is the app's own grouping; there is no device test; V meaning relayed by the parent at 19:46 after Amr answered 1; V stays 2690.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

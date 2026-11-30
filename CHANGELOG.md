@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.84 (2026-11-29, build r114)
+Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, name, fix text). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. 1 record fixed: Livoltek EPS Short Fault. Counts V 2363, A 3, T 32, N 3, total 2401.
+- Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.83 (2026-11-29, build r113)
 Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault reference table and troubleshooting table): 25 now V, 0 defects. Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

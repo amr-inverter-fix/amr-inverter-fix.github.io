@@ -1,12 +1,12 @@
 {
- "version": "Release 2.89",
- "build": "2026-11-30-r119",
- "updated": "2026-11-30T08:36:28+02:00",
- "last_test_run": "r118 2026-11-30",
+ "version": "Release 2.90",
+ "build": "2026-11-30-r120",
+ "updated": "2026-11-30T08:40:37+02:00",
+ "last_test_run": "r119 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r117 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r119 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.90 (r120): SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text).",
   "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ...",
   "Release 2.88 (r118): Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: ...",
   "Release 2.87 (r117): New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official ...",
@@ -27,15 +28,14 @@
   "Release 2.79 (r109): SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows ...",
   "Release 2.78 (r108): SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows.",
   "Release 2.77 (r107): FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the ...",
-  "Release 2.76 (r106): Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3.",
-  "Release 2.75 (r105): Lux 38 records compared one by one (code, name, fix text) with the official LXP 3-6K manual section 6.1.3."
+  "Release 2.76 (r106): Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3."
  ],
  "db": {
   "records": 2451,
   "brands": 61,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.89 (r119)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.90 (r120)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.90",
+   "date": "2026-11-29",
+   "build": "r120",
+   "note": "SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text). All 37 codes present. Names of codes 49, 61 and 62 now use"
+  },
   {
    "v": "Release 2.89",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r109",
    "note": "SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows (script match per event number plus hand reading of flag"
-  },
-  {
-   "v": "Release 2.78",
-   "date": "2026-11-29",
-   "build": "r108",
-   "note": "SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows. 10 records fixed: removed unlabelled extras and inline"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2416,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.89 (r119)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.90 (r120)",
   "total": 2451
  },
- "test_rounds_logged": 137
+ "test_rounds_logged": 138
 }

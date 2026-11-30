@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.90 (2026-11-29, build r120)
+SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text). All 37 codes present. Names of codes 49, 61 and 62 now use the manual's short names. Method: code-by-code comparison of names by script and of steps by reading; category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.89 (2026-11-29, build r119)
 Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 pass, 1 fail, plus the number of logged round sections), the last logged database check and the improvements list (latest 15 changelog entries). Checked by rendering dev.html in headless Chrome at 420px width and reading the screenshot. Removed a release-script line that wrote 'UI spot checks passed' into every TEST_REPORT round entry (it was not true for rounds without a UI test).
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.

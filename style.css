@@ -476,3 +476,5 @@ html[data-theme=dark] #offst,html[data-theme=dark] #foot{color:#b4c6bc;opacity:1
 .dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;vertical-align:baseline;margin-inline:.15em}.d-r{background:#d32f2f}.d-o{background:#ef6c00}.d-g{background:#2e7d32}.d-y{background:#f9a825}
 .aimodal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}.aibox{background:var(--surface);color:var(--text);border-radius:16px;padding:16px;max-width:420px;width:100%;max-height:90vh;overflow:auto;line-height:1.7}.aibox h3{margin:0 0 8px}.aibtns{display:flex;flex-direction:column;gap:8px;margin-top:12px}.aibtns .btn{min-height:44px}
 #list summary,.camtips summary{gap:.4em}
+
+.grp{margin:10px 0 4px;padding:6px 10px;border-radius:8px;font-size:.9rem}.grp-ok{background:rgba(46,160,67,.12)}.grp-approx{background:rgba(214,158,46,.15)}

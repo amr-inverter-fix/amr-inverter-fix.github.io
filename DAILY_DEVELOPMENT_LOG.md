@@ -278,3 +278,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r152 (17:46: 2.122 conflict report): Conflict report and CI conflict check N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r153 (17:56: 2.123 xss test and N warning): Hostile input test and clearer N warning N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r154 (18:08: 2.124 confirmed vs approximate): Confirmed and approximate results separated N now 3. db_verify 0 mismatches. Not tested on a real phone.

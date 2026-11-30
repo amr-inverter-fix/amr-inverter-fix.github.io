@@ -256,3 +256,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r141 (14:40: report cleanup): Report cleanup N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r142 (14:45: phase B step 1): Data integrity step 1 N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r143 (14:55: ci step 1): CI pipeline step 1 N now 3. db_verify 0 mismatches. Not tested on a real phone.

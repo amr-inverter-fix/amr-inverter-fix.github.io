@@ -1,5 +1,5 @@
 # Directive checklist (owner directive 2026-11-30 14:37). Status per item with evidence.
-Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.112 (generated numbers: CURRENT_STATUS.md).
+Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.113 (generated numbers: CURRENT_STATUS.md).
 
 ## Section 2: data and report conflicts
 | # | Item | Status | Evidence |
@@ -20,7 +20,7 @@ Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Re
 | 4 Source reliability system, conflict detection | PARTIAL | V/A/T/N exist with defined meaning; no per-record last-verified date, method, reviewed models; duplicate/conflict detector exists in db_check.js (5 pairs) |
 | 5 Search accuracy, fixed test set, confirmed vs approximate, no auto-pick | PARTIAL | control sets exist (113 set 107/93 etc.); reasons shown to the user and separation of confirmed vs approximate NOT TESTED |
 | 6 AI and image path | NOT TESTED | OCR removed in 2.110; no image test set with accuracy by category yet |
-| 7 CI pipeline (15 checks) | FAIL | check.yml runs syntax on 7 files + db_check only |
+| 7 CI pipeline (15 checks) | PARTIAL | ci_checks.py runs items 1,2,3,4,5,7,10,13,14,15(report part) locally with PASS; item 6 is warn-only (7 of 64 source links not reachable by script, not manually checked); items 8, 9, 11, 12 need a browser and are NOT in CI yet; workflow ci.yml added, first GitHub run result is recorded when seen |
 | 8 Versioning and cache | PARTIAL | footer label was stale (inv-v93, date 11-29) and is now checked against sw.js and dev-data by consistency_check; still hand-bumped, not one generated source; update scenario test NOT TESTED; earlier finding: three unrelated markers (app label, sw cache name, build); update scenario test not done |
 | 9 Multi-size UI tests | PARTIAL | headless Chrome 360px and 880px only; no tablet matrix; no real phone (stated) |
 | 10 Performance, privacy, security | NOT TESTED | |

@@ -270,3 +270,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r148 (16:25: 2.118 status dots as CSS circles; ui_matrix 50 views clean, cdpn4 107/93, db_verify 0 mismatches.): Status dots as CSS circles N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r149 (16:42: 2.119 consent notice and list spacing; ai_consent_test 14/14, ui_matrix 50 views clean incl. gap check, cdpn4 107/93, db_verify 0 mismatches.): Consent before AI send and list spacing N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r150 (17:02: 2.120 test hardening for CI; ai_consent_test 14/14 local, db_verify 0 mismatches.): CI browser tests hardened N now 3. db_verify 0 mismatches. Not tested on a real phone.

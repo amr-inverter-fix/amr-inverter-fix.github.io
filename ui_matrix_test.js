@@ -1,9 +1,10 @@
 // Multi-size UI check (headless Chrome emulation, NOT real devices). Usage: node ui_matrix_test.js URL
 // Per width x tab x theme: horizontal overflow, JS errors, small tap targets (<32px), small text (<11px).
 const {spawn}=require('child_process');const url=process.argv[2]||'http://localhost:8768/index.html';
-const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--remote-debugging-port=9375','--user-data-dir=/tmp/cdpui'+Date.now(),'about:blank'],{stdio:'ignore'});
+const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--no-first-run','--remote-debugging-port=9375','--user-data-dir=/tmp/cdpui'+Date.now(),'about:blank'],{stdio:['ignore','ignore','pipe']});let cerr='';ch.stderr.on('data',d=>{cerr+=d;if(cerr.length>3000)cerr=cerr.slice(-3000)});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-(async()=>{let tabs;for(let i=0;i<40;i++){try{tabs=await (await fetch('http://127.0.0.1:9375/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+(async()=>{let tabs;for(let i=0;i<100;i++){try{tabs=await (await fetch('http://127.0.0.1:9375/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+if(!tabs){console.log('FAIL Chrome did not answer on its debug port after 30 s. Chrome stderr: '+cerr.slice(-800));process.exit(1)}
 const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
 let id=0;const pend={};const errs=[];ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete pend[d.id]}
  if(d.method==='Runtime.exceptionThrown')errs.push(d.params.exceptionDetails.text+' '+((d.params.exceptionDetails.exception||{}).description||'').slice(0,100));

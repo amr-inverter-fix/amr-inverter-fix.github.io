@@ -486,3 +486,9 @@ Search change (app.js, fuzzy name fallback): when no result, a phrase whose 2+ w
 
 ## r115 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r116 (2026-11-30)
+Search change (app.js): when nothing else matched, a typed phrase of 10+ characters that appears inside a record name now matches it. Headless Chrome, same 113 records searched by first 3 words of name (no code): r114 found 81 / top-1 67; r115 found 98 / top-1 79; r116 found 107 / top-1 93. Remaining misses are prefixes shared by many records (Kostal 1, SolarEdge 5). Only runs when there was no result. Not tested on a real phone.
+
+## r116 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

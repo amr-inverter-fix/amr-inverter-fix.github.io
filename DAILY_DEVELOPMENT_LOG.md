@@ -202,3 +202,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r114 (07:31: r114 re-check Sineng 15 and Livoltek 28, 1 fix, no improvement kept): Re-check Sineng and Livoltek, 1 fix N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r115 (07:42: r115 Hypon recheck 0 defects, name-phrase search improved 81 to 98 of 113): Hypontech HPS re-check, search by name phrase N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r116 (07:50: r116 Hypones recheck 0 defects, phrase search 98 to 107 of 113): Hypontech HES re-check, phrase search N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -33,6 +33,8 @@ for f in ['HANDOFF.md','ROADMAP.md','CURRENT_STATUS.md','README.md']:
 for f in ['db_quality_report.json','retrieval_metrics.json','RELEASE_NOTES.md','INVERTER_FIX_TEST_REPORT.md','DEVELOPMENT_PROGRESS.md','INVERTER_FIX_ENGINEERING_AUDIT.md']:
     t=open(f).read(600)
     if f not in HL and not hist.search(t): bad.append(f+' has no HISTORICAL banner')
+qc=json.load(open('db_quality_current.json'))
+if qc['total_records']!=n or qc['verification_counts']!={k:dbver.get(k,0) for k in 'VATCBN'} or sum(v['records'] for v in qc['per_source'].values())!=n: bad.append('db_quality_current.json does not match the data')
 if bad:
     print('CONSISTENCY FAIL'); [print(' -',x) for x in bad]; sys.exit(1)
 print('CONSISTENCY OK records',n,'brands',b,dbver)

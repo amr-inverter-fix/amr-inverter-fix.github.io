@@ -1,12 +1,12 @@
 {
- "version": "Release 2.138",
- "build": "2026-11-30-r168",
- "updated": "2026-11-30T23:15:28+02:00",
- "last_test_run": "r167 2026-11-29",
+ "version": "Release 2.139",
+ "build": "2026-11-30-r169",
+ "updated": "2026-11-30T23:23:01+02:00",
+ "last_test_run": "r168 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r167 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r168 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.139 (r169): report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and ...",
   "Release 2.138 (r168): Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted).",
   "Release 2.137 (r167): Privacy review of the shipped code (PRIVACY_REVIEW.md).",
   "Release 2.136 (r166): perf_test.js now prints the 6 slowest queries.",
@@ -27,15 +28,14 @@
   "Release 2.128 (r158): A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull ...",
   "Release 2.127 (r157): dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ...",
   "Release 2.126 (r156): Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) ...",
-  "Release 2.125 (r155): Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query ...",
-  "Release 2.124 (r154): Search results are now grouped: confirmed (exact code or exact name) and approximate (text similarity or ..."
+  "Release 2.125 (r155): Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.138 (r168)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.139 (r169)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.139",
+   "date": "2026-11-29",
+   "build": "r169",
+   "note": "report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and verification, field fill (model, source_page, cause 0 of 27"
+  },
   {
    "v": "Release 2.138",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r158",
    "note": "A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull request merges into main, so Pages publishes only checke"
-  },
-  {
-   "v": "Release 2.127",
-   "date": "2026-11-29",
-   "build": "r157",
-   "note": "dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ci_last_run.json, which ci_checks.py writes. Row 11 of DIR"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.138 (r168)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.139 (r169)",
   "total": 2728
  },
- "test_rounds_logged": 186
+ "test_rounds_logged": 187
 }

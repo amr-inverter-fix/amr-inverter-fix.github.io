@@ -184,3 +184,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r105 (05:42: Lux 38 V, prefers-contrast): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r106 (05:52: Sungrow 58 V, contrast borders): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r107 (06:05: FIMER 42 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

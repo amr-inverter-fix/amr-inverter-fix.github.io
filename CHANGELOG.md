@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.96 (2026-11-29, build r126)
+Search: name aliases written in camel case (FanFault3, TempFault_Bat) now also match when typed with spaces, underscores or in lower case (fan fault 3, temp fault bat). ZCS set of 10 queries: found 3 to 10 (loose check: text appears in a card). Controls unchanged: 113-query set 107 found 93 top-1, 240 mixed set 240 of 240. Data unchanged.
+- Verification column now: V 2565, A 3, T 32, C 0, B 0, N 3 (total 2603). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.95 (2026-11-29, build r125)
 Added Zucchetti ZCS Azzurro HYD5000-HYD20000-ZSS (121 records, official manual section 6, V by record-by-record comparison of code, name and fix text against the manual; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1). Search: with a brand selected, prefixed codes such as id42 and ID 42 now find ID042 (zcs set of 25 queries: found 9 to 23, the remaining 2 are test artefacts; controls unchanged: 113 set 107 found 93 top-1, 240 mixed set 240).
 - Verification column now: V 2565, A 3, T 32, C 0, B 0, N 3 (total 2603). This is a text match against the official page, not a device test. Not tested on a real phone.

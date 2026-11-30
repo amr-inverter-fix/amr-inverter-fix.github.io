@@ -1,12 +1,12 @@
 {
- "version": "Release 2.95",
- "build": "2026-11-30-r125",
- "updated": "2026-11-30T09:57:33+02:00",
- "last_test_run": "r124 2026-11-29",
+ "version": "Release 2.96",
+ "build": "2026-11-30-r126",
+ "updated": "2026-11-30T10:05:56+02:00",
+ "last_test_run": "r125 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r124 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r125 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.96 (r126): Search: name aliases written in camel case (FanFault3, TempFault_Bat) now also match when typed with spaces, ...",
   "Release 2.95 (r125): Added Zucchetti ZCS Azzurro HYD5000-HYD20000-ZSS (121 records, official manual section 6, V by ...",
   "Release 2.94 (r124): Search fix.",
   "Release 2.93 (r123): UI improvement.",
@@ -27,15 +28,14 @@
   "Release 2.85 (r115): Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix ...",
   "Release 2.84 (r114): Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, ...",
   "Release 2.83 (r113): Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault ...",
-  "Release 2.82 (r112): Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages ...",
-  "Release 2.81 (r111): Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code ..."
+  "Release 2.82 (r112): Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages ..."
  ],
  "db": {
   "records": 2603,
   "brands": 63,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.95 (r125)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.96 (r126)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.96",
+   "date": "2026-11-29",
+   "build": "r126",
+   "note": "Search: name aliases written in camel case (FanFault3, TempFault_Bat) now also match when typed with spaces, underscores or in lower case (fan fault 3, temp fau"
+  },
   {
    "v": "Release 2.95",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r115",
    "note": "Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix text): 0 defects. Category is the app's own groupi"
-  },
-  {
-   "v": "Release 2.84",
-   "date": "2026-11-29",
-   "build": "r114",
-   "note": "Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, name, fix text). Category is the app's own groupin"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2568,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.95 (r125)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.96 (r126)",
   "total": 2603
  },
- "test_rounds_logged": 143
+ "test_rounds_logged": 144
 }

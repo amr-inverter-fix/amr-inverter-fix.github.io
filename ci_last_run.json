@@ -1,6 +1,6 @@
 {
- "run_at": "2026-11-30T21:51:10+02:00",
- "base_commit": "9acac1f2dffc958b2a008000f797d2545afb89d8",
+ "run_at": "2026-11-30T22:02:14+02:00",
+ "base_commit": "0d78a57c015ab411379dd3033c5c17f349ea72ee",
  "items": [
   {
    "status": "PASS",
@@ -52,7 +52,7 @@
   },
   {
    "status": "PASS",
-   "name": "16 source manual version/date: every value appears verbatim in the source doc text and is in the DB (39 sources)"
+   "name": "16 source manual version/date: every value is in the DB and appears verbatim in its recorded evidence (doc text, url file name or quoted PDF cover) (45 sources)"
   },
   {
    "status": "WARN",

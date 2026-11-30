@@ -292,3 +292,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r159 (20:30: 2.129 CI wait): CI test start-up wait N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r160 (21:50: 2.130 source manual version/date): Manual version and date per source N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r161 (22:01: 2.131 cover versions): More source versions from PDF covers N now 3. db_verify 0 mismatches. Not tested on a real phone.

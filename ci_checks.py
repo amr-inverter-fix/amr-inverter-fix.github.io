@@ -46,11 +46,17 @@ rc1,o1=run('python3 conflict_report.py --unexplained'); rc2,o2=run('python3 conf
 ok('4 conflict report: 0 unexplained same-code conflicts and CONFLICT_REPORT.md is current',rc1==0 and o1.strip()=='0' and rc2==0,'unexplained '+o1.strip()+' report_current '+str(rc2==0))
 meta=json.load(open('source_meta.json',encoding='utf-8')); bad=[]
 for k,m in meta.items():
-    r=db.execute('select doc,manual_version,manual_date from sources where source_id=?',(k,)).fetchone()
+    r=db.execute('select doc,url,manual_version,manual_date from sources where source_id=?',(k,)).fetchone()
     if not r: bad.append(k+' missing source'); continue
-    for i,f in ((1,'manual_version'),(2,'manual_date')):
-        if m.get(f) and (m[f] not in (r[0] or '') or r[i]!=m[f]): bad.append(k+' '+f)
-ok('16 source manual version/date: every value appears verbatim in the source doc text and is in the DB (%d sources)'%len(meta),not bad,str(bad))
+    ev=m.get('evidence')
+    for i,f in ((2,'manual_version'),(3,'manual_date')):
+        if not m.get(f): continue
+        if r[i]!=m[f]: bad.append(k+' '+f+' not in DB')
+        elif ev=='doc_text' and m[f] not in (r[0] or ''): bad.append(k+' '+f+' not in doc text')
+        elif ev=='url_filename' and m[f] not in (r[1] or ''): bad.append(k+' '+f+' not in url')
+        elif ev=='pdf_cover' and m[f] not in m.get('cover_quote',''): bad.append(k+' '+f+' not in cover quote')
+        elif ev not in ('doc_text','url_filename','pdf_cover'): bad.append(k+' unknown evidence')
+ok('16 source manual version/date: every value is in the DB and appears verbatim in its recorded evidence (doc text, url file name or quoted PDF cover) (%d sources)'%len(meta),not bad,str(bad))
 # warn-only: source link reachability
 urls=sorted({u for (u,) in db.execute("select url from sources where url like 'http%'")})
 dead=[]

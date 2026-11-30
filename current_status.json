@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T16:24:55+02:00",
- "version": "Release 2.118",
- "build": "2026-11-30-r148",
- "sw_cache": "inv-v208",
+ "generated_at": "2026-11-30T16:41:17+02:00",
+ "version": "Release 2.119",
+ "build": "2026-11-30-r149",
+ "sw_cache": "inv-v209",
  "base_commit": "9b6e4028fbe2984b5b16b51cf3a3f3c401905ec5",
  "base_commit_note": "commit the release was built on (its parent); the release commit SHA exists only after the commit",
  "records_js": 2728,

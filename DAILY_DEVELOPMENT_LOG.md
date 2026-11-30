@@ -221,4 +221,4 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 
 - r124 (09:36: r125 single-digit code in sentence, 44 to 132 of 132): Single-digit codes found inside a sentence N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
-- r125 (09:52: r126 zcs added, prefixed-code search): Zucchetti ZCS brand and ID-style code search N now 124. db_verify 0 mismatches. Not tested on a real phone.
+- r125 (09:52: r126 zcs added, prefixed-code search): Zucchetti ZCS brand and ID-style code search N now 3. db_verify 0 mismatches. Not tested on a real phone.

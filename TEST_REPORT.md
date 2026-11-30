@@ -480,3 +480,9 @@ Re-check of older V: Sineng 15, Livoltek 28 vs manuals (side-by-side). 1 defect 
 
 ## r114 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r115 (2026-11-30)
+Search change (app.js, fuzzy name fallback): when no result, a phrase whose 2+ words (over 3 letters) all appear in a record name now matches. Headless Chrome, 113 sampled records searched by first 3 words of the name, no code: before found 81, top-1 67; after found 98, top-1 79. Fallback only runs when there was no result, so existing hits are unchanged. Not tested on a real phone.
+
+## r115 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

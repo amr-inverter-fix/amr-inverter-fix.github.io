@@ -282,3 +282,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r154 (18:08: 2.124 confirmed vs approximate): Confirmed and approximate results separated N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r155 (18:27: 2.125 similar-code test): Similar-code test N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r156 (18:31: 2.126 checklist correction): Checklist correction N now 3. db_verify 0 mismatches. Not tested on a real phone.

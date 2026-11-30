@@ -236,3 +236,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r131 (11:54: r132 brand word in text): Brand typed in the search text N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r132 (12:12: r133 half-typed word): Search with a half-typed last word N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r133 (12:33: r133b underscore codes): Underscore-separated codes in search N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -1,12 +1,12 @@
 {
- "version": "Release 2.102",
- "build": "2026-11-30-r132",
- "updated": "2026-11-30T12:13:42+02:00",
- "last_test_run": "r131 2026-11-29",
+ "version": "Release 2.103",
+ "build": "2026-11-30-r133",
+ "updated": "2026-11-30T12:33:31+02:00",
+ "last_test_run": "r132 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r131 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r132 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.103 (r133): Search now recognises codes typed with an underscore (F_26, ID_003).",
   "Release 2.102 (r132): If the last typed word is not a known word and the earlier words match a record name exactly, search now ...",
   "Release 2.101 (r131): When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now ...",
   "Release 2.100 (r130): When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in ...",
@@ -27,15 +28,14 @@
   "Release 2.92 (r122): Search ranking fix.",
   "Release 2.91 (r121): Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS ...",
   "Release 2.90 (r120): SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text).",
-  "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ...",
-  "Release 2.88 (r118): Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: ..."
+  "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.102 (r132)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.103 (r133)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.103",
+   "date": "2026-11-29",
+   "build": "r133",
+   "note": "Search now recognises codes typed with an underscore (F_26, ID_003). 47 test queries in headless Chrome (not a real phone): found 30 to 47, top result 28 to 45."
+  },
   {
    "v": "Release 2.102",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r122",
    "note": "Search ranking fix. When a query matched several records with the same score (for example the text Output overload, which matches the alias Overload of many bra"
-  },
-  {
-   "v": "Release 2.91",
-   "date": "2026-11-29",
-   "build": "r121",
-   "note": "Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS SMILE-T10 Installation Manual V05.1, section 10.2.1. M"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.102 (r132)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.103 (r133)",
   "total": 2728
  },
- "test_rounds_logged": 150
+ "test_rounds_logged": 151
 }

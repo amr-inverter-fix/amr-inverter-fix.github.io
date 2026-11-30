@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.121 (2026-11-29, build r151)
+Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed). Number chooser: values with a decimal point also get a 'without the dot' option, and a hint about letter prefixes. The app never auto-picks a number as a fault code. Method: live-site photo run; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1. A worker prompt wording change was tried, measured with no gain, and rolled back.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.120 (2026-11-29, build r150)
 ai_consent_test.js and ui_matrix_test.js wait longer for Chrome and print Chrome errors on failure; added ci-browser-ui workflow (runs both tests). No app or data change. Records unchanged 2728.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

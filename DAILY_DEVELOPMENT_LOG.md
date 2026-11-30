@@ -214,3 +214,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r120 (08:45: SAJ labels): SAJ 3 name labels aligned to the manual N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r121 (09:03: r122 Alpha ESS 31 added, V 2444): Alpha ESS SMILE-T10 added (31 codes) N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r122 (09:17: r123 search tie-break, ae 56 queries top-1 50 to 54, control 113 unchanged): Search tie-break: longer matching alias or name ranks first N now 3. db_verify 0 mismatches. Not tested on a real phone.

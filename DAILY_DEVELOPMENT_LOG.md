@@ -158,3 +158,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r92 (03:25: r92 Victron 25 V, focus ring): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r93 (03:36: r93 Schneider 30 V, touch targets): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r94 (03:46: r94 Deye 25 V, enterkeyhint): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

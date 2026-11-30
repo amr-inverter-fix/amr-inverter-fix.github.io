@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.64 (2026-11-29, build r94)
+Release 2.64: Deye SG04LP3 25 records promoted to V by record-by-record comparison of code, name and fix text with the official manual Chart 7-1 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 5 unlabelled extras removed or labelled, 1 missing manual step added. Search key on phone keyboards.
+- Verification column now: V 1483, A 883, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.63 (2026-11-29, build r93)
 Release 2.63: Schneider Conext SW 30 records promoted to V by record-by-record comparison of code, name and fix text with the official manual 975-0638-01-03 tables 5-3 and 5-4 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 7 small non-manual extras removed. Larger touch targets on phones.
 - Verification column now: V 1458, A 908, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

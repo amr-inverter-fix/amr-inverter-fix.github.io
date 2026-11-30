@@ -190,3 +190,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r108 (06:20: SMA 26 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r109 (06:35: SMA CORE1 49 + SB-US 59 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r110 (06:45: SMA Sunny Island 110 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

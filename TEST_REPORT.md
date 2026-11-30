@@ -454,3 +454,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r109 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2085 A281 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r110 (2026-11-30)
+- SMA Sunny Island 110 records compared with the official SMA Sunny Island SI-12 manual, Event Messages table (manuals.sma.de/SI-12, 214 rows, page text complete to the end of the table): 110 V, 0 defects. Method: per record, the manual row of the same event number; name and each sentence searched in it (cross-reference link text removed on both sides), then each sentence of the row's Corrective measures part searched in the record (0 omitted), plus a check for non-manual labels (0). Manual rows not in the app are frozen, not added. Category is the app's own grouping. No device test.
+- Improvement: none kept. Search was measured in headless Chrome for all 117 Sunny Island codes (first and last code of each range, brand smasi selected): 117 found, 117 in first place, so nothing to fix.
+- db_check OK, db_verify 0 mismatches. Expected column: V2195 A171 T32 C0 B0 N3.
+
+## r110 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2195 A171 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

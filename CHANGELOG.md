@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.98 (2026-11-29, build r128)
+Search now corrects typos (1 edit, 2 edits for words of 9+ letters) in words of 5+ letters against the app's own vocabulary (names, aliases, brand words) before matching. Headless Chrome, 98 typo queries made from the 113 no-code set: found 18 to 84, top-1 16 to 71. Controls unchanged: 113 set 107 found / 93 top-1, 240 mixed 240 of 240. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.97 (2026-11-29, build r127)
 Added Zucchetti ZCS Azzurro 1PH HYD3000-HYD6000-ZP1 (125 records, official manual section 12; V by record-by-record comparison of code, name and fix text against the manual; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1). Left out: ID865 and ID903 (no solution in the manual), reserved entries ID100, ID189, ID401-432, and rows with no readable code. Search unchanged this round apart from the brand keywords.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

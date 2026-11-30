@@ -1,12 +1,12 @@
 {
- "version": "Release 2.129",
- "build": "2026-11-30-r159",
- "updated": "2026-11-30T20:30:19+02:00",
- "last_test_run": "r158 2026-11-29",
+ "version": "Release 2.130",
+ "build": "2026-11-30-r160",
+ "updated": "2026-11-30T21:50:26+02:00",
+ "last_test_run": "r159 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r158 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r159 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.130 (r160): Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the ...",
   "Release 2.129 (r159): search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s).",
   "Release 2.128 (r158): A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull ...",
   "Release 2.127 (r157): dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ...",
@@ -27,15 +28,14 @@
   "Release 2.119 (r149): Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with ...",
   "Release 2.118 (r148): Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so ...",
   "Release 2.117 (r147): No data change.",
-  "Release 2.116 (r146): No data change.",
-  "Release 2.115 (r145): No data change."
+  "Release 2.116 (r146): No data change."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.129 (r159)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.130 (r160)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.130",
+   "date": "2026-11-29",
+   "build": "r160",
+   "note": "Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the sources table (DB user_version 3, file source_meta."
+  },
   {
    "v": "Release 2.129",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r149",
    "note": "Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with accept once, accept and remember, or decline. Decli"
-  },
-  {
-   "v": "Release 2.118",
-   "date": "2026-11-29",
-   "build": "r148",
-   "note": "Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so devices on Android 9 or older do not show empty boxes."
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.129 (r159)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.130 (r160)",
   "total": 2728
  },
- "test_rounds_logged": 177
+ "test_rounds_logged": 178
 }

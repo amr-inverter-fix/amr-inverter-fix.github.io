@@ -358,3 +358,4 @@ html{scroll-padding-bottom:calc(var(--navh) + 18px)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 :root{accent-color:#0f7a55}
 .res li,.res p{text-wrap:pretty}
+@media (forced-colors:active){button,.btn,.chip,.linkbtn,.printbtn,.sharebtn,.sharebtn2{border:1px solid ButtonText}}

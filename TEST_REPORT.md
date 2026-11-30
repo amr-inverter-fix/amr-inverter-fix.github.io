@@ -405,3 +405,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r103 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1785 A581 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r104 (2026-11-30)
+- Deye US 28 records compared with Chart 7-1 (pages 40-42) of the official Deye SUN-8/15K-SG01HP3-US-AM2 manual (deyeinverter.com, Aug 2025): 28 V. 3 records fixed (F16, F20, F23). Category is the app's own grouping. No device test.
+- Change: forced-colors (high contrast mode) border for buttons and chips. Tested in headless Chrome with forced-colors emulation: button border 0px none before, 1px solid after; with the rule switched off as a control, 0px again. Not tested on a real phone or a real Windows high contrast theme.
+- db_check OK, db_verify 0 mismatches. Expected column: V1813 A553 T32 C0 B0 N3.
+
+## r104 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1813 A553 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

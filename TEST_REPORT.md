@@ -657,3 +657,6 @@ New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official 
 
 ## r170 (2026-11-30)
 - db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. ci_checks CI OK. Dates of older entries corrected from git history (see changelog 2.140).
+
+## r171 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Verification column: V2690 A3 T32 C0 B0 N3. UI checks, if any, are listed in the changelog entry for this round. No real-phone test.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.141 (2026-11-30, build r171)
+Added ai_error_test.js (headless Chrome, worker replies faked, nothing real sent): rate_limited, daily_limit, too_large, bad_type, not_configured, network failure, non-JSON 502, upstream_error 500 and an unreadable photo each show their own Arabic message, no JS exception, page stays usable; a good reply shows the review card. 10/10 PASS, no app change. Method: automated headless test; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.140 (2026-11-30, build r170)
 Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), devgen.py (generates dev-data.json) and the missing make_hostile_files.py (named in 2.138 but never uploaded) to the repo. devgen output is unchanged except the time stamp. Also corrected the release date label of 95 changelog entries and 94 test-report headings from 2026-11-29 to 2026-11-30: my release script had written a fixed 2026-11-29 for every release; the new date is the Cairo date of the first commit that added each entry (git history). Method: running the scripts and comparing output, git log; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

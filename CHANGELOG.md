@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.117 (2026-11-29, build r147)
+No data change. Visible UI: browse list rows and the how-to-photograph row are now at least 40px high (were 24px) and the bottom tab labels are 12px (were 10.88px). Found by the new ui_matrix_test.js (5 widths x 5 tabs x light/dark = 50 views): before 42 views with small tap targets and 50 with small text; after 0 and 0, no horizontal overflow, no JS errors. Headless Chrome emulation only, not a real phone; no device test.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.116 (2026-11-29, build r146)
 No data change. Added sw_update_test.js: serve the 2.112 build, replace files with the current build, check that one reload shows the new build and cache name, the old cache is deleted, records load, then reload offline and check page and DB load from cache (5/5 PASS). Added load_timing.js: DB ready median 256 ms with schema v2 vs 259 ms with v1 (local, headless Chrome, cold cache, 5 runs). cdpv 240/240 re-run. Headless Chrome only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

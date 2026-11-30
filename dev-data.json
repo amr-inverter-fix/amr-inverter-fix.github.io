@@ -1,12 +1,12 @@
 {
- "version": "Release 2.116",
- "build": "2026-11-30-r146",
- "updated": "2026-11-30T15:52:56+02:00",
- "last_test_run": "r145 2026-11-29",
+ "version": "Release 2.117",
+ "build": "2026-11-30-r147",
+ "updated": "2026-11-30T16:15:59+02:00",
+ "last_test_run": "r146 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r145 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r146 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.117 (r147): No data change.",
   "Release 2.116 (r146): No data change.",
   "Release 2.115 (r145): No data change.",
   "Release 2.114 (r144): No data change.",
@@ -27,15 +28,14 @@
   "Release 2.106 (r136): Visible UI: the brand strip is now a toggle button (count and selected brand shown, aria-expanded, state ...",
   "Release 2.105 (r135): Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme ...",
   "Release 2.104 (r134): When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius).",
-  "Release 2.103 (r133): Search now recognises codes typed with an underscore (F_26, ID_003).",
-  "Release 2.102 (r132): If the last typed word is not a known word and the earlier words match a record name exactly, search now ..."
+  "Release 2.103 (r133): Search now recognises codes typed with an underscore (F_26, ID_003)."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.116 (r146)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.117 (r147)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.117",
+   "date": "2026-11-29",
+   "build": "r147",
+   "note": "No data change. Visible UI: browse list rows and the how-to-photograph row are now at least 40px high (were 24px) and the bottom tab labels are 12px (were 10.88"
+  },
   {
    "v": "Release 2.116",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r136",
    "note": "Visible UI: the brand strip is now a toggle button (count and selected brand shown, aria-expanded, state remembered, animated, respects reduced motion) that ope"
-  },
-  {
-   "v": "Release 2.105",
-   "date": "2026-11-29",
-   "build": "r135",
-   "note": "Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme buttons sit in their own row (44px touch size kept). Ch"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.116 (r146)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.117 (r147)",
   "total": 2728
  },
- "test_rounds_logged": 164
+ "test_rounds_logged": 165
 }

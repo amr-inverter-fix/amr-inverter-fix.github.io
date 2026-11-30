@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.139 (2026-11-29, build r169)
+report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and verification, field fill (model, source_page, cause 0 of 2728; review_method 2690), 5 duplicate source+code pairs, manual version 33 and date 23 of 64 sources. consistency_check.py fails if it disagrees with the data (negative control: tampered total flagged). The old db_quality_report.json (2026-11-27) stays unchanged as HISTORICAL. Method: generated from the DB; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.138 (2026-11-29, build r168)
 Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted). Found that with consent given, files the browser cannot decode as an image (empty, text or html renamed .jpg, corrupt jpg, svg renamed .png, huge-dimension png, odd file names) were uploaded to the AI worker unchanged. Fixed: such files are not sent, the user sees the existing image-not-supported message. A valid image is still sent once. Method: automated headless test; category is the app's own grouping; there is no device test; no fault record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

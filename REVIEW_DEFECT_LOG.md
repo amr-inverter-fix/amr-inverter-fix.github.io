@@ -50,3 +50,4 @@
 | 2026-11-30 | r130 | search | filler-word retry (not a record review); ZSR 3PH HYD30000-60000 manual checked and not added (misaligned description cells) | 0 | none |
 | 2026-11-30 | r131 | search | word-order-free name match (not a record review) | 0 | none |
 | 2026-11-30 | r132 | search | brand word typed in the text no longer blocks name matching (not a record review) | 0 | none |
+| 2026-11-30 | r133 | search | half-typed last word (not a record review) | 0 | none |

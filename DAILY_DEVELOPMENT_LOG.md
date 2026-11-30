@@ -234,3 +234,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r130 (11:41: r131 word-order-free name match): Search matches name words in any order N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r131 (11:54: r132 brand word in text): Brand typed in the search text N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r132 (12:12: r133 half-typed word): Search with a half-typed last word N now 3. db_verify 0 mismatches. Not tested on a real phone.

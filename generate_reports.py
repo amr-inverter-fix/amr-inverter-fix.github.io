@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""One entry point for current count/status/conflict reports.
+Usage: python3 generate_reports.py [--check]
+--check regenerates in an isolated copy and fails on stale report content.
+Check ignores generation times and base-commit identity (a release records its parent).
+Retrieval metrics are measured separately in Chrome, never fabricated here.
+"""
+import argparse
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+OUTPUTS = ('dev-data.json', 'current_status.json', 'CURRENT_STATUS.md',
+           'db_quality_current.json', 'CONFLICT_REPORT.md')
+
+
+def generate(root):
+    for script in ('devgen.py', 'conflict_report.py', 'report_gen.py'):
+        subprocess.run([sys.executable, script], cwd=root, check=True)
+
+
+def stable(path):
+    text = path.read_text(encoding='utf-8')
+    if path.suffix == '.json':
+        data = json.loads(text)
+        for key in ('generated_at', 'updated', 'base_commit'):
+            data.pop(key, None)
+        return data
+    text = re.sub(r'base commit [0-9a-f]{12}', 'base commit [sha]', text)
+    return re.sub(r'^Generated \S+ by report_gen.py\.',
+                  'Generated [time] by report_gen.py.', text, flags=re.M)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    if not args.check:
+        generate(ROOT)
+        print('REPORTS GENERATED: ' + ', '.join(OUTPUTS))
+        return 0
+    with tempfile.TemporaryDirectory(prefix='inverter-reports-') as temp:
+        work = Path(temp) / 'repo'
+        shutil.copytree(ROOT, work, ignore=shutil.ignore_patterns('.git', 'node_modules', '__pycache__'))
+        # Report metadata must name the real base commit, not the temporary copy.
+        env = os.environ.copy()
+        gitdir = subprocess.run(['git', 'rev-parse', '--absolute-git-dir'], cwd=ROOT,
+                                capture_output=True, text=True, check=True).stdout.strip()
+        env.update(GIT_DIR=gitdir, GIT_WORK_TREE=str(ROOT))
+        for script in ('devgen.py', 'conflict_report.py', 'report_gen.py'):
+            subprocess.run([sys.executable, script], cwd=work, env=env, check=True)
+        stale = [name for name in OUTPUTS if not (ROOT / name).exists()
+                 or stable(ROOT / name) != stable(work / name)]
+        if stale:
+            print('REPORTS STALE: ' + ', '.join(stale))
+            return 1
+    print('REPORTS CURRENT: ' + ', '.join(OUTPUTS))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

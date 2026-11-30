@@ -462,3 +462,7 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r110 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2195 A171 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+- r111 review: Fronius 96 compared, V2291 A75 T32 N3. Improvement: none kept this round (nothing measured).
+
+## r111 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2291 A75 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

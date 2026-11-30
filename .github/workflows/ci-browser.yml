@@ -1,0 +1,16 @@
+name: ci-browser
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          python3 -m http.server 8768 &
+          sleep 2
+          node search_test.js http://localhost:8768/index.html | tee out.txt
+          if grep -q '^FAIL' out.txt; then exit 1; fi
+          grep -q 'categories failing: 0' out.txt

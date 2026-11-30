@@ -243,3 +243,9 @@ Search Hoymiles code 141, open the report from the result card, print to PDF: 2 
 
 ## r83 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1246 A1120 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r84 regression re-check of older V brands (scripts run against the live data)
+Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and ABB blocks re-read by the same scripts, no change found. Automated re-check only.
+
+## r84 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1261 A1105 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

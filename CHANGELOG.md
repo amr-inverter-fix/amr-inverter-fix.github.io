@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.54 (2026-11-29, build r84)
+- V promotion (record-by-record comparison with the official KACO blueplanet 3.0 to 20.0 NX3 M2 manual, sections 10.5 Error code and the LED table): KACO 15 of 15 (No LED, Melted terminals, E03, E05, E34, E35, E36, E37, E38, E40, E46, E48, E65, E69, W165). All steps were read against the manual; the manual's merged blocks (E03-E05, E34/E48, E36/E38) are shared by the paired records as in the manual. Defects found: none. The manual covers the NX3 M2 family only. Category is the app's own grouping. No device test. Re-check of older V brands this round: Kostal 129 of 129 still match by script. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 1261, A 1105, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.53 (2026-11-29, build r83)
 - V promotion (record-by-record comparison with the official Hoymiles HMS-300/350/400/450/500-1T single-phase microinverter manual, section 6.1 Troubleshooting List): Hoymiles 21 of 21 (codes 121, 124, 125, 127, 129, 130, 141 to 149, 205, 207, 209, 213, 215, 216). Every code, name and handling step was read against the table; a word-coverage script found 0 words in the records that are absent from the manual page. Defects found: none. Not in the app because new records are frozen: manual code range 301-314 (device failure). The manual covers the HMS-xxx-1T family; other Hoymiles families were not compared. Category is the app's own grouping. No device test. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1246, A 1120, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

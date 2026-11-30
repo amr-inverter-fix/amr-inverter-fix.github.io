@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.82 (2026-11-29, build r112)
+Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages (support.huawei.com, EDOC1100345192): 47 now V, 28 corrected (one wrong current value fixed, partial text completed, stray page text removed). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2338, A 28, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.81 (2026-11-29, build r111)
 Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code pages (code, name, behaviour and remedy text): 96 now V, 2 fixed (311 non-manual advice labelled, 581 full manual text). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2291, A 75, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

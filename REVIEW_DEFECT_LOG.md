@@ -53,3 +53,4 @@
 | 2026-11-30 | r133 | search | half-typed last word (not a record review) | 0 | none |
 - r133b (2.103, 12:33): underscore-separated code (F_26, ID_003) was not recognised; diagnose now turns letter_digit underscores into spaces. 47 queries found 30 to 47. No record changed.
 - r134 (2.104, 12:57): misspelled brand name typed with no brand selected (e.g. huawi, fornius) was not detected; detectBrands now allows one typo (two for 9+ letters) on brand keywords of 6+ letters when no brand matched. 70 queries found 64 to 70. No record changed.
+- 2.105 (13:15): no data defect. Visible UI change: on screens up to 480px the header title no longer wraps to 3 lines; the three header buttons moved to their own row. Checked in headless Chrome at 360px, light and dark, before and after.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.69 (2026-11-29, build r99)
+Release 2.69: Studer 32 records marked V by a record-by-record comparison of code, name and fix text with the Troubleshooting table of the official Xtender manual V1.3.1 (no defects). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added scroll-padding-bottom (headless Chrome tested, no real phone).
+- Verification column now: V 1658, A 708, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.68 (2026-11-29, build r98)
 Release 2.68: SOFAR 59 records marked V by a record-by-record comparison of code, name and fix text with Table 7-1 of the official HYD 3K~6K-ES manual (38 records cleaned of unlabelled extras). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added format-detection telephone=no (headless Chrome tested, no real phone).
 - Verification column now: V 1626, A 740, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

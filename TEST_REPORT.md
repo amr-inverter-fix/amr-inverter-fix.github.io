@@ -365,3 +365,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r98 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1626 A740 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r99 (2026-11-30)
+- Studer 32 records compared with the Troubleshooting table (section 15) of the Xtender off-grid manual V1.3.1 (code, name, fix text): 32 V, no defects.
+- Change: html scroll-padding-bottom 86px (bottom nav height 68px plus 18px) so a focused field is not hidden under the bottom nav. Tested in headless Chrome: computed value 86px; overflow test at 320, 360, 412 px shows no wide elements. Scrolling behaviour on a real phone not tested.
+- db_check OK, db_verify 0 mismatches. Expected column: V1658 A708 T32 C0 B0 N3.
+
+## r99 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1658 A708 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

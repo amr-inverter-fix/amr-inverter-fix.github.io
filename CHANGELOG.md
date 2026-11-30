@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.81 (2026-11-29, build r111)
+Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code pages (code, name, behaviour and remedy text): 96 now V, 2 fixed (311 non-manual advice labelled, 581 full manual text). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2291, A 75, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.80 (2026-11-29, build r110)
 SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, name and every sentence both ways). 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. No style or search change this round (search measured 117 of 117 found).
 - Verification column now: V 2195, A 171, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

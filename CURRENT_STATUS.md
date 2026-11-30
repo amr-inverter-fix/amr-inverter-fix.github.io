@@ -1,6 +1,6 @@
 # Current status (generated, do not edit by hand)
 
-Generated 2026-11-30T19:59:25+02:00 by report_gen.py. Version Release 2.127, build 2026-11-30-r157, service worker cache inv-v217, base commit 1c54679c132e.
+Generated 2026-11-30T20:19:22+02:00 by report_gen.py. Version Release 2.128, build 2026-11-30-r158, service worker cache inv-v218, base commit 9121572fe6fa.
 
 - Records: 2728 (SQLite 2728). Brands: 64.
 - Verification (V/A/T/C/B/N): V 2690 / A 3 / T 32 / C 0 / B 0 / N 3

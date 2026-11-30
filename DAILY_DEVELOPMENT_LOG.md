@@ -286,3 +286,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r156 (18:31: 2.126 checklist correction): Checklist correction N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r157 (19:59: 2.127 dashboard CI card): Dashboard shows last real CI run N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r158 (20:19: 2.128 CI gate): CI gate on main N now 3. db_verify 0 mismatches. Not tested on a real phone.

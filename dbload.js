@@ -25,7 +25,7 @@
         window.KB = { src: src, faults: faults }; window.VER = VER; window.VERH = VERH; window.DBSRC = 'sqlite';
       });
   }
-  function fromJs() { window.DBSRC = 'js-fallback'; return ['data.js', 'data2.js', 'data3.js', 'data4.js', 'data5.js', 'data6.js', 'data7.js', 'data8.js', 'data9.js', 'data10.js', 'data11.js', 'data12.js', 'data13.js', 'data14.js', 'data15.js', 'data16.js', 'data17.js', 'data18.js', 'data19.js', 'data20.js', 'data21.js', 'verif.js'].reduce(function (p, f) { return p.then(function () { return js(f) }) }, Promise.resolve()) }
+  function fromJs() { window.DBSRC = 'js-fallback'; return ['data.js', 'data2.js', 'data3.js', 'data4.js', 'data5.js', 'data6.js', 'data7.js', 'data8.js', 'data9.js', 'data10.js', 'data11.js', 'data12.js', 'data13.js', 'data14.js', 'data15.js', 'data16.js', 'data17.js', 'data18.js', 'data19.js', 'data20.js', 'data21.js', 'data22.js', 'verif.js'].reduce(function (p, f) { return p.then(function () { return js(f) }) }, Promise.resolve()) }
   function fail(e) {
     var m = document.createElement('div'); m.style.cssText = 'padding:16px;margin:12px;border:2px solid #b00;border-radius:10px;background:#fff;color:#000;font:16px sans-serif;direction:rtl';
     m.textContent = 'مقدرتش أحمّل قاعدة الأعطال. اتأكد إنك فاتح الصفحة من الموقع الأصلي ثم حدّث الصفحة. مفيش نتيجة هتظهر لحد ما القاعدة تتحمّل. (' + (e && e.message) + ')';

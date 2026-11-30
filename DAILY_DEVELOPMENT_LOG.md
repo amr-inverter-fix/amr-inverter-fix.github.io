@@ -204,3 +204,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r115 (07:42: r115 Hypon recheck 0 defects, name-phrase search improved 81 to 98 of 113): Hypontech HPS re-check, search by name phrase N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r116 (07:50: r116 Hypones recheck 0 defects, phrase search 98 to 107 of 113): Hypontech HES re-check, phrase search N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r117 (08:05: r117 new brand KSTAR 50 records V): New brand KSTAR (50 records) N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -492,3 +492,9 @@ Search change (app.js): when nothing else matched, a typed phrase of 10+ charact
 
 ## r116 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r117 (2026-11-30)
+New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official KSTAR manual (sections 7.3.1 and 7.3.2). Method: every name and step line checked against the manual text by script (0 of 50 unmatched), merged table rows checked on rendered pages 124-128. Headless Chrome: brand appears in the selector; searches F07 (code, brand picked), W11 (text, brand picked), "kstar E5KT F13" and "KSTAR W08" (no brand picked) each returned the right record as the only result. MIN_RECORDS raised to 2451. V 2413, A 3, T 32, N 3, total 2451. Not tested on a real phone or device.
+
+## r117 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

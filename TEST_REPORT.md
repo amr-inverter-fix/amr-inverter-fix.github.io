@@ -437,3 +437,12 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r107 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1951 A415 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r108 (2026-11-30)
+- SMA 26 records compared with the official SMA Sunny Tripower TL-30 manual, Event Messages page (manuals.sma.de/STPTL-30, local copy /tmp/sma.txt, 45 event rows): 26 V. Method: each record read side by side with the event row of the same event number (name, cause, corrective measures). 10 records fixed. Scope: the manual is the STP TL-30 model; the app groups these as brand SMA. Category is the app's own grouping. No device test.
+- Growatt SPF 25 not reviewed: official us.growatt.com manual text reached only to the fault-code table by web fetch (50 KB limit, no troubleshooting section); browser fetch failed on config-h (proxy tunnel) and stalled on config-c. Records stay A.
+- Improvement: none kept. Line length on a 1600 px window was measured in headless Chrome: content already capped at 680 px, about 57 characters per line at 16 px, so no change was needed.
+- db_check OK, db_verify 0 mismatches. Expected column: V1977 A389 T32 C0 B0 N3.
+
+## r108 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1977 A389 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

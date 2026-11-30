@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.87 (2026-11-29, build r117)
+New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official KSTAR manual, sections 7.3.1 and 7.3.2 (kstarnewenergy.com). Every name and step compared with the manual text (0 of 50 unmatched); merged table rows checked on the rendered pages. BMS alarms W14-W18 and W21-W24 are not included. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Additions reopened by Amr at 07:54. Counts V 2413, A 3, T 32, N 3, total 2451, 61 brands.
+- Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.86 (2026-11-29, build r116)
 Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix text): 0 defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Search: a name phrase of 10+ characters now matches names containing it (113 sample: found 98 to 107). Counts V 2363, A 3, T 32, N 3, total 2401.
 - Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

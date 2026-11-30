@@ -429,3 +429,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r106 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1909 A457 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r107 (2026-11-30)
+- FIMER PVS-330-TL 42 records compared with the official PVS-330-TL Inverter Alarm Manual (fimer.com, Issue 01 2026-05-11, REV_A 2026.06.12): 42 V. Method: name and every sentence of every record searched in the manual block of the same alarm ID (script, after the fix 0 unmatched except labelled cause-ID headings and technician lines), then hand reading of the cause tables for the records with several cause ID groups. 23 records fixed. Alarm IDs 2080 and later in the manual are not in the app (frozen, not added). Category is the app's own grouping. No device test.
+- Improvement: none kept this round. scrollbar-gutter stable was tested in headless Chrome (900 px window, 4000 px content): input width 616 px before and after, no measurable layout shift in either case, so it was reverted and not claimed.
+- db_check OK, db_verify 0 mismatches. Expected column: V1951 A415 T32 C0 B0 N3.
+
+## r107 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1951 A415 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

@@ -474,3 +474,9 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 ## r113 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
 - r113 review: Growatt SPF 25 compared, V2363 A3 T32 N3. Improvement: none kept this round (nothing measured).
+
+## r114 (2026-11-30)
+Re-check of older V: Sineng 15, Livoltek 28 vs manuals (side-by-side). 1 defect fixed. Counts V 2363 A 3 T 32 N 3 total 2401, db_verify 0 mismatches. Search measurement in headless Chrome (120 sampled no-code records searched by their own name): 119 found, 119 first; 2 misses were generic word "Warning" not an alias (expected). No improvement kept this round.
+
+## r114 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2363 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

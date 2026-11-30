@@ -164,3 +164,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r95 (03:56: r95 Growatt XH 23 V, skip link): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r96 (04:08: r96 Axpert 28 V, touch-action): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r97 (04:18: r97 Sol-Ark 33 V, text-size-adjust): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

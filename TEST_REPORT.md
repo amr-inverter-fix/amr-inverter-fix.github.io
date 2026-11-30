@@ -276,3 +276,10 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r88 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1355 A1011 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r89 (2026-11-30)
+- Solis 27 compared with manual Table 9.1 (rendered page 46-47 read, merged rows checked). One defect: UN-G-V01/02 had the OV-G-V cable advice instead of the manual row it shares with OV-G-F, UN-G-F and G-IMP. Fixed. Also 9 steps lost unlabelled extras. The manual also lists the "No power" and "LCD show initializing" rows that the app does not have; not added (records frozen). Defect logged in REVIEW_DEFECT_LOG.md.
+- No non-data improvement this round.
+
+## r89 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1382 A984 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

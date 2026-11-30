@@ -8,8 +8,8 @@ fetch('dev-data.json',{cache:'no-store'}).then(function(r){return r.json()}).the
 var rate=d.tests_run?Math.round(100*d.tests_passed/d.tests_run):0;
 A.innerHTML='<div class="g"><div class="c"><div class="k">الإصدار الحالي</div><div class="v">'+d.version+'</div><div class="k">build '+d.build+'</div></div>'+
 '<div class="c"><div class="k">آخر تحديث</div><div class="v">'+d.updated.slice(0,10)+'</div></div>'+
-'<div class="c"><div class="k">الاختبارات (آخر جلسة)</div><div class="v">'+d.tests_passed+' / '+d.tests_run+'</div><div class="k">نجحت '+rate+'% · فشلت '+d.tests_failed+'</div></div>'+
-'<div class="c"><div class="k">آخر اختبار ناجح</div><div class="v">'+d.last_full_pass+'</div></div>'+
+'<div class="c"><div class="k">جدول الفحوصات في TEST_REPORT.md</div><div class="v">'+d.tests_passed+' / '+d.tests_run+'</div><div class="k">نجحت '+rate+'% · فشلت '+d.tests_failed+'</div></div>'+
+'<div class="c"><div class="k">آخر جولة فحص قاعدة بيانات</div><div class="v">'+d.last_full_pass+'</div></div>'+
 '<div class="c"><div class="k">قاعدة البيانات</div><div class="v">'+d.db.records+' عطل / '+d.db.brands+' شركة</div><div class="k">بدون كود: '+d.db.records_without_code+' (أعطال ليها اسم بس في الدليل) · أزواج Fault/Warning: '+d.db.fault_warning_pairs+' · مكرر حقيقي: '+d.db.duplicate_groups+'</div></div>'+
 '<div class="c"><div class="k">حالة التحقق ('+(d.verification.total||d.db.records)+' سجل)</div><div class="v">'+d.verification.checked_by_text+' بتطابق نص</div><div class="k">يدوي '+d.verification.V+' · آلي '+d.verification.A+' · طرف تالت '+d.verification.T+' · تعارض '+d.verification.C+' · رابط ميت '+d.verification.B+' · لسه '+d.verification.N+'</div></div>'+
 '<div class="c"><div class="k">خدمة القراءة</div><div class="v" id="ai">جارٍ الفحص...</div></div></div>'+

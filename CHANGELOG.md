@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.89 (2026-11-29, build r119)
+Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 pass, 1 fail, plus the number of logged round sections), the last logged database check and the improvements list (latest 15 changelog entries). Checked by rendering dev.html in headless Chrome at 420px width and reading the screenshot. Removed a release-script line that wrote 'UI spot checks passed' into every TEST_REPORT round entry (it was not true for rounds without a UI test).
+- Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.88 (2026-11-29, build r118)
 Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: version, build, date, record count (2401), brand count (60), T/C/B counts and the release list were never refreshed. New devgen.py rebuilds all of them from inverterfix.db and CHANGELOG.md on every release; the dashboard heading no longer has a fixed record count. Checked by reading the regenerated file. Anern 37 and SAJ 37 re-checked against official manuals (see REVIEW_DEFECT_LOG.md).
 - Verification column now: V 2413, A 3, T 32, C 0, B 0, N 3 (total 2451). This is a text match against the official page, not a device test. Not tested on a real phone.

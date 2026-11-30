@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.106 (2026-11-29, build r136)
+Visible UI: the brand strip is now a toggle button (count and selected brand shown, aria-expanded, state remembered, animated, respects reduced motion) that opens a two-column brand grid. The result card header was rebuilt (code chip, right-aligned title, favourite button in the corner, spacing and type tokens). Checked with headless Chrome screenshots at 360px. Search tests unchanged (113 set 107/93, 240 mixed 240/240, typo 84, brand-in-text 100). No data change.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.105 (2026-11-29, build r135)
 Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme buttons sit in their own row (44px touch size kept). Checked with headless Chrome screenshots at 360px, light and dark. No data or search change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

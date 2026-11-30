@@ -389,3 +389,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r101 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1719 A647 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r102 (2026-11-30)
+- EG4 38 records compared with sections 4.3.1 (faults) and 4.4 (alarms) of the EG4 12kPV Troubleshooting and Maintenance Guide v1.2.8 (official copy on eg4electronics.com, rendered page read for merged cells): 38 V, no manual defects. 23 records had the typo "as a alarm", fixed.
+- Change: text-wrap pretty on result list items. Tested in headless Chrome: computed value pretty on a result item; overflow test at 320, 360, 412 px shows no wide elements. Chrome only balances line ends when it supports the property; effect on real phones not tested.
+- db_check OK, db_verify 0 mismatches. Expected column: V1757 A609 T32 C0 B0 N3.
+
+## r102 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1757 A609 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

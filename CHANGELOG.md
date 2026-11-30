@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.72 (2026-11-29, build r102)
+Release 2.72: EG4 38 records marked V by a record-by-record comparison of code, name and fix text with sections 4.3.1 and 4.4 of the official EG4 12kPV Troubleshooting and Maintenance Guide v1.2.8 (no manual defects; a grammar typo fixed in 23 records). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added text-wrap pretty (computed value tested in headless Chrome, no real phone).
+- Verification column now: V 1757, A 609, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.71 (2026-11-29, build r101)
 Release 2.71: Growatt 18 records marked V by a record-by-record comparison of code, name and fix text with the official Growatt Troubleshooting for TL&MTL Ver 1.3 (3 records gained missing manual steps). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Added accent-color (computed value tested in headless Chrome, no visible effect measured).
 - Verification column now: V 1719, A 647, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

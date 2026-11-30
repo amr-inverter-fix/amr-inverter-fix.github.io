@@ -1,12 +1,12 @@
 {
- "version": "Release 2.100",
- "build": "2026-11-30-r130",
- "updated": "2026-11-30T11:41:45+02:00",
- "last_test_run": "r129 2026-11-29",
+ "version": "Release 2.101",
+ "build": "2026-11-30-r131",
+ "updated": "2026-11-30T11:54:40+02:00",
+ "last_test_run": "r130 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r129 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r130 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.101 (r131): When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now ...",
   "Release 2.100 (r130): When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in ...",
   "Release 2.99 (r129): When a text query finds nothing, search retries without conversational filler words (my, shows, please, help, ...",
   "Release 2.98 (r128): Search now corrects typos (1 edit, 2 edits for words of 9+ letters) in words of 5+ letters against the app's ...",
@@ -27,15 +28,14 @@
   "Release 2.90 (r120): SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text).",
   "Release 2.89 (r119): Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 ...",
   "Release 2.88 (r118): Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: ...",
-  "Release 2.87 (r117): New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official ...",
-  "Release 2.86 (r116): Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix ..."
+  "Release 2.87 (r117): New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.100 (r130)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.101 (r131)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.101",
+   "date": "2026-11-29",
+   "build": "r131",
+   "note": "When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now retries with that brand selected and the brand word remov"
+  },
   {
    "v": "Release 2.100",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r120",
    "note": "SAJ Sununo Plus: re-compared all 37 records with manual table 7.1 (code, name, troubleshooting text). All 37 codes present. Names of codes 49, 61 and 62 now use"
-  },
-  {
-   "v": "Release 2.89",
-   "date": "2026-11-29",
-   "build": "r119",
-   "note": "Dev dashboard now also regenerates the test counts (from the table rows in TEST_REPORT.md: 23 checks, 22 pass, 1 fail, plus the number of logged round sections)"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.100 (r130)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.101 (r131)",
   "total": 2728
  },
- "test_rounds_logged": 148
+ "test_rounds_logged": 149
 }

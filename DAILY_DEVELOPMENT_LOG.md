@@ -232,3 +232,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r129 (11:30: r130 filler-word retry): Search ignores filler words N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r130 (11:41: r131 word-order-free name match): Search matches name words in any order N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r131 (11:54: r132 brand word in text): Brand typed in the search text N now 3. db_verify 0 mismatches. Not tested on a real phone.

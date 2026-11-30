@@ -246,3 +246,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r136 (13:25: brand toggle + card header): Collapsible brand picker and result card header N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r137 (13:36: layout widths): Wider desktop layout and small-screen hero N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r138 (13:56: card stage 3): Result card: trust badge, step timeline, action row N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.108 (2026-11-29, build r138)
+Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps are a connected timeline, the action buttons fit one row at 360px, and the card link button is readable in dark theme. Checked with headless Chrome screenshots at 360px, light and dark. Search test unchanged (113 set 107/93). No data change.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.107 (2026-11-29, build r137)
 Visible UI: on screens 900px and wider the content column is 880px (was 680px) with larger hero text and stat tiles. At 360px and below the hero, buttons and stat tiles use tighter sizes (320px checked). Checked with headless Chrome screenshots at 1280px and 320px. Search test unchanged (113 set 107/93). No data change.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

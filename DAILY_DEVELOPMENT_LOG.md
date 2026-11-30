@@ -212,3 +212,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r119 (08:40: dashboard counts): dev dashboard: test counts and improvements list regenerated too N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r120 (08:45: SAJ labels): SAJ 3 name labels aligned to the manual N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r121 (09:03: r122 Alpha ESS 31 added, V 2444): Alpha ESS SMILE-T10 added (31 codes) N now 3. db_verify 0 mismatches. Not tested on a real phone.

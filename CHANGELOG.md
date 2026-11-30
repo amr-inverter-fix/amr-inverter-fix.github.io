@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.138 (2026-11-29, build r168)
+Added hostile_file_test.js and make_hostile_files.py (36 checks, headless Chrome, worker requests intercepted). Found that with consent given, files the browser cannot decode as an image (empty, text or html renamed .jpg, corrupt jpg, svg renamed .png, huge-dimension png, odd file names) were uploaded to the AI worker unchanged. Fixed: such files are not sent, the user sees the existing image-not-supported message. A valid image is still sent once. Method: automated headless test; category is the app's own grouping; there is no device test; no fault record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.137 (2026-11-29, build r167)
 Privacy review of the shipped code (PRIVACY_REVIEW.md). Found that the consent dialog did not mention the anonymous usage ping (random device ID plus open/diag event) sent after accept and remember, and that the forget button left the stored device ID. Fixed: the dialog now says it in Arabic and English, and forget also deletes the ID. ai_consent_test.js 14/14 passes. Method: code read and automated headless test; category is the app's own grouping; there is no device test; no fault record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

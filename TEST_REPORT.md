@@ -446,3 +446,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r108 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1977 A389 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r109 (2026-11-30)
+- SMA Sunny Tripower CORE1-US 49 records (manuals.sma.de/STPxx-US-41, Event messages) and SMA Sunny Boy US 59 records (manuals.sma.de/SBx1SPUS40, Event Messages): 108 V. Method: script finds the manual row of the same event number, checks the record name and each sentence appear in that row, and checks the manual row for sentences the record omits; then hand reading of every flagged record. CORE1: 3 fixed (801 missing sentence, two code labels wider than the manual). Sunny Boy US: 0 defects (unmatched text was only link text such as (see "Contact") that the page fetch strips; the records carry it). Manual rows not in the app are frozen, not added. Category is the app's own grouping. No device test.
+- Improvement (search accuracy): codes 3403 and 3804 no longer return a CORE1 card (headless Chrome, brand smacore1: 3403 1 result before, 0 after; 3804 1 before, 0 after; 3404 and 3805 still 1). Comma code lists use the existing app range logic.
+- db_check OK, db_verify 0 mismatches. Expected column: V2085 A281 T32 C0 B0 N3.
+
+## r109 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2085 A281 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

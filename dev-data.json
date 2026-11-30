@@ -1,12 +1,12 @@
 {
- "version": "Release 2.126",
- "build": "2026-11-30-r156",
- "updated": "2026-11-30T18:28:59+02:00",
- "last_test_run": "r155 2026-11-29",
+ "version": "Release 2.127",
+ "build": "2026-11-30-r157",
+ "updated": "2026-11-30T19:58:23+02:00",
+ "last_test_run": "r156 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r155 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r156 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.127 (r157): dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ...",
   "Release 2.126 (r156): Corrected DIRECTIVE_CHECKLIST.md: 2.125 had wrongly marked rows 2.2, 2.4, 2.7, 3 and 4 as PASS (with limit) ...",
   "Release 2.125 (r155): Added similar_code_test.js: in 54 same-brand groups where several codes share one number a number-only query ...",
   "Release 2.124 (r154): Search results are now grouped: confirmed (exact code or exact name) and approximate (text similarity or ...",
@@ -27,15 +28,14 @@
   "Release 2.116 (r146): No data change.",
   "Release 2.115 (r145): No data change.",
   "Release 2.114 (r144): No data change.",
-  "Release 2.113 (r143): No data change.",
-  "Release 2.112 (r142): No data change."
+  "Release 2.113 (r143): No data change."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.126 (r156)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.127 (r157)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.127",
+   "date": "2026-11-29",
+   "build": "r157",
+   "note": "dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ci_last_run.json, which ci_checks.py writes. Row 11 of DIR"
+  },
   {
    "v": "Release 2.126",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r146",
    "note": "No data change. Added sw_update_test.js: serve the 2.112 build, replace files with the current build, check that one reload shows the new build and cache name, "
-  },
-  {
-   "v": "Release 2.115",
-   "date": "2026-11-29",
-   "build": "r145",
-   "note": "No data change. Added search_test.js (fixed set: exact code, name only, must-return-nothing, cross-brand leak). It found that the full name of SMA Sunny Island "
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.126 (r156)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.127 (r157)",
   "total": 2728
  },
- "test_rounds_logged": 174
+ "test_rounds_logged": 175
 }

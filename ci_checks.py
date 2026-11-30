@@ -54,6 +54,11 @@ for u in urls:
         dead.append(u[:80])
 res.append(('WARN','6 source links reachable (%d checked, warn only: some official sites block bots)'%len(urls),'%d not reachable: %s'%(len(dead),', '.join(dead))))
 for r in res: print(*r)
+try:
+    import datetime as _dt
+    _sha=subprocess.run(['git','rev-parse','HEAD'],capture_output=True,text=True).stdout.strip()
+    json.dump({'run_at':_dt.datetime.now().astimezone().isoformat(timespec='seconds'),'base_commit':_sha,'items':[{'status':r[0],'name':r[1]} for r in res],'pass':sum(1 for r in res if r[0]=='PASS'),'warn':sum(1 for r in res if r[0]=='WARN'),'fail':sum(1 for r in res if r[0]=='FAIL'),'note':'written by ci_checks.py at its last local or CI run; not run on a phone'},open('ci_last_run.json','w'),ensure_ascii=False,indent=1)
+except Exception as _e: print('ci_last_run.json not written',_e)
 print('NOT RUN HERE: 8 search tests, 9 wrong-diagnosis tests, 11 UI JS errors (need Chrome), 12 report generation in browser, 15 final build test')
 if fails: print('CI FAIL',fails); sys.exit(1)
 print('CI OK')

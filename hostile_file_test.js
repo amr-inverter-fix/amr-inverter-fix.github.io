@@ -13,6 +13,7 @@ ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete 
  if(d.method==='Runtime.exceptionThrown')exc++;
  if(d.method==='Fetch.requestPaused'){reqs++;send('Fetch.failRequest',{requestId:d.params.requestId,errorReason:'Failed'})}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});
+const ready=async()=>{for(let i=0;i<150;i++){try{const r=await send('Runtime.evaluate',{expression:"document.readyState==='complete'&&typeof KB!=='undefined'&&!!KB.faults&&KB.faults.length>1000",returnByValue:true});if(r&&r.result&&r.result.result&&r.result.result.value===true)break}catch(e){}await sleep(200)}await sleep(800)};
 const ev=async e=>(await send('Runtime.evaluate',{expression:e,awaitPromise:true,returnByValue:true})).result.result.value;
 await send('Runtime.enable');await send('Page.enable');await send('Fetch.enable',{patterns:[{urlPattern:'*workers.dev*'}]});
 await send('DOM.enable');
@@ -20,7 +21,7 @@ const DIR=process.argv[3]||'/tmp/hostile';const fs=require('fs');
 const files=fs.readdirSync(DIR).map(n=>DIR+'/'+n);
 const res=[];const check=(n,ok,e)=>{res.push(ok);console.log((ok?'PASS ':'FAIL ')+n+(e?' | '+e:''))};
 const bad=()=>ev("JSON.stringify({x:window.__x||0,img:document.querySelectorAll('img[src=x]').length,scr:document.querySelectorAll('script:not([src])').length})");
-const load=async()=>{await send('Page.navigate',{url});await sleep(3000)};
+const load=async()=>{await send('Page.navigate',{url});await ready()};
 for(const consent of [false,true]){
  await ev("try{localStorage.clear()}catch(e){}");if(consent)await ev("localStorage.setItem('inv_ai_ok','1')");await load();
  const doc=(await send('DOM.getDocument',{depth:1})).result.root.nodeId;

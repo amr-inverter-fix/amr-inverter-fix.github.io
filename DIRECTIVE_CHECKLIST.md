@@ -1,5 +1,5 @@
 # Directive checklist (owner directive 2026-11-30 14:37). Status per item with evidence.
-Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.115 (generated numbers: CURRENT_STATUS.md).
+Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.116 (generated numbers: CURRENT_STATUS.md).
 
 ## Section 2: data and report conflicts
 | # | Item | Status | Evidence |
@@ -20,8 +20,8 @@ Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Re
 | 4 Source reliability system, conflict detection | PARTIAL | V/A/T/N exist with defined meaning; no per-record last-verified date, method, reviewed models; duplicate/conflict detector exists in db_check.js (5 pairs) |
 | 5 Search accuracy, fixed test set, confirmed vs approximate, no auto-pick | PARTIAL | search_test.js (in repo) PASS: exact brand+code 122/122, name only 69/69, negative must-return-nothing 10/10, cross-brand leak 60/60 (live data, headless Chrome). It found and fixed 1 real defect (phrase aliases outranking the full-name match). Control sets unchanged (113 set 107/93, 100/81, 84/71, 104/87, 105/80). NOT DONE: reason shown on each result for all paths, confirmed vs approximate separation, model-level priority (no model data), similar-code multi-result rule, not in CI yet |
 | 6 AI and image path | NOT TESTED | OCR removed in 2.110; no image test set with accuracy by category yet |
-| 7 CI pipeline (15 checks) | PARTIAL | ci_checks.py runs items 1,2,3,4,5,7,10,13,14,15(report part) locally with PASS; item 6 is warn-only (7 of 64 source links not reachable by script, not manually checked); items 8, 9, 11, 12 need a browser and are NOT in CI yet; workflow ci.yml added, first GitHub run result is recorded when seen |
-| 8 Versioning and cache | PARTIAL | footer label was stale (inv-v93, date 11-29) and is now checked against sw.js and dev-data by consistency_check; still hand-bumped, not one generated source; update scenario test NOT TESTED; earlier finding: three unrelated markers (app label, sw cache name, build); update scenario test not done |
+| 7 CI pipeline (15 checks) | PARTIAL | Two workflows pass on GitHub: ci (ci_checks.py: items 1,2,3,4,5,7,10,13,14,15 report part; item 6 warn-only, 7 of 64 source URLs not reachable by script, not manually checked) and ci-browser (search_test.js in headless Chrome: items 8 and wrong-result part of 9). NOT in CI: 11 UI JS errors, 12 report generation in browser, sw_update_test.js, full wrong-diagnosis set |
+| 8 Versioning and cache | PARTIAL | sw_update_test.js PASS 5/5: site served as 2.112 (inv-v202), files replaced with current build, one reload cycle shows the new build and sw, old cache deleted, 2728 records load; then offline reload loads page and DB from cache. Footer vs sw.js vs dev-data checked by consistency_check. STILL: version numbers are bumped by my release scripts, not generated from one file; sw is network-first so updates apply on the next online load. Offline covers code search only; AI image reading and chat need internet (stated in the app footer) |
 | 9 Multi-size UI tests | PARTIAL | headless Chrome 360px and 880px only; no tablet matrix; no real phone (stated) |
-| 10 Performance, privacy, security | NOT TESTED | |
+| 10 Performance, privacy, security | PARTIAL | load_timing.js: DB ready median 256 ms (schema v2) vs 259 ms (v1), 5 cold runs each, local server, headless Chrome, no network latency. Not measured: memory, search time, real network. Not done: privacy and image-service permission review, hostile-file input test |
 | 11 Dashboard driven from real data | PARTIAL | dev.html reads dev-data.json (generated); commit SHA, open-review list, test pass/fail from real runs not yet |

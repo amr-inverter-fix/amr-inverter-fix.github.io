@@ -44,3 +44,4 @@
 | 2026-11-30 | r120 | saj | 3 | 3 | Codes 49, 61, 62 names aligned to manual table 7.1 short names (Lost Com B<->C M, Voltage High S, Voltage Low S), re-compared and kept V |
 | 2026-11-30 | r121 | solinteg | 29 | 0 | none |
 | 2026-11-30 | r122 | alphaess (new) | 31 | 0 | none; names and steps checked as substrings of the manual text and the table pages viewed as images |
+| 2026-11-30 | r126 | zcs (new) | V | 0 | new brand, 121 records added from the official manual, merged solution cells checked on the page images |

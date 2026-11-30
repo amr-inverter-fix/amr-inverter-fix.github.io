@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.95 (2026-11-29, build r125)
+Added Zucchetti ZCS Azzurro HYD5000-HYD20000-ZSS (121 records, official manual section 6, V by record-by-record comparison of code, name and fix text against the manual; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1). Search: with a brand selected, prefixed codes such as id42 and ID 42 now find ID042 (zcs set of 25 queries: found 9 to 23, the remaining 2 are test artefacts; controls unchanged: 113 set 107 found 93 top-1, 240 mixed set 240).
+- Verification column now: V 2565, A 3, T 32, C 0, B 0, N 3 (total 2603). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.94 (2026-11-29, build r124)
 Search fix. With a brand selected, a one-digit code written inside a sentence (for example code 3 on display, error 1 on screen, E8 shows) returned no result, because only digits at the end of the text were read. A single digit after code, error, fault, alarm, err, e or f is now read as the code. Measured in headless Chrome with the brand selected, 132 queries built from every one-digit code in the database (3 phrasings each): found 44 to 132. Control sets: 113 name-only queries unchanged (107 found, 93 top-1); 240 random mixed-format queries found 237 to 240. The check counts a hit when the record code appears in a result card (loose match). Desktop headless Chrome, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482. No new brand: Kehua SPI-B official PDF not reachable (the chint.it link returns an HTML page, the Kehua support page lists no PDF); third-party copies are not used.
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.

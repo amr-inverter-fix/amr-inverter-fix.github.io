@@ -1,12 +1,12 @@
 {
- "version": "Release 2.114",
- "build": "2026-11-30-r144",
- "updated": "2026-11-30T15:08:03+02:00",
- "last_test_run": "r143 2026-11-29",
+ "version": "Release 2.115",
+ "build": "2026-11-30-r145",
+ "updated": "2026-11-30T15:28:41+02:00",
+ "last_test_run": "r144 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r143 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r144 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.115 (r145): No data change.",
   "Release 2.114 (r144): No data change.",
   "Release 2.113 (r143): No data change.",
   "Release 2.112 (r142): No data change.",
@@ -27,15 +28,14 @@
   "Release 2.104 (r134): When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius).",
   "Release 2.103 (r133): Search now recognises codes typed with an underscore (F_26, ID_003).",
   "Release 2.102 (r132): If the last typed word is not a known word and the earlier words match a record name exactly, search now ...",
-  "Release 2.101 (r131): When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now ...",
-  "Release 2.100 (r130): When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in ..."
+  "Release 2.101 (r131): When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.114 (r144)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.115 (r145)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.115",
+   "date": "2026-11-29",
+   "build": "r145",
+   "note": "No data change. Added search_test.js (fixed set: exact code, name only, must-return-nothing, cross-brand leak). It found that the full name of SMA Sunny Island "
+  },
   {
    "v": "Release 2.114",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r134",
    "note": "When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius). 70 test queries in headless Chrome (not a real p"
-  },
-  {
-   "v": "Release 2.103",
-   "date": "2026-11-29",
-   "build": "r133",
-   "note": "Search now recognises codes typed with an underscore (F_26, ID_003). 47 test queries in headless Chrome (not a real phone): found 30 to 47, top result 28 to 45."
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.114 (r144)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.115 (r145)",
   "total": 2728
  },
- "test_rounds_logged": 162
+ "test_rounds_logged": 163
 }

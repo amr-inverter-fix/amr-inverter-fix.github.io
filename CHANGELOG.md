@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.115 (2026-11-29, build r145)
+No data change. Added search_test.js (fixed set: exact code, name only, must-return-nothing, cross-brand leak). It found that the full name of SMA Sunny Island 1413 did not show in the top 8 because short phrase aliases scored like codes; fixed by capping those aliases below a full-name match. After: exact 122/122, name only 69/69, negative 10/10, cross-brand 60/60. Controls unchanged. Headless Chrome only, not a real phone; no device test.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.114 (2026-11-29, build r144)
 No data change. SQLite schema v2: each record gets a stable uid (hash of brand, code, name), model_confirmed (0 for all, no model is claimed) and review_method (manual_comparison for V). Old columns identical to v1, checked by comparison. model, source_page, cause stay empty because the data holds no per-record value. DB size 1081344 to 1167360 bytes. Controls unchanged. Headless Chrome only, no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.66 (2026-11-29, build r96)
+Release 2.66: Axpert 28 records promoted to V by record-by-record comparison of code, name and fix text with the official manual (fault list p40, warning list p41, Trouble Shooting table p45) (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). 11 fault records gained the manual's remedy rows. touch-action manipulation on controls.
+- Verification column now: V 1534, A 832, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.65 (2026-11-29, build r95)
 Release 2.65: Growatt XH 23 records promoted to V by record-by-record comparison of code, name and fix text with the official manual sections 11.2 to 11.4 (method: side-by-side comparison; category is the app's own grouping; no device test; meaning relayed by the parent at 19:46 after Amr answered 1). No defects. Skip-to-content link for keyboard users.
 - Verification column now: V 1506, A 860, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

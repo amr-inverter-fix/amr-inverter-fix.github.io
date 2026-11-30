@@ -246,7 +246,7 @@ function renderList(q){
 }
 var fbs=$('fbrand'),fcs=$('fcat');Object.keys(SRC).forEach(function(k){var op=document.createElement('option');op.value=k;op.textContent=SRC[k].name;fbs.appendChild(op)});Object.keys(CATS).forEach(function(k){var op=document.createElement('option');op.value=k;op.textContent=CATS[k];fcs.appendChild(op)});
 $('filter').oninput=function(){renderList(this.value)};fbs.onchange=fcs.onchange=($('fsort')||{}).onchange=function(){renderList($('filter').value)};renderList('');
-(function(){var f=$('foot'),n=Object.keys(SRC).map(function(k){return SRC[k].name});f.textContent='';var bm=document.createElement('p');bm.textContent='build 2026-11-30-r148 (sw inv-v208)';bm.className='muted';var p=document.createElement('p');p.textContent='القاعدة: '+F.length+' عطل من '+n.length+' شركات. البحث بالكود بيشتغل من غير إنترنت بعد أول فتح. قراءة الصورة بتحتاج إنترنت.';var d=document.createElement('details');d.className='brl';var sm=document.createElement('summary');sm.textContent='📋 الشركات والمصادر الرسمية ('+n.length+')';d.appendChild(sm);var q=document.createElement('div');q.className='srclist';Object.keys(SRC).forEach(function(k){var r=document.createElement('div');r.className='srow';var b=document.createElement('b');b.textContent=SRC[k].name+' ('+F.filter(function(x){return x.b===k}).length+')';var m=document.createElement('div');m.className='muted';m.textContent=SRC[k].doc;var a=document.createElement('a');a.href=SRC[k].url;a.target='_blank';a.rel='noopener';a.textContent='فتح الدليل الرسمي';r.appendChild(b);r.appendChild(m);r.appendChild(a);q.appendChild(r)});d.appendChild(q);f.appendChild(p);f.appendChild(bm);f.appendChild(d)})();
+(function(){var f=$('foot'),n=Object.keys(SRC).map(function(k){return SRC[k].name});f.textContent='';var bm=document.createElement('p');bm.textContent='build 2026-11-30-r149 (sw inv-v209)';bm.className='muted';var p=document.createElement('p');p.textContent='القاعدة: '+F.length+' عطل من '+n.length+' شركات. البحث بالكود بيشتغل من غير إنترنت بعد أول فتح. قراءة الصورة بتحتاج إنترنت.';var d=document.createElement('details');d.className='brl';var sm=document.createElement('summary');sm.textContent='📋 الشركات والمصادر الرسمية ('+n.length+')';d.appendChild(sm);var q=document.createElement('div');q.className='srclist';Object.keys(SRC).forEach(function(k){var r=document.createElement('div');r.className='srow';var b=document.createElement('b');b.textContent=SRC[k].name+' ('+F.filter(function(x){return x.b===k}).length+')';var m=document.createElement('div');m.className='muted';m.textContent=SRC[k].doc;var a=document.createElement('a');a.href=SRC[k].url;a.target='_blank';a.rel='noopener';a.textContent='فتح الدليل الرسمي';r.appendChild(b);r.appendChild(m);r.appendChild(a);q.appendChild(r)});d.appendChild(q);f.appendChild(p);f.appendChild(bm);f.appendChild(d)})();
 
 function ocrAmb(t){var out=[];(t.match(/[A-Za-z0-9]{2,}/g)||[]).forEach(function(w){if(/[0-9]/.test(w)&&/[A-Za-z]/.test(w)||/^[0-9OIlSBZ]{2,}$/.test(w)&&/[OIlSBZ]/.test(w)){var m=w.match(/[OoIlSsBZz01258]/g);if(m)out.push(w)}});return out.filter(function(v,i,a){return a.indexOf(v)===i}).slice(0,8)}
 function matchBrand(b){b=String(b||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ');if(!b.trim())return '';var GEN={solar:1,inverter:1,power:1,energy:1,new:1,electric:1,technology:1,tech:1,mpp:0};var hit=[];Object.keys(SRC).forEach(function(k){var t=(String(SRC[k].name)+' '+k).toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(function(w){return w.length>=3&&!GEN[w]});if(t.some(function(w){return (' '+b+' ').indexOf(' '+w+' ')>=0}))hit.push(k)});return hit.length===1?hit[0]:''}
@@ -342,7 +342,7 @@ function aiPanelChooser(p,bs){
   Array.prototype.forEach.call(o.querySelectorAll('[data-pv]'),function(b){b.onclick=function(){var v=p.fields[+b.getAttribute('data-pv')].value;ocrConfirm(v,bs,'ai',{conf:'low',code:v,model:'user',others:[]})}});
   try{window.__placeOut()}catch(e){}try{o.scrollIntoView({behavior:'smooth'})}catch(e){}
 }
-function aiVisionRead(f,enh,retried){
+function aiVisionRead0(f,enh,retried){
   if(aivBusy||!f)return;
   aivBusy=true;aiWanted=true;$('ocrstat').textContent='🤖 جاري القراءة بالذكاء الاصطناعي... (ممكن ياخد لحد 30 ثانية)';dbg('ai start '+Math.round(f.size/1024)+'KB');
   var used='';
@@ -522,14 +522,39 @@ function aiCheck(reply,hits,q){
   return {ok:!bad.length,bad:bad};
 }
 var AIC_URL=AIW_URL.replace(/\/read$/,'/chat');
+var AICK='inv_ai_ok',aiOnce={};
+function aiHas(){try{return localStorage.getItem(AICK)==='1'}catch(e){return false}}
+function aiConsentAsk(kind){return new Promise(function(res){
+  if(aiHas()||(aiOnce[kind]&&Date.now()<aiOnce[kind])){res(true);return}
+  var old=document.getElementById('aiconsent');if(old)old.parentNode.removeChild(old);
+  var d=document.createElement('div');d.id='aiconsent';d.className='aimodal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','aict');
+  d.innerHTML='<div class="aibox"><h3 id="aict">قبل ما نبعت أي حاجة</h3><p>'+(kind==='img'?'الصورة':'نص رسالتك')+' هتتبعت لخدمة ذكاء اصطناعي خارج جهازك علشان تتعالج. لو رفضت، مفيش حاجة هتتبعت، والبحث بالكود يدويًا هيفضل شغال.</p><p dir="ltr" lang="en">Your '+(kind==='img'?'photo':'chat text')+' will be sent to an AI service outside your device to be processed. If you decline, nothing is sent and manual code search keeps working.</p><div class="aibtns"><button type="button" class="btn" data-a="once">موافق (المرة دي بس) / Accept once</button><button type="button" class="btn alt" data-a="keep">موافق وافتكر اختياري / Accept and remember</button><button type="button" class="btn alt" data-a="no">لأ، مش هبعت / Decline</button></div></div>';
+  document.body.appendChild(d);
+  var done=function(a){document.removeEventListener('keydown',kd);if(d.parentNode)d.parentNode.removeChild(d);
+    if(a==='keep'){try{localStorage.setItem(AICK,'1')}catch(e){}}
+    if(a==='once')aiOnce[kind]=Date.now()+300000;
+    res(a==='once'||a==='keep')};
+  var kd=function(ev){if(ev.key==='Escape')done('no')};document.addEventListener('keydown',kd);
+  Array.prototype.forEach.call(d.querySelectorAll('[data-a]'),function(b){b.onclick=function(){done(b.getAttribute('data-a'))}});
+  d.addEventListener('click',function(ev){if(ev.target===d)done('no')});
+  var f=d.querySelector('[data-a=no]');if(f)f.focus();
+})}
+function aiVisionRead(f,enh,retried){
+  if(aivBusy||!f)return;
+  aiConsentAsk('img').then(function(ok){
+    if(!ok){$('ocrstat').textContent='تمام، مفيش حاجة اتبعتت. تقدر تكتب كود العطل أو اسم الشركة وتدوّر يدويًا.';return}
+    aiVisionRead0(f,enh,retried)})}
 function aiChatCall(system,messages){
+  return aiConsentAsk('chat').then(function(ok){if(!ok){var e=new Error('declined');e.declined=true;throw e}return aiChatCall0(system,messages)})}
+(function(){var f=document.querySelector('footer');if(!f||document.getElementById('aiforget'))return;var b=document.createElement('button');b.id='aiforget';b.type='button';b.className='linkbtn';b.textContent='مسح اختيار إرسال الصور والرسائل للذكاء الاصطناعي';b.onclick=function(){try{localStorage.removeItem(AICK)}catch(e){}aiOnce={};b.textContent='اتمسح. هنسألك قبل أي إرسال.'};f.appendChild(b)})();
+function aiChatCall0(system,messages){
   var ac=(typeof AbortController!=='undefined')?new AbortController():null;
   var tm=setTimeout(function(){if(ac)ac.abort()},30000);
   return fetch(AIC_URL,{method:'POST',headers:{'Content-Type':'application/json'},signal:ac?ac.signal:undefined,body:JSON.stringify({system:system,messages:messages})})
   .then(function(r){clearTimeout(tm);return r.json().catch(function(){return {error:'bad_reply'}}).then(function(j){if(!r.ok||j.error){var e=new Error(j.error||('HTTP '+r.status));throw e}return j.text||''})},
   function(e){clearTimeout(tm);throw new Error((e&&e.name==='AbortError')?'TIMEOUT':'NETFAIL')});
 }
-function aiErrText(e){var m=(e&&e.message)||'';
+function aiErrText(e){var m=(e&&e.message)||'';if(e&&e.declined)return 'مفيش حاجة اتبعتت لأنك ما وافقتش على الإرسال.';
   if(m==='NETFAIL')return 'مش قادر أوصل لسيرفر الذكاء الاصطناعي (النت ضعيف أو الشبكة بتحجبه).';
   if(m==='TIMEOUT')return 'الرد اتأخر أكتر من 45 ثانية ووقف.';
   if(m==='daily_limit'||m==='rate_limited')return 'وصلت للحد المسموح مؤقتًا. جرّب بعد شوية.';
@@ -706,7 +731,8 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updat
 try{(function(){var b=document.createElement('button');b.type='button';b.id='totop';b.setAttribute('aria-label','لأعلى');b.textContent='↑';document.body.appendChild(b);var on=false;window.addEventListener('scroll',function(){var s=window.scrollY>600;if(s!==on){on=s;b.className=s?'show':''}},{passive:true});b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})}})()}catch(e){}
 
 /* anonymous usage counter: random device id, counts only, no personal data */
+
 var PING_URL='https://inverter-vision.amr-abdelhamid-engineer.workers.dev/ping';
 function devId(){try{var k='inv_dev',v=localStorage.getItem(k);if(!v||!/^[0-9a-f]{32}$/.test(v)){var a=new Uint8Array(16);crypto.getRandomValues(a);v='';for(var i=0;i<16;i++)v+=('0'+a[i].toString(16)).slice(-2);localStorage.setItem(k,v)}return v}catch(e){return ''}}
-function ping(ev){try{var d=devId();if(!d)return;fetch(PING_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({d:d,e:ev}),keepalive:true}).catch(function(){})}catch(e){}}
+function ping(ev){try{if(localStorage.getItem('inv_ai_ok')!=='1')return;var d=devId();if(!d)return;fetch(PING_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({d:d,e:ev}),keepalive:true}).catch(function(){})}catch(e){}}
 try{if(!sessionStorage.getItem('inv_s')){sessionStorage.setItem('inv_s','1');ping('open')}}catch(e){}

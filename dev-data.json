@@ -1,12 +1,12 @@
 {
- "version": "Release 2.118",
- "build": "2026-11-30-r148",
- "updated": "2026-11-30T16:24:53+02:00",
- "last_test_run": "r147 2026-11-29",
+ "version": "Release 2.119",
+ "build": "2026-11-30-r149",
+ "updated": "2026-11-30T16:41:15+02:00",
+ "last_test_run": "r148 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r147 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r148 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.119 (r149): Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with ...",
   "Release 2.118 (r148): Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so ...",
   "Release 2.117 (r147): No data change.",
   "Release 2.116 (r146): No data change.",
@@ -27,15 +28,14 @@
   "Release 2.108 (r138): Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps ...",
   "Release 2.107 (r137): Visible UI: on screens 900px and wider the content column is 880px (was 680px) with larger hero text and stat ...",
   "Release 2.106 (r136): Visible UI: the brand strip is now a toggle button (count and selected brand shown, aria-expanded, state ...",
-  "Release 2.105 (r135): Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme ...",
-  "Release 2.104 (r134): When no brand is selected and none is recognised, search now accepts one typo in a brand name (huawi, fornius)."
+  "Release 2.105 (r135): Visible UI: on screens up to 480px the app title stays on one line and the language, font size and theme ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.118 (r148)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.119 (r149)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.119",
+   "date": "2026-11-29",
+   "build": "r149",
+   "note": "Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with accept once, accept and remember, or decline. Decli"
+  },
   {
    "v": "Release 2.118",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r138",
    "note": "Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps are a connected timeline, the action buttons fit one"
-  },
-  {
-   "v": "Release 2.107",
-   "date": "2026-11-29",
-   "build": "r137",
-   "note": "Visible UI: on screens 900px and wider the content column is 880px (was 680px) with larger hero text and stat tiles. At 360px and below the hero, buttons and st"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.118 (r148)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.119 (r149)",
   "total": 2728
  },
- "test_rounds_logged": 166
+ "test_rounds_logged": 167
 }

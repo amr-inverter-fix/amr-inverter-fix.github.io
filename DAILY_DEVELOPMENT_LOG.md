@@ -298,3 +298,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r162 (22:13: retrieval metrics regenerated): retrieval metrics regenerated N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r163 (22:29: retrieval metrics corrected): retrieval metrics correction N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r164 (22:38: row 7 corrected): checklist row 7 correction N now 3. db_verify 0 mismatches. Not tested on a real phone.

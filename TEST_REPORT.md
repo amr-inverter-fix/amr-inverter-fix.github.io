@@ -256,3 +256,9 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r85 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1287 A1079 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r86 (2026-11-30)
+- EPEVER IPower 5 and Enphase 5 compared by hand with the manual LED table, protection table, troubleshooting table and the Enphase LED, DC Resistance Low and Inoperable Microinverter sections. One defect (IQ 7A voltage exception), fixed and logged. No non-data improvement this round.
+
+## r86 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1297 A1069 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

@@ -142,3 +142,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r84 (02:03: r84 KACO V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r85 (02:12: r85 CPS 15 and Solplanet 11 V, index.html meta description and noscript): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r86 (02:24: r86 EPEVER 5 and Enphase 5 V, one Enphase fix): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.56 (2026-11-29, build r86)
+r86: EPEVER IPower 5 and Enphase 5 moved to V (10). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Enphase flashing red record now includes the IQ 7A voltage exception from the manual.
+- Verification column now: V 1297, A 1069, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.55 (2026-11-29, build r85)
 r85: CPS 15 and Solplanet 11 moved to V (26). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also meta description and noscript message in index.html.
 - Verification column now: V 1287, A 1079, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

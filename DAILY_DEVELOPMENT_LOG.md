@@ -262,3 +262,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r144 (15:08: db schema v2): DB schema v2 N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r145 (15:27: search fix): Search fix and fixed test set N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r146 (15:52: update and offline test): Update and offline test, load timing N now 3. db_verify 0 mismatches. Not tested on a real phone.

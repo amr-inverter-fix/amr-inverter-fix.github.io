@@ -316,3 +316,13 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r93 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1458 A908 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r94 (2026-11-30)
+- Deye (SG04LP3 three-phase hybrid) 25 records compared with Chart 7-1 Fault information (manual pages 46-48, read in extracted text; code, name and every step, rows matched across the split table). 6 defects: unlabelled extras on F01, F07, F58, F63, F64, and F20 was missing manual step 3 (turn off the DC and AC switch, wait one minute, turn on). Fixed and logged; the F58 and F63 advice is kept as a line labelled "Added safety note (not from the manual)". All 25 now V.
+- Improvement: enterkeyhint="search" on the search, code and database filter inputs, so phone keyboards show a search key. Tested: attribute present on all 3 inputs in the served page, page loads, 1 result card and no overflow at 320/360/412 px. Not tested on a real phone keyboard.
+
+## r94 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1483 A883 T32 C0 B0 N3.
+
+## r94 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1483 A883 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

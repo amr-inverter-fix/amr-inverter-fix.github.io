@@ -41,3 +41,4 @@
 | 2026-11-30 | r116 | hypones | 22 records re-checked vs HES-3000~6000T manual Full Error Code table (fetched) | 0 defects | none |
 | 2026-11-30 | r117 | kstar | NEW brand, 50 records (27 F error codes, 23 W alarm codes) | none found: all 50 names and all steps matched the manual text by script (0 unmatched, pdftotext -raw) and merged-row groups (F04/F05, F09/F19, F12/F13, W00-W03, W06/W07) were checked on the rendered pages | W14-W18 and W21-W24 (BMS alarms pointing to other tables) deliberately not added; MIN_RECORDS raised 2401 to 2451 (raise, logged) |
 | 2026-11-30 | r118 | anern 37, saj 37 | 74 | 0 | Anern: 0 defects. SAJ: all 37 codes match manual table 7.1; 3 label differences noted (codes 49, 61, 62), fix pending |
+| 2026-11-30 | r120 | saj | 3 | 3 | Codes 49, 61, 62 names aligned to manual table 7.1 short names (Lost Com B<->C M, Voltage High S, Voltage Low S), re-compared and kept V |

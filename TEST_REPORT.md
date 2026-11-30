@@ -306,3 +306,13 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r92 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1428 A938 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r93 (2026-11-30)
+- Schneider (Conext SW) 30 records compared with Table 5-3 (faults) and Table 5-4 (warnings) of the official manual 975-0638-01-03, read in layout text (multi-row causes F44, F48, F57 matched to their solutions). 7 records had small unlabelled extras not in the manual ("(technician)" on F46, F62, F63, F67, F73; "24 V models" on F49; "manufacturer's" on F59). Removed and logged. All 30 now V.
+- Improvement: bigger touch targets on screens up to 820 px wide. Measured at 360 px in headless Chrome: before, 3 header buttons 36 px, expand link 24 px, bar rows 16 px, source links 15 px, quick chips 38 px, close button 28 px. After: only the close button measures 28 px visible, with its tap area extended by 8 px on each side (hit area not measured by a real tap). Others measure 44 px or more. No overflow at 320/360/412 px; screenshot of the home page checked by eye, layout intact. Not tested on a real phone.
+
+## r93 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1458 A908 T32 C0 B0 N3.
+
+## r93 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1458 A908 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

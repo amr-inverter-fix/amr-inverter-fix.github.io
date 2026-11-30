@@ -357,3 +357,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r97 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1567 A799 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r98 (2026-11-30)
+- SOFAR 59 records compared with Table 7-1 of the HYD 3K~6K-ES manual (code, name, fix text): 59 V, 38 records edited.
+- Change: format-detection telephone=no meta tag (stops mobile browsers turning code numbers into phone links). Tested in headless Chrome: tag present in the page; overflow test at 320, 360, 412 px shows no wide elements. Effect on a real phone not tested.
+- db_check OK, db_verify 0 mismatches. Expected column: V1626 A740 T32 C0 B0 N3.
+
+## r98 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1626 A740 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

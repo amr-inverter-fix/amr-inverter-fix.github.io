@@ -146,3 +146,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r86 (02:24: r86 EPEVER 5 and Enphase 5 V, one Enphase fix): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r87 (02:32: r87 EPEVER UP-Hi 30 V, reduced-motion css): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r88 (02:44: r88 Afore 28 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

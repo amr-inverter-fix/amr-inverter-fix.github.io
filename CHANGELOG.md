@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.101 (2026-11-29, build r131)
+When no brand is picked and the text names one brand (for example 'kostal Fan unit dirty'), search now retries with that brand selected and the brand word removed, so the name match works. Headless Chrome, 113 no-code queries prefixed with the brand name and no brand picked: found 80 to 100, top-1 65 to 81. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98, filler set 104, reversed-order set 105. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.100 (2026-11-29, build r130)
 When nothing else matches, search now finds records whose name contains all the typed words (2 to 8 words) in any order. Headless Chrome, 113 no-code queries with the word order reversed: found 89 to 105, top-1 65 to 80. Controls unchanged: 113 set 107 / 93, 240 mixed 240 of 240, typo set 84 of 98. Filler-word set went 99 to 104 found as a side effect. Not tested on a real phone. Records unchanged (V 2690, A 3, T 32, N 3).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

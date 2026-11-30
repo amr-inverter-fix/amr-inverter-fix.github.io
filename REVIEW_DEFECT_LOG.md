@@ -48,3 +48,4 @@
 | 2026-11-30 | r128 | zcs1ph (new) | V | 0 | new brand, 125 records from the official 1PH manual section 12; merged cells checked on page images; ID865, ID903 (no solution), ID100, ID189, ID401-432 (reserved) and unreadable blank rows left out |
 | 2026-11-30 | r129 | search | spelling correction (not a record review) | 0 | none |
 | 2026-11-30 | r130 | search | filler-word retry (not a record review); ZSR 3PH HYD30000-60000 manual checked and not added (misaligned description cells) | 0 | none |
+| 2026-11-30 | r131 | search | word-order-free name match (not a record review) | 0 | none |

@@ -316,3 +316,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r171 (23:50: AI error test): AI error message test N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r172 (00:43: source re-check): Source re-check with a second fetch method N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r173 (00:58: extra CI tests): Extra browser tests in CI N now 3. db_verify 0 mismatches. Not tested on a real phone.

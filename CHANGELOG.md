@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.143 (2026-12-01, build r173)
+Added the workflow ci-browser-extra (.github/workflows/ci-browser-extra.yml), approved by Amr via the parent at 00:47. It runs xss_test.js, hostile_file_test.js, ai_error_test.js and perf_test.js (smoke only) in headless Chrome on GitHub. It is not a required check; the ruleset (ci, browser, ui) is unchanged. Local runs before upload: xss 12/12, hostile 36/36, ai_error 10/10. No app or data change. Method: automated tests; category is the app's own grouping; there is no device test; V meaning relayed by the parent at 19:46 after Amr answered 1; V stays 2690.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.142 (2026-12-01, build r172)
 Documentation only, no app or data change. Seven source URLs that the CI script cannot download were re-read with a different fetch method and compared by code presence in the official text (not a full text comparison): Sigenergy 45/45, SolarEdge 119/119, Enphase 5/5 (date June 16, 2020 matches), Tigo 25/25. Schneider and Sol-Ark could not be verified (text cut) and Huawei is unreadable. Method: code presence check; category is the app's own grouping; there is no device test; V meaning relayed by the parent at 19:46 after Amr answered 1; no V status changed (V 2690).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

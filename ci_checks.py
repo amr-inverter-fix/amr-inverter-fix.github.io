@@ -24,6 +24,10 @@ nid=db.execute('select count(distinct id) from faults').fetchone()[0]
 orphan=db.execute('select count(*) from faults where source_id not in (select source_id from sources)').fetchone()[0]
 nostep=db.execute('select count(*) from faults where id not in (select fault_id from steps)').fetchone()[0]
 ok('5 no duplicate ids, orphans or empty-step records',n==nid and orphan==0 and nostep==0,'records %d ids %d orphan %d nosteps %d'%(n,nid,orphan,nostep))
+uid=db.execute('select count(distinct uid),count(*) from faults where uid is not null and uid!=""').fetchone()
+ok('5b every record has a unique stable uid',uid[0]==uid[1]==n,str(uid))
+nm=db.execute('select count(*) from faults where model_confirmed=1').fetchone()[0]
+ok('3b model_confirmed only set with a model value',db.execute('select count(*) from faults where model_confirmed=1 and (model is null or model="")').fetchone()[0]==0,'confirmed %d'%nm)
 badv=db.execute("select count(*) from faults where verification not in ('V','A','T','C','B','N')").fetchone()[0]
 ok('7 verification classes valid',badv==0)
 sw=open('sw.js').read(); m=re.search(r"var FILES=\[(.*?)\]",sw,re.S)

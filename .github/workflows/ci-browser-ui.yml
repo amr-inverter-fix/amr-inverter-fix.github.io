@@ -1,0 +1,18 @@
+name: ci-browser-ui
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          python3 -m http.server 8768 &
+          sleep 2
+          node ai_consent_test.js http://localhost:8768/index.html | tee out1.txt
+          if grep -q '^FAIL' out1.txt; then exit 1; fi
+          grep -q 'ALL PASS 14/14' out1.txt
+          node ui_matrix_test.js http://localhost:8768/index.html | tee out2.txt
+          if grep -q '^FAIL' out2.txt; then exit 1; fi

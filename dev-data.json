@@ -1,12 +1,12 @@
 {
- "version": "Release 2.132",
- "build": "2026-11-30-r162",
- "updated": "2026-11-30T22:10:58+02:00",
- "last_test_run": "r161 2026-11-29",
+ "version": "Release 2.133",
+ "build": "2026-11-30-r163",
+ "updated": "2026-11-30T22:27:58+02:00",
+ "last_test_run": "r162 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r161 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r162 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.133 (r163): Corrected the 2.132 retrieval finding: the 4 queries that returned nothing (solplanet 6, saj 1, saj 4, saj 7) ...",
   "Release 2.132 (r162): Regenerated retrieval_metrics.json from a real headless Chrome run of the app's own main search ...",
   "Release 2.131 (r161): Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 ...",
   "Release 2.130 (r160): Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the ...",
@@ -27,15 +28,14 @@
   "Release 2.122 (r152): Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 ...",
   "Release 2.121 (r151): Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed).",
   "Release 2.120 (r150): ai_consent_test.js and ui_matrix_test.js wait longer for Chrome and print Chrome errors on failure; added ...",
-  "Release 2.119 (r149): Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with ...",
-  "Release 2.118 (r148): Replaced the severity dots and online/offline status dots (emoji 🟠🟢🟡 from Unicode 12) with CSS circles so ..."
+  "Release 2.119 (r149): Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.132 (r162)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.133 (r163)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.133",
+   "date": "2026-11-29",
+   "build": "r163",
+   "note": "Corrected the 2.132 retrieval finding: the 4 queries that returned nothing (solplanet 6, saj 1, saj 4, saj 7) were a test artifact (source full name with other "
+  },
   {
    "v": "Release 2.132",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r152",
    "note": "Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 same-code groups, all Axpert Fault and Warning pairs"
-  },
-  {
-   "v": "Release 2.121",
-   "date": "2026-11-29",
-   "build": "r151",
-   "note": "Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed). Number chooser: values with a decimal point also get a 'wi"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.132 (r162)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.133 (r163)",
   "total": 2728
  },
- "test_rounds_logged": 180
+ "test_rounds_logged": 181
 }

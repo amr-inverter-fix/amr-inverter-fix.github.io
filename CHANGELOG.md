@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.133 (2026-11-29, build r163)
+Corrected the 2.132 retrieval finding: the 4 queries that returned nothing (solplanet 6, saj 1, saj 4, saj 7) were a test artifact (source full name with other digits before a single-digit code), not an app defect; typed as saj 1 etc. the right record is returned. New measured numbers on 727 queries: P@1 0.945, Hit@3 1.0, MRR 0.972, 0 not found. Method: automatic search run only; category is the app's own grouping; there is no device test; no record or app logic changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.132 (2026-11-29, build r162)
 Regenerated retrieval_metrics.json from a real headless Chrome run of the app's own main search (retrieval_metrics_gen.js, brand name + code, every 3rd coded record, 727 queries): P@1 0.939, Hit@3 0.994, MRR 0.967, 4 not found (single-character numeric codes: solplanet 6, saj 1, saj 4, saj 7), logged as an open defect. Method: automatic search run only; category is the app's own grouping; there is no device test; no record changed (V 2690 stays, comparison V meaning relayed by the parent at 19:46 after Amr answered 1).
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

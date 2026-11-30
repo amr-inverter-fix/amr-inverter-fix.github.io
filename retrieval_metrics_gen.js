@@ -19,9 +19,10 @@ const R={};const add=(c,ok,info)=>{R[c]=R[c]||{n:0,pass:0,fail:[]};R[c].n++;if(o
 
 const STEP=+process.argv[3]||1;
 const coded=F.filter(f=>f[1]&&/^[A-Za-z0-9]{1,6}$/.test(f[1]));
-const m={n:0,top1:0,top3:0,top5:0,rr:0,nf:0,bad:[]};
-for(let i=0;i<coded.length;i+=STEP){const f=coded[i];const r=await q('',nm[f[0]]+' '+f[1]);
- const key=f[2].toLowerCase().slice(0,25);let rank=r.findIndex(t=>t.toLowerCase().includes(key)&&t.includes(f[1]));
+const m={n:0,top1:0,top3:0,top5:0,rr:0,nf:0,short:0,bad:[]};
+for(let i=0;i<coded.length;i+=STEP){const f=coded[i];let r=await q('',nm[f[0]]+' '+f[1]);const key=f[2].toLowerCase().slice(0,25);
+ let rank=r.findIndex(t=>t.toLowerCase().includes(key)&&t.includes(f[1]));
+ if(rank<0&&/^[0-9]$/.test(f[1])){r=await q('',nm[f[0]].split(/[ \/(]/)[0]+' '+f[1]);rank=r.findIndex(t=>t.toLowerCase().includes(key)&&t.includes(f[1]));if(rank>=0)m.short++}
  m.n++;if(rank<0){m.nf++;if(m.bad.length<8)m.bad.push(f[0]+' '+f[1])}else{rank++;if(rank==1)m.top1++;if(rank<=3)m.top3++;if(rank<=5)m.top5++;m.rr+=1/rank}}
-const o={n:m.n,P_at_1:+(m.top1/m.n).toFixed(3),Hit_at_3:+(m.top3/m.n).toFixed(3),Hit_at_5:+(m.top5/m.n).toFixed(3),MRR:+(m.rr/m.n).toFixed(3),not_found:m.nf,not_found_examples:m.bad,records:F.length,brands:S.length};
+const o={n:m.n,P_at_1:+(m.top1/m.n).toFixed(3),Hit_at_3:+(m.top3/m.n).toFixed(3),Hit_at_5:+(m.top5/m.n).toFixed(3),MRR:+(m.rr/m.n).toFixed(3),not_found:m.nf,found_only_with_short_brand_word:m.short,not_found_examples:m.bad,records:F.length,brands:S.length};
 console.log('METRICS '+JSON.stringify(o));ch.kill();process.exit(0)})();

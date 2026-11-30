@@ -42,6 +42,8 @@ for f in glob.glob('*.js')+glob.glob('*.md')+glob.glob('*.json')+glob.glob('*.ht
     if f=='ci_checks.py' or f=='sqljs.js': continue
     if pat.search(open(f,encoding='utf-8',errors='ignore').read()): hits.append(f)
 ok('14 no API keys or secrets in files',not hits,str(hits))
+rc1,o1=run('python3 conflict_report.py --unexplained'); rc2,o2=run('python3 conflict_report.py --check')
+ok('4 conflict report: 0 unexplained same-code conflicts and CONFLICT_REPORT.md is current',rc1==0 and o1.strip()=='0' and rc2==0,'unexplained '+o1.strip()+' report_current '+str(rc2==0))
 # warn-only: source link reachability
 urls=sorted({u for (u,) in db.execute("select url from sources where url like 'http%'")})
 dead=[]

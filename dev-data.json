@@ -1,12 +1,12 @@
 {
- "version": "Release 2.121",
- "build": "2026-11-30-r151",
- "updated": "2026-11-30T17:30:14+02:00",
- "last_test_run": "r150 2026-11-29",
+ "version": "Release 2.122",
+ "build": "2026-11-30-r152",
+ "updated": "2026-11-30T17:46:00+02:00",
+ "last_test_run": "r151 2026-11-29",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r150 (2026-11-29): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r151 (2026-11-29): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.122 (r152): Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 ...",
   "Release 2.121 (r151): Added PHOTO_TEST_REPORT.md (16 real photos, per-category result, open defects; photos not committed).",
   "Release 2.120 (r150): ai_consent_test.js and ui_matrix_test.js wait longer for Chrome and print Chrome errors on failure; added ...",
   "Release 2.119 (r149): Added a notice (Arabic and English, no provider names) before any photo or chat text leaves the device, with ...",
@@ -27,15 +28,14 @@
   "Release 2.111 (r141): No data change.",
   "Release 2.110 (r140): Removed all OCR: the footer sentence that named it, the unused OCR code in app.js, and the files ...",
   "Release 2.109 (r139): Visible UI (redesign stage 4): the no-result message is a card with an icon, a title and a hint, and the ...",
-  "Release 2.108 (r138): Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps ...",
-  "Release 2.107 (r137): Visible UI: on screens 900px and wider the content column is 880px (was 680px) with larger hero text and stat ..."
+  "Release 2.108 (r138): Visible UI (redesign stage 3): the verification status is a compact badge coloured by status, the fix steps ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.121 (r151)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.122 (r152)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.122",
+   "date": "2026-11-29",
+   "build": "r152",
+   "note": "Added conflict_report.py and CONFLICT_REPORT.md generated from the database (read-only, nothing deleted): 5 same-code groups, all Axpert Fault and Warning pairs"
+  },
   {
    "v": "Release 2.121",
    "date": "2026-11-29",
@@ -108,12 +114,6 @@
    "date": "2026-11-29",
    "build": "r141",
    "note": "No data change. The PDF report no longer embeds the user's inverter screen image, and the printed report no longer carries the device-test line (Amr 18:46 and 1"
-  },
-  {
-   "v": "Release 2.110",
-   "date": "2026-11-29",
-   "build": "r140",
-   "note": "Removed all OCR: the footer sentence that named it, the unused OCR code in app.js, and the files tesseract.min.js, worker.min.js, worker_v8.js and the old unlin"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.121 (r151)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.122 (r152)",
   "total": 2728
  },
- "test_rounds_logged": 169
+ "test_rounds_logged": 170
 }

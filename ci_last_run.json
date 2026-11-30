@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-01T01:12:36+02:00",
- "base_commit": "2f09d8b981597c5561c7aeaf08e6b6e4107a7fbd",
+ "run_at": "2026-12-01T01:32:41+02:00",
+ "base_commit": "c0ad71c3b4fb67d62529b10b0526574d66c0fbb3",
  "items": [
   {
    "status": "PASS",
@@ -40,7 +40,7 @@
   },
   {
    "status": "PASS",
-   "name": "13/15 reports regenerate and agree (version, build, sw, footer, counts)"
+   "name": "13/15 report regeneration check (isolated, no overwrite) and consistency"
   },
   {
    "status": "PASS",

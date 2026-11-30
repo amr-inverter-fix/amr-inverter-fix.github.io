@@ -397,3 +397,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r102 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1757 A609 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r103 (2026-11-30)
+- Sunsynk 28 records compared with the Error Code table (pages 47-49) of the official Sunsynk LP Three-Phase IP65 Range User Manual v7 (sunsynk.org): 28 V. 2 records fixed (F07, F10). Category is the app's own grouping. No device test.
+- Change: tabular-nums on result headings. Only the computed style was checked in headless Chrome (tabular-nums); measured digit width did not change (48.375 px for 1111 and 0000), so no visible effect was shown. Counted as a small style hardening, not a measured improvement. Existing overflow-wrap test (360 px, 120-char unbroken text) shows no horizontal overflow.
+- db_check OK, db_verify 0 mismatches. Expected column: V1785 A581 T32 C0 B0 N3.
+
+## r103 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1785 A581 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

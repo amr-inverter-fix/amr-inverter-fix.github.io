@@ -472,3 +472,5 @@ html[data-theme=dark] .cacts .linkbtn{background:var(--surface2);color:var(--tex
 html[data-theme=dark] #offst,html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}
 /* r147: tap targets for list rows and tips (measured 24px high before, ui_matrix_test.js) */
 #list summary,.camtips summary{min-height:40px;display:flex;align-items:center}
+
+.dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;vertical-align:baseline;margin-inline:.15em}.d-r{background:#d32f2f}.d-o{background:#ef6c00}.d-g{background:#2e7d32}.d-y{background:#f9a825}

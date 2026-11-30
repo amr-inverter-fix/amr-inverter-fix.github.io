@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.92 (2026-11-29, build r122)
+Search ranking fix. When a query matched several records with the same score (for example the text Output overload, which matches the alias Overload of many brands), the longer, more specific alias or name now ranks higher. Measured in headless Chrome, no brand selected, 56 queries for the 31 Alpha ESS codes (31 by code, 25 by name with spaces): found 55 to 56, top-1 50 to 54. Control set of 113 name-only queries (/tmp/nocode.json style): found 107 and top-1 93 before and after, no regression. Desktop headless Chrome only, no real phone. Data unchanged: V 2444, A 3, T 32, N 3, total 2482.
+- Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.91 (2026-11-29, build r121)
 Added Alpha ESS SMILE-T10 hybrid inverter errors (31 codes, 100000 to 100062) from the official Alpha ESS SMILE-T10 Installation Manual V05.1, section 10.2.1. Method: each code, name and step was compared record by record with the manual text and the rendered table pages; merged table rows were checked on the images. Category is the app's own grouping. No device test was done. V meaning relayed by the parent at 19:46 after Amr answered 1. Battery LED tables (10.2.2, 10.2.3) are not included. Database 2482 records, 62 brands, 0 mismatches. No non-data improvement this round. Solinteg 29 re-check logged (0 defects).
 - Verification column now: V 2444, A 3, T 32, C 0, B 0, N 3 (total 2482). This is a text match against the official page, not a device test. Not tested on a real phone.

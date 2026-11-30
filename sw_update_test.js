@@ -5,7 +5,7 @@ execSync('rm -rf '+W+' && mkdir -p '+W+' && cp -r '+OLD+'/. '+W+'/ && rm -rf '+W
 const srv=spawn('python3',['-m','http.server','8769','--directory',W],{stdio:'ignore'});
 const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--remote-debugging-port=9373','--user-data-dir=/tmp/cdpsw'+Date.now(),'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-(async()=>{await sleep(1500);let tabs;for(let i=0;i<40;i++){try{tabs=await (await fetch('http://127.0.0.1:9373/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+(async()=>{await sleep(1500);let tabs;for(let i=0;i<100;i++){try{tabs=await (await fetch('http://127.0.0.1:9373/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
 const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
 let id=0;const pend={};ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete pend[d.id]}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});

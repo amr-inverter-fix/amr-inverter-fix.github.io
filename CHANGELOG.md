@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.83 (2026-11-29, build r113)
+Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault reference table and troubleshooting table): 25 now V, 0 defects. Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2363, A 3, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.82 (2026-11-29, build r112)
 Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages (support.huawei.com, EDOC1100345192): 47 now V, 28 corrected (one wrong current value fixed, partial text completed, stray page text removed). Method: record-by-record text comparison with the official manual; category is the app's own grouping; no device test. V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2338, A 28, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

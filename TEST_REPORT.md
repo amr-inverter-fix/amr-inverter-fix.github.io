@@ -262,3 +262,10 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r86 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1297 A1069 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r87 (2026-11-30)
+- EPEVER UP-Hi 30 compared with manual table 5.1 (checked on the rendered page 52: code column is 7-segment 3-character codes, indicators, buzzer) and 5.2 Solutions. No defects. The manual also lists 4 BMS status rows (full charge, charge protection, discharge protection, limit current) that the app does not have; not added (records frozen).
+- Improvement: style.css prefers-reduced-motion rule. Tested: page loads with the rule, no horizontal overflow at 320/360/412 px, 1 result card rendered at each width. The reduced-motion effect itself was not measured.
+
+## r87 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1327 A1039 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

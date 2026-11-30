@@ -3,9 +3,11 @@
 Usage: python3 generate_reports.py [--check]
 --check regenerates in an isolated copy and fails on stale report content.
 Check ignores generation times and base-commit identity (a release records its parent).
-Retrieval metrics are measured separately in Chrome, never fabricated here.
+--with-retrieval measures retrieval in Chrome; --check validates its input fingerprint.
+Retrieval results are never invented or copied forward as a fresh measurement.
 """
 import argparse
+from retrieval_report import inputs_fingerprint
 import json
 import os
 from pathlib import Path
@@ -40,9 +42,14 @@ def stable(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
+    parser.add_argument('--with-retrieval', action='store_true', help='Measure Chrome retrieval and regenerate all reports')
     args = parser.parse_args()
+    if args.check and args.with_retrieval:
+        parser.error('--check cannot be combined with --with-retrieval')
     if not args.check:
         generate(ROOT)
+        if args.with_retrieval:
+            subprocess.run([sys.executable, 'retrieval_report.py'], cwd=ROOT, check=True)
         print('REPORTS GENERATED: ' + ', '.join(OUTPUTS))
         return 0
     with tempfile.TemporaryDirectory(prefix='inverter-reports-') as temp:
@@ -57,6 +64,9 @@ def main():
             subprocess.run([sys.executable, script], cwd=work, env=env, check=True)
         stale = [name for name in OUTPUTS if not (ROOT / name).exists()
                  or stable(ROOT / name) != stable(work / name)]
+        measured = json.loads((ROOT / 'retrieval_metrics.json').read_text())
+        if measured.get('input_sha256') != inputs_fingerprint(ROOT):
+            stale.append('retrieval_metrics.json (run --with-retrieval)')
         if stale:
             print('REPORTS STALE: ' + ', '.join(stale))
             return 1

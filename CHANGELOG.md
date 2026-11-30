@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.129 (2026-11-29, build r159)
+search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s). A push run of ci-browser failed once on the runner with a start-up TypeError while the pull-request run on the same commit passed; with the new CI gate that blocked PR 140 until the job was re-run. Cause identified from the job log; the fix is not provable by a single run, only by future CI results. Row 2.7 note updated with the observed block. No app code change. Method: manual review of logs and settings; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.128 (2026-11-29, build r158)
 A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull request merges into main, so Pages publishes only checked code. Checked on the GitHub page and in the public rules API. Row 2.7 of DIRECTIVE_CHECKLIST.md is PASS (with limit): a blocked merge was not yet observed. No app code change. Method: manual review of settings and API output; category is the app's own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

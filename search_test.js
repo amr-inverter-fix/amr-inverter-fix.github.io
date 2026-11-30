@@ -4,7 +4,7 @@ const {spawn}=require('child_process');
 const url=process.argv[2]||'http://localhost:8768/index.html';
 const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--remote-debugging-port=9371','--user-data-dir=/tmp/cdpst'+Date.now(),'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-(async()=>{let tabs;for(let i=0;i<40;i++){try{tabs=await (await fetch('http://127.0.0.1:9371/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+(async()=>{let tabs;for(let i=0;i<100;i++){try{tabs=await (await fetch('http://127.0.0.1:9371/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
 const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
 let id=0;const pend={};ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete pend[d.id]}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});

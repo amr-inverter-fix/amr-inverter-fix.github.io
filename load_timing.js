@@ -4,7 +4,7 @@ const srv=spawn('python3',['-m','http.server',PORT,'--directory',DIR],{stdio:'ig
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));const T=[];
 (async()=>{await sleep(800);for(let k=0;k<RUNS;k++){
 const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--remote-debugging-port=9374','--user-data-dir=/tmp/cdplt'+Date.now()+k,'about:blank'],{stdio:'ignore'});
-let tabs;for(let i=0;i<40;i++){try{tabs=await (await fetch('http://127.0.0.1:9374/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
+let tabs;for(let i=0;i<100;i++){try{tabs=await (await fetch('http://127.0.0.1:9374/json')).json();if(tabs.length)break}catch(e){}await sleep(300)}
 const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
 let id=0;const pend={};ws.onmessage=m=>{const d=JSON.parse(m.data);if(pend[d.id]){pend[d.id](d);delete pend[d.id]}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;pend[i]=r;ws.send(JSON.stringify({id:i,method,params}))});

@@ -252,3 +252,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r139 (14:17: empty state): Empty state and dark-theme contrast N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r140 (14:27: OCR removed): Remove OCR N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r141 (14:40: report cleanup): Report cleanup N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -74,3 +74,4 @@
 - 17:46 r152 2.122: conflict_report.py + CONFLICT_REPORT.md (directive 4): 5 same-code groups are Axpert Fault/Warning pairs (expected), 0 unexplained; CI item 4 added. PHOTO_TEST_REPORT after-measure added.
 - 17:56 r153 2.123: xss_test.js hostile-input test 12/12 PASS with a canary showing it can fail (directive 10); N label now a clear warning (user decision 17:53: keep the 3 N symptom records GoodWe 2, APsystems 1, no deletion).
 - 18:08 r154 2.124: results split into confirmed (exact code or name) and approximate (text similarity) with headings (directive 5 item 3); separation_test.js 9/9 PASS and FAILS on the 2.123 build; search_test unchanged 122/69/10/60 all pass.
+- 18:27 r155 2.125: similar_code_test.js 54/54 groups PASS with wrong-brand control (directive 5 item 5); checklist row 5 PASS with limit.

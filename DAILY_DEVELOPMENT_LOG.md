@@ -280,3 +280,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r153 (17:56: 2.123 xss test and N warning): Hostile input test and clearer N warning N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r154 (18:08: 2.124 confirmed vs approximate): Confirmed and approximate results separated N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r155 (18:27: 2.125 similar-code test): Similar-code test N now 3. db_verify 0 mismatches. Not tested on a real phone.

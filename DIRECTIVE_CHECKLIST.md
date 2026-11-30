@@ -1,5 +1,5 @@
 # Directive checklist (owner directive 2026-11-30 14:37). Status per item with evidence.
-Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.113 (generated numbers: CURRENT_STATUS.md).
+Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.114 (generated numbers: CURRENT_STATUS.md).
 
 ## Section 2: data and report conflicts
 | # | Item | Status | Evidence |
@@ -16,7 +16,7 @@ Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Re
 ## Sections 3 to 11: not yet done in this release
 | Section | Status | Note |
 |---|---|---|
-| 3 DB fields (20 fields), applicability scope, safe migration | FAIL | model, source_page, cause empty in 2728 of 2728; no scope or manual-version columns yet |
+| 3 DB fields (20 fields), applicability scope, safe migration | PARTIAL | Schema v2 (2.114): stable uid per record (2728 unique, CI-checked), model_confirmed (0 everywhere: no model is claimed), review_method (manual_comparison on 2690 V). Old columns identical to v1 (compared). Applicability today = the source manual title in sources.doc (manual level). STILL EMPTY: model, source_page, cause, manual version, publication date, last verified date, product family: the data holds no per-record value and none is invented. Backup: previous DB is in git history; v1 copy kept in the release notes only |
 | 4 Source reliability system, conflict detection | PARTIAL | V/A/T/N exist with defined meaning; no per-record last-verified date, method, reviewed models; duplicate/conflict detector exists in db_check.js (5 pairs) |
 | 5 Search accuracy, fixed test set, confirmed vs approximate, no auto-pick | PARTIAL | control sets exist (113 set 107/93 etc.); reasons shown to the user and separation of confirmed vs approximate NOT TESTED |
 | 6 AI and image path | NOT TESTED | OCR removed in 2.110; no image test set with accuracy by category yet |

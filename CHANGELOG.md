@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.112 (2026-11-29, build r142)
+No data change. Added report_gen.py (writes current_status.json and CURRENT_STATUS.md from the real data) and consistency_check.py (fails when files disagree on records, brands, V/A/T/C/B/N, version, build, service worker cache). Six old reports got a HISTORICAL banner; stale record counts removed from HANDOFF and ROADMAP. DIRECTIVE_CHECKLIST.md maps the owner's directive items to PASS/FAIL/PARTIAL. Checked by script only; headless Chrome not needed, no device test.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.111 (2026-11-29, build r141)
 No data change. The PDF report no longer embeds the user's inverter screen image, and the printed report no longer carries the device-test line (Amr 18:46 and 19:46). Checked in headless Chrome only, not a real phone; no device test.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

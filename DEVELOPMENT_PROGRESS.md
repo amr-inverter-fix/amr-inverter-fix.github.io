@@ -1,3 +1,5 @@
+> HISTORICAL REPORT (written 2026-11-28 15:40). Numbers below describe that date only and are NOT the current state. Current numbers: CURRENT_STATUS.md / current_status.json.
+
 # Inverter Fix: development progress
 
 Last updated: 2026-11-28 15:40 (Cairo). Live: https://amr-inverter-fix.github.io/ . Static site (GitHub Pages), no backend, free hosting only.

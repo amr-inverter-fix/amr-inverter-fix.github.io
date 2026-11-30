@@ -1,3 +1,5 @@
+> HISTORICAL REPORT (written 2026-11-28). Numbers below describe that date only and are NOT the current state. Current numbers: CURRENT_STATUS.md / current_status.json.
+
 # Inverter Fix - Engineering Audit (Phase 1)
 
 Date: 2026-11-28. Scope: repo amr-inverter-fix/amr-inverter-fix.github.io (the live site). Status: Phase 1 only. Nothing below was tested on a real inverter.

@@ -1,3 +1,5 @@
+> HISTORICAL REPORT (written 2026-11-28). Numbers below describe that date only and are NOT the current state. Current numbers: CURRENT_STATUS.md / current_status.json.
+
 # Inverter Fix - Test Report (real-photo OCR/AI reading test)
 
 Date: 2026-11-28. Tester: the development agent (single operator, no independent review).

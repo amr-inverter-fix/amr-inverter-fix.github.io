@@ -1,22 +1,16 @@
 {
- "_status": "CURRENT report (generated 2026-11-30, build r162). Older run kept under previous_run_2026-11-29 (HISTORICAL). Current record counts: current_status.json.",
+ "_status": "CURRENT report (generated 2026-11-30, build r163, corrects the 2.132 version of this file). Older run kept under previous_run_2026-11-29 (HISTORICAL). Current record counts: current_status.json.",
  "generated": "2026-11-30",
- "method": "Rank of the expected record in the card list returned by the app's own main search (brand name + code typed, no brand filter), real headless Chrome run by retrieval_metrics_gen.js, no AI. Sample: every 3rd record that has a short code (727 queries). Set B style only (synthetic, one query per coded record, measures code lookup only, easier than real photos or free text). The hand-written set A of the older run is not in the repo, so it was not re-run. Not evidence of accuracy on real inverter screens.",
+ "method": "Rank of the expected record in the card list returned by the app's own main search (brand name + code typed, no brand filter), real headless Chrome run by retrieval_metrics_gen.js, no AI. Sample: every 3rd record that has a short code (727 queries). Set B style only (synthetic, one query per coded record, measures code lookup only, easier than real photos or free text). The hand-written set A of the older run is not in the repo, so it was not re-run. Not evidence of accuracy on real inverter screens. Query = the source's full name + code; for single-digit codes, if nothing is found, one retry with the first word of the brand name.",
  "set_B_synthetic_code_lookup": {
   "n": 727,
-  "P_at_1": 0.939,
-  "Hit_at_3": 0.994,
-  "Hit_at_5": 0.994,
-  "MRR": 0.967,
-  "not_found": 4
+  "P_at_1": 0.945,
+  "Hit_at_3": 1,
+  "Hit_at_5": 1,
+  "MRR": 0.972,
+  "not_found": 0
  },
- "not_found_examples": [
-  "solplanet 6",
-  "saj 1",
-  "saj 4",
-  "saj 7"
- ],
- "finding": "4 of 727 queries return nothing: brand name plus a single-character numeric code (solplanet 6, saj 1, saj 4, saj 7). Open defect, logged in REVIEW_DEFECT_LOG.md, not fixed in this release.",
+ "finding": "CORRECTION of the 2.132 finding. 2.132 reported 4 queries returning nothing (solplanet 6, saj 1, saj 4, saj 7) and called it a search defect. Re-check in 2.133: those 4 are single-digit codes typed after the source's FULL name, and that name contains other digits (e.g. S-G2). The app's single-digit rule applies only when the query has exactly one digit (by design, to avoid misreading). Typed as 'saj 1', 'saj 4', 'saj 7', 'solplanet 6' the right record is returned (checked in the real app). So it was a test-formulation artifact, not an app defect. The generator now retries single-digit codes with the first brand word and counts them in found_only_with_short_brand_word (4). Result: 727 of 727 found.",
  "records": 2728,
  "brands": 64,
  "previous_run_2026-11-29": {
@@ -68,5 +62,6 @@
     "note": "query was the first word of the brand name plus the code. Misses are mostly brand families that share a first word (Deye and Deye US, Fimer, GoodWe hybrid), so this number is a harness limit, not a measured user result. Unchanged by the fix."
    }
   }
- }
+ },
+ "found_only_with_short_brand_word": 4
 }

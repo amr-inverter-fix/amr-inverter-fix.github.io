@@ -373,3 +373,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r99 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1658 A708 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r100 (2026-11-30)
+- Must 43 records compared with the fault code table, warning table and Trouble Shooting page 27 (scanned manual, rendered page read): 43 V, 43 records edited (extras relabelled).
+- Change: html scroll-behavior smooth when the user has not asked for reduced motion. Tested in headless Chrome: computed value smooth; overflow test at 320, 360, 412 px shows no wide elements. Feel on a real phone not tested.
+- db_check OK, db_verify 0 mismatches. Expected column: V1701 A665 T32 C0 B0 N3.
+
+## r100 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1701 A665 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

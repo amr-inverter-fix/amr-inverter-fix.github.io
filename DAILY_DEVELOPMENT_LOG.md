@@ -170,3 +170,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r98 (04:26: r98 SOFAR 59 V, V1626 A740 T32 N3, format-detection meta): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r99 (04:38: r99 Studer 32 V, scroll-padding-bottom): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r100 (04:48: r100 Must 43 V, scroll-behavior): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

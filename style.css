@@ -355,3 +355,4 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 button,a,summary,select,input{touch-action:manipulation}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html{scroll-padding-bottom:calc(var(--navh) + 18px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

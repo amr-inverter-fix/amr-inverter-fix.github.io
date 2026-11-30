@@ -34,8 +34,8 @@ sw=open('sw.js').read(); m=re.search(r"var FILES=\[(.*?)\]",sw,re.S)
 files=[x.lstrip('./') for x in re.findall(r"'([^']*)'",m.group(1))] if m else []
 miss=[f for f in files if f and not os.path.exists(f)]
 ok('10 service worker file list exists (%d)'%len(files),m is not None and not miss,str(miss))
-rc,o=run('python3 report_gen.py && python3 consistency_check.py')
-ok('13/15 reports regenerate and agree (version, build, sw, footer, counts)',rc==0,o.splitlines()[-1] if o else '')
+rc,o=run('python3 generate_reports.py --check && python3 consistency_check.py')
+ok('13/15 report regeneration check (isolated, no overwrite) and consistency',rc==0,o.splitlines()[-1] if o else '')
 pat=re.compile(r'(AIza[0-9A-Za-z_\-]{30,}|sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY|xox[bp]-[0-9A-Za-z\-]{20,})')
 hits=[]
 for f in glob.glob('*.js')+glob.glob('*.md')+glob.glob('*.json')+glob.glob('*.html')+glob.glob('*.py')+glob.glob('.github/workflows/*'):

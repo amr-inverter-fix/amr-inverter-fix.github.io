@@ -360,3 +360,4 @@ html{scroll-padding-bottom:calc(var(--navh) + 18px)}
 .res li,.res p{text-wrap:pretty}
 @media (forced-colors:active){button,.btn,.chip,.linkbtn,.printbtn,.sharebtn,.sharebtn2{border:1px solid ButtonText}}
 @media (prefers-contrast:more){input,select,textarea{border:2px solid currentColor}}
+@media (prefers-contrast:more){.chip,.btn,.linkbtn,.printbtn,.sharebtn,.sharebtn2{border:2px solid currentColor}}

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.76 (2026-11-29, build r106)
+Sungrow 58 records compared one by one (code, name, fix text) with the official SG2-8K G2 Premium Error List V1.3. 7 records fixed (inline technician labels and extras replaced by manual text plus a separate technician line). Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: stronger button borders under prefers-contrast more (headless Chrome emulation only).
+- Verification column now: V 1909, A 457, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.75 (2026-11-29, build r105)
 Lux 38 records compared one by one (code, name, fix text) with the official LXP 3-6K manual section 6.1.3. No manual defects. Category is the app's own grouping. No device test. V meaning relayed by the parent at 19:46 after Amr answered 1. Style: stronger input borders under prefers-contrast more (headless Chrome emulation only).
 - Verification column now: V 1851, A 515, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

@@ -421,3 +421,11 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r105 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1851 A515 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r106 (2026-11-30)
+- Sungrow 58 records compared with the official Sungrow SG2-8K G2 Premium Error List V1.3 (service.sungrowpower.com.au), codes 002 to 506. 58 V. 7 records fixed (010, 037, 039, 070, 088, 106, 203). Manual rows 501 and 514 are not in the app and were not added. The list is for the SG2-8K G2 model; the app brand record does not name a model. Category is the app's own grouping. No device test.
+- Change: stronger borders on chips and buttons under prefers-contrast: more. Headless Chrome with the media feature emulated: chip border 1px light grey before, 2px dark after. Not tested on a real phone.
+- db_check OK, db_verify 0 mismatches. Expected column: V1909 A457 T32 C0 B0 N3.
+
+## r106 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1909 A457 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

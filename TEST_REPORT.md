@@ -283,3 +283,10 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r89 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1382 A984 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r90 (2026-11-30)
+- APsystems 4 LED records compared with manual sections 6.1.1 to 6.5 (LED table, GFDI, ECU_APP, installer EMA, safety notes). Faithful, no defects. The fifth APsystems record (startup, no ten green blinks) stays N on purpose: the manual gives no failure state for it.
+- Improvement: the code and search inputs now have autocapitalize, autocorrect off and spellcheck off, so phone keyboards do not change codes like E36. Tested: attributes present in the served page (2 inputs), page loads, 1 result card and no overflow at 320/360/412 px. Not tested on a real phone keyboard.
+
+## r90 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1386 A980 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

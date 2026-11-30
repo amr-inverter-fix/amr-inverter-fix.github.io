@@ -150,3 +150,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r88 (02:44: r88 Afore 28 V): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r89 (02:55: r89 Solis 27 V, 1 defect fixed): x N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r90 (03:03: r90 APsystems 4 V, input attributes): x N now 3. db_verify 0 mismatches. Not tested on a real phone.

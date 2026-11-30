@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.60 (2026-11-29, build r90)
+r90: APsystems 4 moved to V. Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also autocorrect off on the code and search inputs.
+- Verification column now: V 1386, A 980, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.59 (2026-11-29, build r89)
 r89: Solis 27 moved to V after fixing one wrong record (UN-G-V01/02) and removing unlabelled extras from 9 steps. Method: record-by-record comparison of code, name and fix text against the official manual (rendered table page). Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1382, A 984, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

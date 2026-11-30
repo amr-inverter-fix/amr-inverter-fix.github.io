@@ -336,3 +336,13 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r95 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1506 A860 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r96 (2026-11-30)
+- Axpert (Axpert King / MAX class manual) 28 records compared with Fault Reference Code (p40), Warning Indicator (p41) and the Trouble Shooting table (p45, read on the rendered page because the Fault code column spans several rows). Found 11 fault records (05, 06, 58, 08, 09, 53, 57, 51, 52, 55, 59) that carried only the fault name while the manual gives a remedy; the manual remedy rows were added. Merged cells checked: the "check air flow" remedy covers both the 120 C row (code 05) and the 100 C row (code 02); "restart the unit" covers 51, 52 and 55. All 28 now V. The manual warning table has two rows (Battery equalization, Battery is not connected) with no record in the app; frozen, not added.
+- Improvement: touch-action manipulation on buttons, links, selects and inputs (removes the tap delay some mobile browsers add for double-tap zoom). Tested: computed style is "manipulation" on 592 of 592 controls in headless Chrome; no overflow at 320/360/412 px. The tap delay itself was not measured and no real phone was used.
+
+## r96 (2026-11-30)
+- db_check OK, db_verify 0 mismatches. Expected column: V1534 A832 T32 C0 B0 N3.
+
+## r96 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1534 A832 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

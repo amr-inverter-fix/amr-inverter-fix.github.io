@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.55 (2026-11-29, build r85)
+r85: CPS 15 and Solplanet 11 moved to V (26). Method: record-by-record comparison of code, name and fix text against the official manual. Category is the app's own grouping. No device test. Meaning relayed by the parent at 19:46 after Amr answered 1. Also meta description and noscript message in index.html.
+- Verification column now: V 1287, A 1079, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.54 (2026-11-29, build r84)
 - V promotion (record-by-record comparison with the official KACO blueplanet 3.0 to 20.0 NX3 M2 manual, sections 10.5 Error code and the LED table): KACO 15 of 15 (No LED, Melted terminals, E03, E05, E34, E35, E36, E37, E38, E40, E46, E48, E65, E69, W165). All steps were read against the manual; the manual's merged blocks (E03-E05, E34/E48, E36/E38) are shared by the paired records as in the manual. Defects found: none. The manual covers the NX3 M2 family only. Category is the app's own grouping. No device test. Re-check of older V brands this round: Kostal 129 of 129 still match by script. Meaning of V relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 1261, A 1105, T 32, C 0, B 0, N 3 (total 2401). This is a text match against the official page, not a device test. Not tested on a real phone.

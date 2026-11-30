@@ -249,3 +249,10 @@ Kostal 129 of 129 still match the manual by /tmp/kchk.py (0 bad). Steca 54 and A
 
 ## r84 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V1261 A1105 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r85 (2026-11-30)
+- Non-data improvement: index.html gets a meta description and a noscript message. Mobile overflow test at 320/360/412 px: no overflow, 0 wide cards. Print report test: pdf 113352 bytes, report built (1725 chars).
+- CPS 15: word-coverage script over manual Table 7-2 plus hand check; only connective words differ. Solplanet 11: hand check against the troubleshooting table; code 6 is listed in both the presumable list and the permanent fault group in the manual, so both records are faithful.
+
+## r85 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V1287 A1079 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

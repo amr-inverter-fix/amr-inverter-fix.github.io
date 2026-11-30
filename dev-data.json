@@ -1,12 +1,12 @@
 {
- "version": "Release 2.141",
- "build": "2026-11-30-r171",
- "updated": "2026-11-30T23:45:49+02:00",
- "last_test_run": "r171 2026-11-30",
+ "version": "Release 2.142",
+ "build": "2026-12-01-r172",
+ "updated": "2026-12-01T00:39:32+02:00",
+ "last_test_run": "r172 2026-12-01",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
- "last_full_pass": "r171 (2026-11-30): db_check OK, db_verify 0 mismatches",
+ "last_full_pass": "r172 (2026-12-01): db_check OK, db_verify 0 mismatches",
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.142 (r172): Documentation only, no app or data change.",
   "Release 2.141 (r171): Added ai_error_test.js (headless Chrome, worker replies faked, nothing real sent): rate_limited, daily_limit, ...",
   "Release 2.140 (r170): Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), ...",
   "Release 2.139 (r169): report_gen.py now writes db_quality_current.json from inverterfix.db: counts, per-source records and ...",
@@ -27,15 +28,14 @@
   "Release 2.131 (r161): Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 ...",
   "Release 2.130 (r160): Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the ...",
   "Release 2.129 (r159): search_test.js, load_timing.js and sw_update_test.js now wait up to 30 s for Chrome's debug port (was 12 s).",
-  "Release 2.128 (r158): A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull ...",
-  "Release 2.127 (r157): dev.html now shows the last ci_checks.py run (time, base commit SHA, pass/warn/fail counts) read from ..."
+  "Release 2.128 (r158): A GitHub ruleset (id 28414612, Active) now requires the checks ci, browser and ui to pass before a pull ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.141 (r171)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.142 (r172)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.142",
+   "date": "2026-12-01",
+   "build": "r172",
+   "note": "Documentation only, no app or data change. Seven source URLs that the CI script cannot download were re-read with a different fetch method and compared by code "
+  },
   {
    "v": "Release 2.141",
    "date": "2026-11-30",
@@ -108,12 +114,6 @@
    "date": "2026-11-30",
    "build": "r161",
    "note": "Manual version now on 33 of 64 sources (1562 records) and manual date on 23 of 64 sources (990 records), 45 sources with at least one. New values come from the "
-  },
-  {
-   "v": "Release 2.130",
-   "date": "2026-11-30",
-   "build": "r160",
-   "note": "Added manual version (28 of 64 sources, 1374 records) and manual date (21 of 64 sources, 878 records) to the sources table (DB user_version 3, file source_meta."
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.141 (r171)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.142 (r172)",
   "total": 2728
  },
- "test_rounds_logged": 190
+ "test_rounds_logged": 191
 }

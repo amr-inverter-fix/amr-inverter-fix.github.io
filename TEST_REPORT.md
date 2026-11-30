@@ -498,3 +498,6 @@ New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official 
 
 ## r117 (2026-11-29)
 - db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.
+
+## r118 (2026-11-29)
+- db_check OK, db_verify 0 mismatches. Verification column: V2413 A3 T32 C0 B0 N3. Headless Chrome UI spot checks passed (A badge shown for matched records, N kept for unmatched). No real-phone test.

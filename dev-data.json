@@ -1,7 +1,7 @@
 {
- "version": "Release 2.3",
- "build": "2026-11-29-r73",
- "updated": "2026-11-28T19:42:00+02:00",
+ "version": "Release 2.88",
+ "build": "2026-11-30-r118",
+ "updated": "2026-11-30T08:30:32+02:00",
  "last_test_run": "2026-11-28",
  "tests_run": 32,
  "tests_passed": 32,
@@ -10,10 +10,8 @@
  "open_issues": [
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
-  "1 possible real duplicate: SolarEdge 2xE (two different texts); 237 records without code are named faults, not a defect",
-  "Verification statuses (Phase 3) not started",
   "Daily AI read limit is 150 (temporary, restore to 30 when the owner says)",
-  "3 records not yet checked against their official document (fresh automatic check planned)"
+  "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
   "Camera/gallery flow inside the Capture tab",
@@ -35,53 +33,100 @@
   "Brand detection keywords for Livoltek and Sineng (fixes 2 wrong results)"
  ],
  "db": {
-  "records": 2401,
-  "brands": 60,
+  "records": 2451,
+  "brands": 61,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "db_check.js on 2026-11-29 (r73)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.88 (r118)",
   "fault_warning_pairs": 5
  },
  "next": [
-  "Fresh automatic check of all brands against their official PDFs to shrink the 3 not-yet-checked",
-  "Verification statuses per record (Phase 3)",
   "Official-manual check of fault 39 on Axpert",
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
   {
-   "v": "Release 1.3",
-   "date": "2026-11-28",
-   "build": "r23",
-   "note": "Verification-state badge on cards"
+   "v": "Release 2.88",
+   "date": "2026-11-29",
+   "build": "r118",
+   "note": "Dev dashboard (dev.html) was stale because dev-data.json was only partly updated by the release script: version, build, date, record count (2401), brand count ("
   },
   {
-   "v": "Release 1.2",
-   "date": "2026-11-28",
-   "build": "r22",
-   "note": "Deye US/AM2 series (28 official codes), db_check fault/warning pairs"
+   "v": "Release 2.87",
+   "date": "2026-11-29",
+   "build": "r117",
+   "note": "New brand KSTAR E4KT/E5KT/E6KT hybrid: 50 records (27 error codes F, 23 alarm codes W) from the official KSTAR manual, sections 7.3.1 and 7.3.2 (kstarnewenergy."
   },
   {
-   "v": "Release 1.1",
-   "date": "2026-11-28",
-   "build": "r21",
-   "note": "Anonymous usage counter. See RELEASE_NOTES.md"
+   "v": "Release 2.86",
+   "date": "2026-11-29",
+   "build": "r116",
+   "note": "Re-checked Hypontech HES 22 records side by side with the official HES-3000 to 6000T manual (code, name, fix text): 0 defects. Category is the app's own groupin"
   },
   {
-   "v": "Release 1.0",
-   "date": "2026-11-28",
-   "build": "r20",
-   "note": "First numbered release. See RELEASE_NOTES.md"
+   "v": "Release 2.85",
+   "date": "2026-11-29",
+   "build": "r115",
+   "note": "Re-checked Hypontech HPS 21 records side by side with the official HPS-9000~10000 Pro manual (code, name, fix text): 0 defects. Category is the app's own groupi"
+  },
+  {
+   "v": "Release 2.84",
+   "date": "2026-11-29",
+   "build": "r114",
+   "note": "Re-checked 43 older V records (Sineng 15, Livoltek 28) side by side against the official manual tables (code, name, fix text). Category is the app's own groupin"
+  },
+  {
+   "v": "Release 2.83",
+   "date": "2026-11-29",
+   "build": "r113",
+   "note": "Growatt SPF (25) records compared one by one with the official Growatt SPF 3500-5000 ES user manual (fault reference table and troubleshooting table): 25 now V,"
+  },
+  {
+   "v": "Release 2.82",
+   "date": "2026-11-29",
+   "build": "r112",
+   "note": "Huawei SUN2000 alarm records (47) compared one by one with the official Huawei Inverter Alarm Reference pages (support.huawei.com, EDOC1100345192): 47 now V, 28"
+  },
+  {
+   "v": "Release 2.81",
+   "date": "2026-11-29",
+   "build": "r111",
+   "note": "Fronius GEN24 (7) and Fronius Symo/Eco (89) records compared one by one with the official Fronius state-code pages (code, name, behaviour and remedy text): 96 n"
+  },
+  {
+   "v": "Release 2.80",
+   "date": "2026-11-29",
+   "build": "r110",
+   "note": "SMA Sunny Island 110 records compared with the official SI-12 Event Messages table (row per event number, name and every sentence both ways). 0 defects. Categor"
+  },
+  {
+   "v": "Release 2.79",
+   "date": "2026-11-29",
+   "build": "r109",
+   "note": "SMA Sunny Tripower CORE1-US 49 and Sunny Boy US 59 records compared with the official manual event rows (script match per event number plus hand reading of flag"
+  },
+  {
+   "v": "Release 2.78",
+   "date": "2026-11-29",
+   "build": "r108",
+   "note": "SMA 26 records (Sunny Tripower TL-30 Event Messages) compared side by side with the official manual rows. 10 records fixed: removed unlabelled extras and inline"
+  },
+  {
+   "v": "Release 2.77",
+   "date": "2026-11-29",
+   "build": "r107",
+   "note": "FIMER PVS-330-TL 42 records compared with the official alarm manual (name and every sentence searched in the block of the same alarm ID, cause tables read by ha"
   }
  ],
  "verification": {
   "V": 2413,
   "A": 3,
-  "T": 138,
-  "C": 12,
-  "B": 33,
+  "T": 32,
+  "C": 0,
+  "B": 0,
   "N": 3,
   "checked_by_text": 2416,
-  "source": "inverterfix.db verification column, counted 2026-11-29 (r73)"
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.88 (r118)",
+  "total": 2451
  }
 }

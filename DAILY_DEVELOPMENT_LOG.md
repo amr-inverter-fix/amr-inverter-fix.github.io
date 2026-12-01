@@ -328,3 +328,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r177 (01:58: unified retrieval measurements): Retrieval reports through unified generation N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r178 (02:14: DB metadata verifier fix): Verify generated DB metadata N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r179 (02:55: SW regression exit-code fix): Fail SW test when an assertion fails N now 3. db_verify 0 mismatches. Not tested on a real phone.

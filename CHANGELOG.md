@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.149 (2026-12-01, build r179)
+Fixed sw_update_test.js always returning success despite failed assertions. Same-build negative control exits 1; genuine update and offline test 5/5 exits 0; missing arguments rejected, directory with spaces passes. Unique temporary directory and file-copy API replace shell-interpolated paths. No workflow or ruleset change in this release; pending extra-check ruleset approval save still awaits email verification. No app/data change. Method: automated browser scenario and negative control; category is the app own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.148 (2026-12-01, build r178)
 db_verify.py now checks UID, model/cause/page, model_confirmed, review method, source version/date/basis and schema version, in addition to original fields. Before fix a fabricated model in a temporary DB passed unnoticed. Clean plus ten corrupted-copy regression controls now pass 11/11 and run in CI. Production DB unchanged. Method: field comparison against build inputs plus negative controls; category is the app own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

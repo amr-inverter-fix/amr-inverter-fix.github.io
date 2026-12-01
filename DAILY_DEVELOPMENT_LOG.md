@@ -330,3 +330,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r178 (02:14: DB metadata verifier fix): Verify generated DB metadata N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r179 (02:55: SW regression exit-code fix): Fail SW test when an assertion fails N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r180 (11:45: manual version for Hoymiles and KSTAR, release procedure in repo): manual version on 35 of 64 sources, 1633 records. db_verify 0 mismatches. Real update test r179 to r180 5/5. Not tested on a real phone.

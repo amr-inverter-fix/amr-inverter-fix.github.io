@@ -1,7 +1,7 @@
 {
- "version": "Release 2.154",
- "build": "2026-12-01-r184",
- "updated": "2026-12-01T14:03:04+02:00",
+ "version": "Release 2.155",
+ "build": "2026-12-01-r185",
+ "updated": "2026-12-01T14:37:50+02:00",
  "last_test_run": "r182 2026-12-01",
  "tests_run": 23,
  "tests_passed": 22,
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.155 (r185): User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar ...",
   "Release 2.154 (r184): User decision relayed by the parent at 14:00: remove the footer button that cleared the remembered photo and ...",
   "Release 2.153 (r183): Found by the public-photo test (user request 12:48, parent decision 13:22): when a photo is read and the ...",
   "Release 2.152 (r182): Second pass of the owner no-notes rule (parent 12:45), after the 2.151 screenshots still showed status text.",
@@ -27,15 +28,14 @@
   "Release 2.144 (r174): Test fix only, no app or data change.",
   "Release 2.143 (r173): Added the workflow ci-browser-extra (.github/workflows/ci-browser-extra.yml), approved by Amr via the parent ...",
   "Release 2.142 (r172): Documentation only, no app or data change.",
-  "Release 2.141 (r171): Added ai_error_test.js (headless Chrome, worker replies faked, nothing real sent): rate_limited, daily_limit, ...",
-  "Release 2.140 (r170): Added bump_version.py (one-run version bump of sw.js cache and footer build label, refuses a second run), ..."
+  "Release 2.141 (r171): Added ai_error_test.js (headless Chrome, worker replies faked, nothing real sent): rate_limited, daily_limit, ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.154 (r184)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.155 (r185)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.155",
+   "date": "2026-12-01",
+   "build": "r185",
+   "note": "User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar now has one filled circular bubble that slides to th"
+  },
   {
    "v": "Release 2.154",
    "date": "2026-12-01",
@@ -108,12 +114,6 @@
    "date": "2026-12-01",
    "build": "r174",
    "note": "Test fix only, no app or data change. The first GitHub run of ci-browser-extra failed in xss_test.js (detector canary, 11/12) because the test acted before the "
-  },
-  {
-   "v": "Release 2.143",
-   "date": "2026-12-01",
-   "build": "r173",
-   "note": "Added the workflow ci-browser-extra (.github/workflows/ci-browser-extra.yml), approved by Amr via the parent at 00:47. It runs xss_test.js, hostile_file_test.js"
   }
  ],
  "verification": {
@@ -124,7 +124,7 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.154 (r184)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.155 (r185)",
   "total": 2728
  },
  "test_rounds_logged": 201

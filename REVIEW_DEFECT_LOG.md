@@ -98,3 +98,5 @@
 - 01:15 r175 2.145: no app defect found. Recorded the GitHub results of ci-browser-extra in checklist row 7: first run failed (test timing, fixed in 2.144), second push and pull_request runs green on head 7fa0e77.
 
 - 2026-12-01 r176 2.146: report validation defect: CI regenerated current reports before comparison, so a changed status value could be overwritten before detection. New isolated generation check catches stale reports without modifying originals. +1 records_js negative control exits 1; restored files pass. No data change.
+
+- r177 2.147: test harness readiness defect found while automating retrieval reports. DB existence precedes the app search handler and service-worker first-control reload. Early measurements missed 2 and 3 Sungrow queries; results retained as historical, not app defects. Settled page measurement returns 727/727, P@1 .945, MRR .972. New retrieval_report.py uses a local server and records a SHA256 input fingerprint; changed app.js negative control rejected without rewriting report. No data change.

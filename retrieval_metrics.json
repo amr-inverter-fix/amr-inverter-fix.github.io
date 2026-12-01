@@ -1,7 +1,11 @@
 {
- "_status": "CURRENT report (generated 2026-11-30, build r163, corrects the 2.132 version of this file). Older run kept under previous_run_2026-11-29 (HISTORICAL). Current record counts: current_status.json.",
- "generated": "2026-11-30",
- "method": "Rank of the expected record in the card list returned by the app's own main search (brand name + code typed, no brand filter), real headless Chrome run by retrieval_metrics_gen.js, no AI. Sample: every 3rd record that has a short code (727 queries). Set B style only (synthetic, one query per coded record, measures code lookup only, easier than real photos or free text). The hand-written set A of the older run is not in the repo, so it was not re-run. Not evidence of accuracy on real inverter screens. Query = the source's full name + code; for single-digit codes, if nothing is found, one retry with the first word of the brand name.",
+ "_status": "CURRENT measured retrieval report; earlier runs are HISTORICAL below.",
+ "generated_at": "2026-12-01T01:58:02+02:00",
+ "version": "Release 2.147",
+ "build": "2026-12-01-r177",
+ "base_commit": "21e9c5ccc979d467a4fb9ce2d8e2d6a93af7e2c0",
+ "input_sha256": "73da367dff6b50bccbe7b191d0119230a1b9ba28f5617ae7abe1070f716996c7",
+ "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
  "set_B_synthetic_code_lookup": {
   "n": 727,
   "P_at_1": 0.945,
@@ -10,58 +14,147 @@
   "MRR": 0.972,
   "not_found": 0
  },
- "finding": "CORRECTION of the 2.132 finding. 2.132 reported 4 queries returning nothing (solplanet 6, saj 1, saj 4, saj 7) and called it a search defect. Re-check in 2.133: those 4 are single-digit codes typed after the source's FULL name, and that name contains other digits (e.g. S-G2). The app's single-digit rule applies only when the query has exactly one digit (by design, to avoid misreading). Typed as 'saj 1', 'saj 4', 'saj 7', 'solplanet 6' the right record is returned (checked in the real app). So it was a test-formulation artifact, not an app defect. The generator now retries single-digit codes with the first brand word and counts them in found_only_with_short_brand_word (4). Result: 727 of 727 found.",
  "records": 2728,
  "brands": 64,
- "previous_run_2026-11-29": {
-  "_status": "HISTORICAL report (generated 2026-11-29). NOT the current state. Current numbers: current_status.json.",
-  "generated": "2026-11-29",
-  "method": "Rank of the expected record in the full result list, local matching engine, no AI. Set A: hand-written cases, all authored by the developer (no independent review). Set B: synthetic, one query per coded record, \"<brand> <code>\"; it measures code lookup only and is easier than real photos or free text. Not evidence of accuracy on real inverter screens.",
-  "set_A_handwritten": {
-   "n": 72,
-   "P_at_1": 0.958,
-   "Hit_at_3": 1,
-   "Hit_at_5": 1,
-   "MRR": 0.979,
-   "not_found": 0
-  },
-  "set_A_negative_cases": {
-   "n": 1,
-   "false_positive": 0
-  },
-  "set_B_synthetic_code_lookup": {
-   "n": 1364,
-   "P_at_1": 0.993,
-   "Hit_at_3": 1,
-   "Hit_at_5": 1,
-   "MRR": 0.996,
-   "not_found": 0
-  },
-  "set_B_brands_below_0_9_hit_at_3": [],
-  "records": 2401,
-  "brands": 60,
-  "run_2026-11-29_ui_sample": {
-   "method": "Headless Chrome on the real index.html. Sample: every 9th coded record of the 2401 (n=266). Query: brand picked in the brand box plus the code typed in the code box. Hit means the expected record name appears among the result cards. Developer-authored harness, synthetic queries, not real inverter screens.",
-   "before_fix": {
-    "n": 266,
-    "top1": 257,
-    "top3": 259,
-    "not_in_top3": 7,
-    "note": "all 7 misses were SMA 5-digit event codes (for example 10250): the code parser only read 2-4 digit numbers when a brand was known"
+ "found_only_with_short_brand_word": 4,
+ "not_found_examples": [],
+ "historical_runs": [
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-01T01:53:29+02:00",
+   "generated": "2026-11-30",
+   "method": "Rank of the expected record in the card list returned by the app's own main search (brand name + code typed, no brand filter), real headless Chrome run by retrieval_metrics_gen.js, no AI. Sample: every 3rd record that has a short code (727 queries). Set B style only (synthetic, one query per coded record, measures code lookup only, easier than real photos or free text). The hand-written set A of the older run is not in the repo, so it was not re-run. Not evidence of accuracy on real inverter screens. Query = the source's full name + code; for single-digit codes, if nothing is found, one retry with the first word of the brand name.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.945,
+    "Hit_at_3": 1,
+    "Hit_at_5": 1,
+    "MRR": 0.972,
+    "not_found": 0
    },
-   "after_fix": {
-    "n": 266,
-    "top1": 264,
-    "top3": 266,
-    "not_in_top3": 0
+   "finding": "CORRECTION of the 2.132 finding. 2.132 reported 4 queries returning nothing (solplanet 6, saj 1, saj 4, saj 7) and called it a search defect. Re-check in 2.133: those 4 are single-digit codes typed after the source's FULL name, and that name contains other digits (e.g. S-G2). The app's single-digit rule applies only when the query has exactly one digit (by design, to avoid misreading). Typed as 'saj 1', 'saj 4', 'saj 7', 'solplanet 6' the right record is returned (checked in the real app). So it was a test-formulation artifact, not an app defect. The generator now retries single-digit codes with the first brand word and counts them in found_only_with_short_brand_word (4). Result: 727 of 727 found.",
+   "records": 2728,
+   "brands": 64,
+   "previous_run_2026-11-29": {
+    "_status": "HISTORICAL report (generated 2026-11-29). NOT the current state. Current numbers: current_status.json.",
+    "generated": "2026-11-29",
+    "method": "Rank of the expected record in the full result list, local matching engine, no AI. Set A: hand-written cases, all authored by the developer (no independent review). Set B: synthetic, one query per coded record, \"<brand> <code>\"; it measures code lookup only and is easier than real photos or free text. Not evidence of accuracy on real inverter screens.",
+    "set_A_handwritten": {
+     "n": 72,
+     "P_at_1": 0.958,
+     "Hit_at_3": 1,
+     "Hit_at_5": 1,
+     "MRR": 0.979,
+     "not_found": 0
+    },
+    "set_A_negative_cases": {
+     "n": 1,
+     "false_positive": 0
+    },
+    "set_B_synthetic_code_lookup": {
+     "n": 1364,
+     "P_at_1": 0.993,
+     "Hit_at_3": 1,
+     "Hit_at_5": 1,
+     "MRR": 0.996,
+     "not_found": 0
+    },
+    "set_B_brands_below_0_9_hit_at_3": [],
+    "records": 2401,
+    "brands": 60,
+    "run_2026-11-29_ui_sample": {
+     "method": "Headless Chrome on the real index.html. Sample: every 9th coded record of the 2401 (n=266). Query: brand picked in the brand box plus the code typed in the code box. Hit means the expected record name appears among the result cards. Developer-authored harness, synthetic queries, not real inverter screens.",
+     "before_fix": {
+      "n": 266,
+      "top1": 257,
+      "top3": 259,
+      "not_in_top3": 7,
+      "note": "all 7 misses were SMA 5-digit event codes (for example 10250): the code parser only read 2-4 digit numbers when a brand was known"
+     },
+     "after_fix": {
+      "n": 266,
+      "top1": 264,
+      "top3": 266,
+      "not_in_top3": 0
+     },
+     "free_text_without_brand_box": {
+      "n": 266,
+      "top1": 226,
+      "top3": 228,
+      "note": "query was the first word of the brand name plus the code. Misses are mostly brand families that share a first word (Deye and Deye US, Fimer, GoodWe hybrid), so this number is a harness limit, not a measured user result. Unchanged by the fix."
+     }
+    }
    },
-   "free_text_without_brand_box": {
-    "n": 266,
-    "top1": 226,
-    "top3": 228,
-    "note": "query was the first word of the brand name plus the code. Misses are mostly brand families that share a first word (Deye and Deye US, Fimer, GoodWe hybrid), so this number is a harness limit, not a measured user result. Unchanged by the fix."
-   }
+   "found_only_with_short_brand_word": 4
+  },
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-01T01:54:32+02:00",
+   "generated_at": "2026-12-01T01:53:29+02:00",
+   "version": "Release 2.146",
+   "build": "2026-12-01-r176",
+   "base_commit": "21e9c5ccc979d467a4fb9ce2d8e2d6a93af7e2c0",
+   "input_sha256": "c7750b6adde9ab6eb869055a43163f73958864b666db1b1df4e78d177c222914",
+   "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.942,
+    "Hit_at_3": 0.997,
+    "Hit_at_5": 0.997,
+    "MRR": 0.97,
+    "not_found": 2
+   },
+   "records": 2728,
+   "brands": 64,
+   "found_only_with_short_brand_word": 4,
+   "not_found_examples": [
+    "sungrow 002",
+    "sungrow 005"
+   ]
+  },
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-01T01:56:35+02:00",
+   "generated_at": "2026-12-01T01:54:32+02:00",
+   "version": "Release 2.146",
+   "build": "2026-12-01-r176",
+   "base_commit": "21e9c5ccc979d467a4fb9ce2d8e2d6a93af7e2c0",
+   "input_sha256": "c7750b6adde9ab6eb869055a43163f73958864b666db1b1df4e78d177c222914",
+   "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.941,
+    "Hit_at_3": 0.996,
+    "Hit_at_5": 0.996,
+    "MRR": 0.968,
+    "not_found": 3
+   },
+   "records": 2728,
+   "brands": 64,
+   "found_only_with_short_brand_word": 4,
+   "not_found_examples": [
+    "sungrow 002",
+    "sungrow 005",
+    "sungrow 008"
+   ]
+  },
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-01T01:58:02+02:00",
+   "generated_at": "2026-12-01T01:56:35+02:00",
+   "version": "Release 2.146",
+   "build": "2026-12-01-r176",
+   "base_commit": "21e9c5ccc979d467a4fb9ce2d8e2d6a93af7e2c0",
+   "input_sha256": "cc11b83a66aa61ad759b56dff9bc1fb4f83900b199725362066c768b43fb6eb6",
+   "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.945,
+    "Hit_at_3": 1,
+    "Hit_at_5": 1,
+    "MRR": 0.972,
+    "not_found": 0
+   },
+   "records": 2728,
+   "brands": 64,
+   "found_only_with_short_brand_word": 4,
+   "not_found_examples": []
   }
- },
- "found_only_with_short_brand_word": 4
+ ]
 }

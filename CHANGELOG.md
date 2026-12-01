@@ -2,6 +2,11 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.156 (2026-12-01, build r186)
+User feedback relayed by the parent at 14:59 after trying 2.155 on his phone (dark theme, favorites tab, bubble circled): the raised bubble was too big. Change: the bubble is now 40 px (was 52 px) and sits lower (about 9 px above the bar, was 20 px); the active icon is smaller and centred in it. Same slide animation, colours, RTL and reduced-motion behaviour.
+- Method: nav_anim_test.js updated (52 checks: margin above the bar now 4 px, plus a new size check that fails against 2.155) and run on an emulated 390x844 touch phone, not on a real device. Category names are the app's own grouping.
+- Verification column unchanged: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test.
+
 ## Release 2.155 (2026-12-01, build r185)
 User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar now has one filled circular bubble that slides to the tapped tab and holds the active icon, raised above the bar; the other tabs are plain icons. Green theme, RTL, five tabs, labels and tap targets are kept. With reduced motion the bubble moves without sliding. Found while testing: in the first draft the first tap after opening the app did not animate; fixed by setting the starting position at load.
 - Method: new nav_anim_test.js (42 checks at 390x844 touch emulation: bubble centre equals active tab centre for all five tabs, bubble sticks out above the bar, icon inside the bubble, bubble is mid-way shortly after a tap, no slide with reduced motion, same mapping with dir=ltr). It fails against 2.154 (no bubble). This is an emulated phone in headless Chrome, not a test on a real phone. Category names are the app's own grouping.

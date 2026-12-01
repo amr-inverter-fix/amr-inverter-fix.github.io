@@ -2,6 +2,11 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.155 (2026-12-01, build r185)
+User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar now has one filled circular bubble that slides to the tapped tab and holds the active icon, raised above the bar; the other tabs are plain icons. Green theme, RTL, five tabs, labels and tap targets are kept. With reduced motion the bubble moves without sliding. Found while testing: in the first draft the first tap after opening the app did not animate; fixed by setting the starting position at load.
+- Method: new nav_anim_test.js (42 checks at 390x844 touch emulation: bubble centre equals active tab centre for all five tabs, bubble sticks out above the bar, icon inside the bubble, bubble is mid-way shortly after a tap, no slide with reduced motion, same mapping with dir=ltr). It fails against 2.154 (no bubble). This is an emulated phone in headless Chrome, not a test on a real phone. Category names are the app's own grouping.
+- Verification column unchanged: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test.
+
 ## Release 2.154 (2026-12-01, build r184)
 User decision relayed by the parent at 14:00: remove the footer button that cleared the remembered photo and message consent. Removed from the app screens: that button. The consent logic is unchanged: accept once still sends only after the choice, accept and remember still stores the choice. Consequence: a remembered consent can now only be withdrawn by clearing the browser's site data for this site. ai_consent_test.js updated: check 13 now requires that the button is absent while the stored choice still works, check 14 clears site data and requires 0 requests again. Negative control: the same test against 2.153 fails check 13 (13/14). Method: automated browser test with the AI worker answer stubbed. No device test; not tested on a real phone.
 - Verification column unchanged: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test.

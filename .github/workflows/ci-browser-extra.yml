@@ -24,5 +24,8 @@ jobs:
           node brand_gate_test.js http://localhost:8768/index.html /tmp/hostile/valid_control.png | tee x3b.txt
           if grep -q '^FAIL' x3b.txt; then exit 1; fi
           grep -q '^ALL PASS' x3b.txt
+          node nav_anim_test.js http://localhost:8768/index.html | tee x3c.txt
+          if grep -q '^FAIL' x3c.txt; then exit 1; fi
+          grep -q '^ALL PASS' x3c.txt
           node perf_test.js http://localhost:8768/index.html | tee x4.txt
           grep -q '^PERF records' x4.txt

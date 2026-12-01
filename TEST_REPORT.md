@@ -692,3 +692,6 @@ New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official 
 - mobile_emul_test.js on live r180 before the fix: 72 of 72 checks PASS per run, 1 WARN per device (28x28 px close button of the first-run card). Devices: 360x640 DPR3 Android UA, 390x844 DPR3 iPhone UA, 768x1024 DPR2 iPad UA, touch emulation. Checks: 5 tabs by touch tap, typed search, photo upload with consent notice, orientation change, offline reload. This is headless Chrome emulation, not real hardware: no real camera, no real touch screen, no real phone.
 - sw_update_test.js old r180 to new r181: 5 of 5 PASS, exit 0.
 - Retrieval measured on 727 synthetic queries: P@1 0.945, Hit@3 1.0, MRR 0.972, not found 0. db_check/db_verify unchanged (no data change).
+
+## r182 (2026-12-01)
+- sw_update_test.js old r181 to new r182 5 of 5 PASS. mobile_emul_test.js on the live site after release is reported in the chat and the changelog entry. Emulation only, no real phone.

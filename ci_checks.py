@@ -59,6 +59,8 @@ for k,m in meta.items():
         elif ev=='pdf_cover' and m[f] not in m.get('cover_quote',''): bad.append(k+' '+f+' not in cover quote')
         elif ev not in ('doc_text','url_filename','pdf_cover'): bad.append(k+' unknown evidence')
 ok('16 source manual version/date: every value is in the DB and appears verbatim in its recorded evidence (doc text, url file name or quoted PDF cover) (%d sources)'%len(meta),not bad,str(bad))
+rcr,outr=run('python3 review_meta.py --check')
+ok('17 source-level review date and section: every stored value is backed by the CHANGELOG entry of its release (regression: review_meta.py, altered value fails)',rcr==0,outr.strip()[:300])
 # warn-only: source link reachability
 urls=sorted({u for (u,) in db.execute("select url from sources where url like 'http%'")})
 dead=[]

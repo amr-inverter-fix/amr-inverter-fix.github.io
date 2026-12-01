@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Eng. Amr Abdelhamid. All rights reserved. See LICENSE. */
 :root{--bg:#f4f7f5;--surface:#fff;--surface2:#eef3f0;--text:#14231c;--muted:#5b6b63;--line:#dfe8e3;--brand:#0f7a55;--brand2:#0b5c40;--brandtxt:#fff;--hero1:#0b3d2e;--hero2:#14805a;--warnbg:#fff6dc;--warnline:#e6c35c;--warntxt:#6b4a00;--shadow:0 1px 2px rgba(10,40,30,.06),0 4px 14px rgba(10,40,30,.06);--r:16px}
 html[data-theme=dark]{--bg:#0d1512;--surface:#16211d;--surface2:#1d2b26;--text:#e7f1ec;--muted:#93a89e;--line:#27382f;--brand:#2bbf8a;--brand2:#22a073;--brandtxt:#06231a;--hero1:#0a2a20;--hero2:#0f4a38;--warnbg:#2b2410;--warnline:#6b5a1f;--warntxt:#f0d88a;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}

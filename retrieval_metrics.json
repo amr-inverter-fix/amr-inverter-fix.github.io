@@ -1,10 +1,10 @@
 {
  "_status": "CURRENT measured retrieval report; earlier runs are HISTORICAL below.",
- "generated_at": "2026-12-01T02:55:01+02:00",
- "version": "Release 2.149",
- "build": "2026-12-01-r179",
- "base_commit": "4ad6b56cef62386523d71fbf2daebe741627f377",
- "input_sha256": "41ba48d46989b6e158ffd6b29e2b9ca8f798ad2c4472fa4bb22d0b4b3e81c864",
+ "generated_at": "2026-12-01T11:41:33+02:00",
+ "version": "Release 2.150",
+ "build": "2026-12-01-r180",
+ "base_commit": "c4d0f61fdc11ff0f2c987a0bf94141b995a568c4",
+ "input_sha256": "5a974493e395f721e93241efd772320a9c6387c8379eb3a8511c1da1c589eedd",
  "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
  "set_B_synthetic_code_lookup": {
   "n": 727,
@@ -184,6 +184,27 @@
    "build": "2026-12-01-r178",
    "base_commit": "2a8c9b40ec6feb7678bed828d08229b4eba69cbc",
    "input_sha256": "2253a1dac0bacaf97a240ffca482ecae6c662d9eb886637d7fa729a4dba8942e",
+   "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.945,
+    "Hit_at_3": 1,
+    "Hit_at_5": 1,
+    "MRR": 0.972,
+    "not_found": 0
+   },
+   "records": 2728,
+   "brands": 64,
+   "found_only_with_short_brand_word": 4,
+   "not_found_examples": []
+  },
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-01T11:41:33+02:00",
+   "generated_at": "2026-12-01T02:55:01+02:00",
+   "version": "Release 2.149",
+   "build": "2026-12-01-r179",
+   "base_commit": "4ad6b56cef62386523d71fbf2daebe741627f377",
+   "input_sha256": "41ba48d46989b6e158ffd6b29e2b9ca8f798ad2c4472fa4bb22d0b4b3e81c864",
    "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
    "set_B_synthetic_code_lookup": {
     "n": 727,

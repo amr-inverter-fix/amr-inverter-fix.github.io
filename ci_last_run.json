@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-01T01:58:43+02:00",
- "base_commit": "21e9c5ccc979d467a4fb9ce2d8e2d6a93af7e2c0",
+ "run_at": "2026-12-01T02:15:05+02:00",
+ "base_commit": "2a8c9b40ec6feb7678bed828d08229b4eba69cbc",
  "items": [
   {
    "status": "PASS",
@@ -17,6 +17,10 @@
   {
    "status": "PASS",
    "name": "4 SQLite equals source data"
+  },
+  {
+   "status": "PASS",
+   "name": "4b DB metadata negative controls"
   },
   {
    "status": "PASS",
@@ -59,7 +63,7 @@
    "name": "6 source links reachable (64 checked, warn only: some official sites block bots)"
   }
  ],
- "pass": 13,
+ "pass": 14,
  "warn": 1,
  "fail": 0,
  "note": "written by ci_checks.py at its last local or CI run; not run on a phone"

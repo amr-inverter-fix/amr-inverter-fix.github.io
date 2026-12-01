@@ -19,6 +19,8 @@ db=sqlite3.connect('inverterfix.db')
 ok('3 SQLite integrity',db.execute('pragma integrity_check').fetchone()[0]=='ok')
 rc,o=run('node db_export_js.js /tmp/_snap.json && python3 db_verify.py /tmp/_snap.json inverterfix.db')
 ok('4 SQLite equals source data',rc==0 and 'mismatches: 0' in o,o.splitlines()[-1] if o else '')
+rc,o=run('python3 db_verify_test.py')
+ok('4b DB metadata negative controls',rc==0 and 'PASS 11/11' in o,o.splitlines()[-1] if o else '')
 n=db.execute('select count(*) from faults').fetchone()[0]
 nid=db.execute('select count(distinct id) from faults').fetchone()[0]
 orphan=db.execute('select count(*) from faults where source_id not in (select source_id from sources)').fetchone()[0]

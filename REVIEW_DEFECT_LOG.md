@@ -100,3 +100,5 @@
 - 2026-12-01 r176 2.146: report validation defect: CI regenerated current reports before comparison, so a changed status value could be overwritten before detection. New isolated generation check catches stale reports without modifying originals. +1 records_js negative control exits 1; restored files pass. No data change.
 
 - r177 2.147: test harness readiness defect found while automating retrieval reports. DB existence precedes the app search handler and service-worker first-control reload. Early measurements missed 2 and 3 Sungrow queries; results retained as historical, not app defects. Settled page measurement returns 727/727, P@1 .945, MRR .972. New retrieval_report.py uses a local server and records a SHA256 input fingerprint; changed app.js negative control rejected without rewriting report. No data change.
+
+- r178 2.148: DB verifier defect: a fabricated model plus model_confirmed=1 in a temporary DB was accepted (0 mismatches), because generated metadata was not compared. Extended comparison of ten metadata classes; clean + ten corruption controls pass 11/11, verifier now rejects the corrupted copy. Production DB unchanged.

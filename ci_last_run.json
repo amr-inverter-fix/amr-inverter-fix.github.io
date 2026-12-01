@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-01T12:25:16+02:00",
- "base_commit": "58959e4d60b275946fc96639392ecd2bf8936e36",
+ "run_at": "2026-12-01T12:49:37+02:00",
+ "base_commit": "12c0a3a0174d97eb00ed9cfb625785f64e60e555",
  "items": [
   {
    "status": "PASS",

@@ -20,7 +20,8 @@ const run=async label=>{
  for(const t of ORDER){const g0=await geo();if(!g0){chk(false,label+' '+t+': bubble element exists');continue}
   await tap(t);await sleep(60);const gm=await geo();await sleep(900);const g=await geo();
   chk(Math.abs(g.bx-g.ox)<=2&&g.tab===t,label+' '+t+': bubble centre on the active tab (dx='+(g.bx-g.ox).toFixed(1)+')');
-  chk(g.top<g.tbtop-8&&g.bot>g.tbtop+8,label+' '+t+': bubble sticks out above the bar');
+  chk(g.top<g.tbtop-4&&g.bot>g.tbtop+8,label+' '+t+': bubble sticks out above the bar');
+  chk(g.bot-g.top<=44&&g.tbtop-g.top<=12,label+' '+t+': bubble is small (<=44 px) and sits low (<=12 px above the bar)');
   chk(Math.abs(g.icx-g.bx)<=3&&g.icy>g.top&&g.icy<g.bot,label+' '+t+': icon sits inside the bubble');
   const moved=Math.abs(g0.bx-g.bx)>20;
   if(label==='motion'&&moved){const lo=Math.min(g0.bx,g.bx),hi=Math.max(g0.bx,g.bx);chk(gm.bx>lo+2&&gm.bx<hi-2||Math.abs(gm.bx-g.bx)>2,label+' '+t+': bubble is on its way 90 ms after the tap (slides)')}

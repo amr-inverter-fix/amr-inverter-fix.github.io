@@ -1,6 +1,6 @@
 // AI consent network test (headless Chrome, all requests to the AI worker are intercepted and counted, none leave the machine).
 // Usage: node ai_consent_test.js [URL]. PASS/FAIL lines. Checks: nothing is sent before consent; decline/Escape/backdrop send 0;
-// accept-once sends; remember persists and enables ping; forget clears it; chat path obeys the same gate.
+// accept-once sends; remember persists and enables ping; the remembered choice can only be withdrawn by clearing browser site data (no button); chat path obeys the same gate.
 const {spawn}=require('child_process');const fs=require('fs');
 const url=process.argv[2]||'http://localhost:8768/index.html';
 const png='/tmp/ai_consent_probe.png';fs.writeFileSync(png,Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==','base64'));
@@ -46,9 +46,9 @@ await pick();await ev("document.querySelector('#aiconsent [data-a=keep]').click(
 check('11 image accept and remember: request sent, choice stored',hits.some(h=>/\/read/.test(h))&&(await ev("localStorage.getItem('inv_ai_ok')"))==='1',hits.join(' ; '));
 await ev("sessionStorage.clear()");await load();
 check('12 reload after remember: no dialog on selecting again, usage ping allowed',hits.some(h=>/\/ping/.test(h)),hits.join(' ; '));
-await ev("document.getElementById('aiforget').click()");
-check('13 forget button clears the stored choice',(await ev("localStorage.getItem('inv_ai_ok')"))===null);
+check('13 no forget button in the UI (removed in 2.154); the remembered choice is still stored',(await ev("document.getElementById('aiforget')"))===null&&(await ev("localStorage.getItem('inv_ai_ok')"))==='1');
+await ev("localStorage.clear();sessionStorage.clear()");
 await load();
-check('14 reload after forget: 0 requests again',hits.length===0,'requests='+hits.length);
+check('14 reload after clearing site data: 0 requests again',hits.length===0,'requests='+hits.length);
 console.log((res.every(Boolean)?'ALL PASS':'SOME FAIL')+' '+res.filter(Boolean).length+'/'+res.length+' (requests to the AI worker are intercepted, nothing real is sent)');
 ch.kill();process.exit(res.every(Boolean)?0:1)})();

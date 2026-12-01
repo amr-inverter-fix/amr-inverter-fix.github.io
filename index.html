@@ -16,7 +16,7 @@
 <div class="quick"><button type="button" class="q" id="qinst" hidden>📲 ثبّت التطبيق على موبايلك</button></div><div class="stats"><div class="stat"><b id="sn1">-</b>عطل</div><div class="stat"><b id="sn2">-</b>شركة</div><div class="stat"><b>رسمي</b>من أدلة الشركات</div></div></div></header>
 <div class="chipbox" data-tab="home browse"><button type="button" id="chipt" class="chipt" aria-expanded="false" aria-controls="chips"><span class="chipt-l">الشركات</span><span class="chipt-n" id="chipn"></span><span class="chipt-s" id="chips-sel"></span><svg class="chipt-c" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="chipwrap" id="chipwrap"><div class="chipin"><nav id="chips" class="chips" aria-label="الشركات"></nav></div></div></div>
 <main id="main" tabindex="-1">
-<div class="warn" data-tab="home cam ask browse">⚠️ <b>للاسترشاد فقط — مش تعليمات صيانة.</b> الإنفرتر فيه جهد عالي مميت. ممنوع تفتح الإنفرتر، وممنوع تفصل أي موصلات أو كابلات أو تشتغل على معدات كهرباء فيها تيار — قوس الـ DC بيتكوّن تحت الحمل. صوّر شاشة العرض من بره بس، ولو ده آمن. أكّد موديل جهازك بالظبط قبل ما تعتمد على أي نتيجة. أي عطل لازم يتعامل معاه فني مؤهل فقط — راجع دليل SMA: <span dir="ltr">https://manuals.sma.de/STPTL-20/en-US/388638859.html</span>.</div>
+<div class="warn" data-tab="home cam ask browse">⚠️ الإنفرتر فيه جهد عالي مميت. ممنوع تفتح الإنفرتر، وممنوع تفصل أي موصلات أو كابلات أو تشتغل على معدات كهرباء فيها تيار — قوس الـ DC بيتكوّن تحت الحمل. صوّر شاشة العرض من بره بس، ولو ده آمن. أكّد موديل جهازك بالظبط قبل ما تعتمد على أي نتيجة. أي عطل لازم يتعامل معاه فني مؤهل فقط — راجع دليل SMA: <span dir="ltr">https://manuals.sma.de/STPTL-20/en-US/388638859.html</span>.</div>
 
 <section class="card" data-tab="cam">
   <h2>📷 صوّر شاشة الإنفرتر</h2><details class="camtips" open><summary>💡 إزاي تصوّر صح</summary><ul><li>قرّب من الشاشة لحد ما الكود يملى الصورة.</li><li>اثبت إيدك ثانيتين، وابعد عن انعكاس الإضاءة.</li><li>صوّر الكود والرسالة مع بعض لو ظاهرين.</li><li>القراءة بتحتاج إنترنت. لو فشلت اكتب الكود يدويًا في تاب "اسأل".</li><li>صوّر من بعيد آمن — ماتفتحش الإنفرتر ولا تقرّب من أي موصلات.</li></ul></details>
@@ -61,7 +61,7 @@
   <form id="cform" class="cform" autocomplete="off"><input id="cq" placeholder="اكتب سؤالك أو الكود، مثلاً: E36 كاكو" aria-label="سؤالك"><button type="submit" class="btn" id="csend">إرسال</button></form>
 </section>
 <section class="card" id="aisec" data-tab="ask">
-  <h2>🤖 مساعد ذكي (تجريبي)</h2>
+  <h2>🤖 مساعد ذكي</h2>
   <div class="muted" style="margin-top:-6px">بيرد على أي سؤال في الإنفرترات بالذكاء الاصطناعي. الجزء الرسمي بيتاخد من الكروت بس، وأي معلومة عامة بتتعلّم "غير رسمي".</div>
   <div id="asugg"><button type="button" class="chip" data-q="إيه الفرق بين إنفرتر on-grid و hybrid؟">on-grid ولا hybrid؟</button><button type="button" class="chip" data-q="إنفرتر Kaco بيطلع E36 يعني إيه وأعمل إيه؟">E36 كاكو</button><button type="button" class="chip" data-q="ليه الإنفرتر بيسخن في الصيف؟">ليه بيسخن؟</button></div>
   <div id="aichat" aria-live="polite"></div>
@@ -70,7 +70,7 @@
 <section class="card" data-tab="browse">
   <h2>📚 تصفح كل الأعطال</h2>
   <div class="row"><select id="fbrand" aria-label="الشركات"><option value="">كل الشركات</option></select><select id="fcat" aria-label="أنواع الأعطال"><option value="">كل الأنواع</option></select></div>
-  <div class="row"><select id="fsort" aria-label="ترتيب"><option value="">الترتيب: زي القاعدة</option><option value="sev">الترتيب: الأخطر أولاً (تقدير تقريبي)</option></select></div>
+  <div class="row"><select id="fsort" aria-label="ترتيب"><option value="">الترتيب: زي القاعدة</option><option value="sev">الترتيب: الأخطر أولاً</option></select></div>
   <input id="filter" enterkeyhint="search" aria-label="ابحث في القاعدة (كود أو اسم)" placeholder="ابحث في القاعدة (كود أو اسم)">
   <div class="row"><button type="button" class="btn alt" id="bcopy">🔖 لينك كل أعطال الشركة</button></div>
   <div id="lcount" class="muted"></div>

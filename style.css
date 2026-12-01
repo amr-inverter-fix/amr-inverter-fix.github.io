@@ -193,7 +193,7 @@ header h1{font-size:1.32rem;letter-spacing:-.3px}
 .wtog{display:block;margin:6px 0 0;border:0;background:transparent;color:inherit;font:inherit;font-weight:800;font-size:.78rem;cursor:pointer;padding:2px 0;text-decoration:underline;text-underline-offset:3px}
 .onb{position:relative;margin:14px 0;padding:16px 16px 14px;border-radius:22px;background:linear-gradient(135deg,var(--surface),var(--surface2));border:1px solid var(--line);box-shadow:var(--shadow)}
 .onb b{display:block;margin-bottom:10px;font-size:1.02rem}
-.onb .ox{position:absolute;inset-inline-end:10px;top:10px;border:0;background:var(--surface2);color:var(--muted);width:28px;height:28px;border-radius:50%;cursor:pointer}
+.onb .ox{position:absolute;inset-inline-end:10px;top:10px;border:0;background:var(--surface2);color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer}
 .osteps{display:flex;flex-direction:column;gap:9px}.osteps div{display:flex;gap:10px;align-items:center;font-size:.9rem}
 .osteps i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand);color:var(--brandtxt);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:.82rem}
 .res{border-radius:22px;padding:16px 16px 14px;box-shadow:0 2px 4px rgba(10,40,30,.05),0 10px 28px rgba(10,40,30,.10)}

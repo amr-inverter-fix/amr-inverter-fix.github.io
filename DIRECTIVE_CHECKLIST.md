@@ -1,5 +1,5 @@
 # Directive checklist (owner directive 2026-11-30 14:37). Status per item with evidence.
-Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.151 (generated numbers: CURRENT_STATUS.md).
+Statuses: PASS / FAIL / PARTIAL / NOT TESTED / BLOCKED. Updated each release. Release 2.152 (generated numbers: CURRENT_STATUS.md).
 
 ## Section 2: data and report conflicts
 | # | Item | Status | Evidence |

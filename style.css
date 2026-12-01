@@ -254,7 +254,6 @@ html[dir=ltr] body{text-align:left}html[dir=ltr] .warn,html[dir=ltr] .camtips,ht
 
 #rep{display:none}.repbtn{display:inline-block;margin:8px 6px 0 0;padding:9px 12px;border-radius:12px;background:#fff;color:#0b3d2e;border:1.5px solid #0f7a55;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}
 
-.offst{font-size:.82rem;color:#44564e;margin:6px 0}
 
 
 /* Arabic symptom chips inside the home search card (v56) */
@@ -468,8 +467,6 @@ html[data-theme=dark] .cacts .linkbtn{background:var(--surface2);color:var(--tex
 .none .nt{font-size:var(--fs-lg);font-weight:800;line-height:1.4}
 .none .nb{color:var(--muted);font-size:var(--fs-sm);line-height:1.7;max-width:34ch}
 .skel{border-radius:var(--r-lg);height:96px}
-#offst{color:var(--muted);opacity:1}
-html[data-theme=dark] #offst,html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}
 /* r147: tap targets for list rows and tips (measured 24px high before, ui_matrix_test.js) */
 #list summary,.camtips summary{min-height:40px;display:flex;align-items:center}
 
@@ -478,3 +475,4 @@ html[data-theme=dark] #offst,html[data-theme=dark] #foot{color:#b4c6bc;opacity:1
 #list summary,.camtips summary{gap:.4em}
 
 .grp{margin:10px 0 4px;padding:6px 10px;border-radius:8px;font-size:.9rem}.grp-ok{background:rgba(46,160,67,.12)}.grp-approx{background:rgba(214,158,46,.15)}
+html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}

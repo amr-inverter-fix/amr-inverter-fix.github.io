@@ -334,3 +334,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r180 (11:45: manual version for Hoymiles and KSTAR, release procedure in repo): manual version on 35 of 64 sources, 1633 records. db_verify 0 mismatches. Real update test r179 to r180 5/5. Not tested on a real phone.
 
 - r181 (12:20: no-notes release, emulated phone and tablet pass): removed limit, debug and status notes from the app screens, 28 px close button now 32 px, mobile_emul_test.js added to the repo. Data unchanged. Real update test r180 to r181 5/5. Emulated devices only, not tested on a real phone.
+
+- r182 (12:47: second no-notes pass): removed footer status line with cache name and file count, footer fault count line, internet note in photo tips. Data unchanged. Not tested on a real phone.

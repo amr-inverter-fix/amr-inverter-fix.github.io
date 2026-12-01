@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.148 (2026-12-01, build r178)
+db_verify.py now checks UID, model/cause/page, model_confirmed, review method, source version/date/basis and schema version, in addition to original fields. Before fix a fabricated model in a temporary DB passed unnoticed. Clean plus ten corrupted-copy regression controls now pass 11/11 and run in CI. Production DB unchanged. Method: field comparison against build inputs plus negative controls; category is the app own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
+- Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.
+
 ## Release 2.147 (2026-12-01, build r177)
 generate_reports.py --with-retrieval now measures synthetic retrieval in local Chrome and preserves previous runs. Fast check rejects stale input fingerprints. 727 queries: P@1 .945, Hit@3 1.0, MRR .972, 0 missing. Early harness misses caused by app/worker readiness preserved as historical, not app defects. Item 2.2 remains partial: no handwritten set A or photo/free-text measurement. No data change. Method: real page synthetic queries, no AI; category is the app own grouping; no device test; V meaning relayed by the parent at 19:46 after Amr answered 1.
 - Verification column now: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). This is a text match against the official page, not a device test. Not tested on a real phone.

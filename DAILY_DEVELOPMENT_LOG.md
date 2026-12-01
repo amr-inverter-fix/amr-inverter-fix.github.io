@@ -324,3 +324,5 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r175 (01:16: CI result recorded): Record CI result of the extra tests N now 3. db_verify 0 mismatches. Not tested on a real phone.
 
 - r176 (01:34: unified report entry point): Unified non-destructive report check N now 3. db_verify 0 mismatches. Not tested on a real phone.
+
+- r177 (01:58: unified retrieval measurements): Retrieval reports through unified generation N now 3. db_verify 0 mismatches. Not tested on a real phone.

@@ -2,6 +2,10 @@
 
 Newest first. A line is added only for a real change that was tested. Older session notes: INVERTER_FIX_CHANGELOG.md.
 
+## Release 2.157 (2026-12-01, build r187)
+Data documentation only, no app or UI change. Directive items 3 and 4 (parent 15:48, after Amr said to finish the task): source_meta.json now carries source-level review fields for 23 of the 64 sources: review_release, review_date (the date of that CHANGELOG release), review_section (the manual section, table or page as recorded in that release's entry, quoted verbatim) and review_scope. Nothing is per record: no per-record page, model, cause or last-verified date was added, and the other 41 sources stay empty because their CHANGELOG entries do not record a section. New review_meta.py --check (CI item 17) fails if a stored value is not found in the CHANGELOG block of its release; negative control: changing one section text to a value not in the entry makes it fail (rc 1), the real file passes.
+- Verification column unchanged: V 2690, A 3, T 32, C 0, B 0, N 3 (total 2728). V means a record-by-record comparison of code, name and fix text with the official manual; category is the app's own grouping; no device test.
+
 ## Release 2.156 (2026-12-01, build r186)
 User feedback relayed by the parent at 14:59 after trying 2.155 on his phone (dark theme, favorites tab, bubble circled): the raised bubble was too big. Change: the bubble is now 40 px (was 52 px) and sits lower (about 9 px above the bar, was 20 px); the active icon is smaller and centred in it. Same slide animation, colours, RTL and reduced-motion behaviour.
 - Method: nav_anim_test.js updated (52 checks: margin above the bar now 4 px, plus a new size check that fails against 2.155) and run on an emulated 390x844 touch phone, not on a real device. Category names are the app's own grouping.

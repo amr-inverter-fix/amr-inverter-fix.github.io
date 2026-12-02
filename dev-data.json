@@ -1,7 +1,7 @@
 {
- "version": "Release 2.161",
- "build": "2026-12-02-r191",
- "updated": "2026-12-02T09:08:41+02:00",
+ "version": "Release 2.162",
+ "build": "2026-12-02-r192",
+ "updated": "2026-12-02T09:25:56+02:00",
  "last_test_run": "r182 2026-12-01",
  "tests_run": 23,
  "tests_passed": 22,
@@ -14,6 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.162 (r192): Owner feedback (09:24, reply to the 2.161 recordings, then 09:25 clarification replying to his own 2.159 ...",
   "Release 2.161 (r191): Owner feedback from his real phone (09:02, screenshot): \"مش عايز الايقونات كبيرة كدا وشريط التابات تقيل بردو ...",
   "Release 2.160 (r190): Owner report relayed by the parent at 08:31: the Arabic/English switch \"doesn't respond\", and dark/light mode too.",
   "Release 2.159 (r189): Owner feedback on 2.158 from his phone (07:25, screenshot, dark theme, Chrome Android): the bead was too big ...",
@@ -27,15 +28,14 @@
   "Release 2.151 (r181): Owner instruction relayed by the parent at 12:03: no limit, disclaimer, test or status notes inside the app.",
   "Release 2.150 (r180): Source metadata: manual version added for two more sources from the printed PDF cover, read with pdftotext ...",
   "Release 2.149 (r179): Fixed sw_update_test.js always returning success despite failed assertions.",
-  "Release 2.148 (r178): db_verify.py now checks UID, model/cause/page, model_confirmed, review method, source version/date/basis and ...",
-  "Release 2.147 (r177): generate_reports.py --with-retrieval now measures synthetic retrieval in local Chrome and preserves previous runs."
+  "Release 2.148 (r178): db_verify.py now checks UID, model/cause/page, model_confirmed, review method, source version/date/basis and ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.161 (r191)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.162 (r192)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.162",
+   "date": "2026-12-02",
+   "build": "r192",
+   "note": "Owner feedback (09:24, reply to the 2.161 recordings, then 09:25 clarification replying to his own 2.159 screenshot): \"رجعة زي مكان الأول بس خلي لون الشريط الأف"
+  },
   {
    "v": "Release 2.161",
    "date": "2026-12-02",
@@ -108,12 +114,6 @@
    "date": "2026-12-01",
    "build": "r181",
    "note": "Owner instruction relayed by the parent at 12:03: no limit, disclaimer, test or status notes inside the app. Removed from the app screens: the debug trace line "
-  },
-  {
-   "v": "Release 2.150",
-   "date": "2026-12-01",
-   "build": "r180",
-   "note": "Source metadata: manual version added for two more sources from the printed PDF cover, read with pdftotext from the official URL in the sources table on 2026-12"
   }
  ],
  "verification": {
@@ -124,7 +124,7 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.161 (r191)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.162 (r192)",
   "total": 2728
  },
  "test_rounds_logged": 201

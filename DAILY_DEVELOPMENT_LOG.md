@@ -392,3 +392,11 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - HTML e-Manual: no printed pages exist, so source_page is left empty for this source (honest gap, no invented numbers). cause left empty: the tables have no separate cause column.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
 - Progress: 7 of 64 sources complete (832 records with model evidence; 633 of those also have manual page numbers from PDF sources).
+
+## 2026-12-02 - Phase 2b brand 8: ABB / FIMER UNO-DM-TL-PLUS (abb, 80 records)
+
+- fault_meta.json: model "UNO-DM-1.2/2.0/3.0/3.3/4.0/4.6/5.0-TL-PLUS" + source_page for all 80 records, from the official UNO-DM-1.2/2.0/3.0/3.3/4.0/4.6/5.0-TL-PLUS string inverters Product manual EN-Rev F (M000036FG, footer "EFFECTIVE 21/05/2019", fimer.com), chapter 8 Maintenance, table "Alarm Messages of the Inverter" (Code on display / Error message / Signal | Name of Alarm and Cause | Solution), printed pp. 173-181. Printed page = PDF page (offset 0; footers verified on every table page and the TOC).
+- All 80 db codes verified present in this table only: 50 E-codes, 25 W-codes, 5 no-code messages (R-Iso Low / Ground Fault, SET COUNTRY / NO NATION, Missing Grid, Memory fail, Waiting Sun). Codes E029-E034 also appear in a display-menu example elsewhere in the manual - ignored, mapped from the alarm table only. The manual prints some codes in this table without the leading dash (e.g. " E046"). Names and solutions compared record by record (spot-checks: E023 "0.5% of normal operating current", E025 "1Mohm / not visualised on display", W002, W004, W005, W058, E013, E014, E017, E036, E007, W026 all match).
+- cause left empty: the cause text is inside the combined "Name of Alarm and Cause" column, not a separate column. No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 8 of 64 sources complete (912 records with model evidence; 713 of those also have manual page numbers).

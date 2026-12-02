@@ -3806,5 +3806,161 @@
         "page": "40"
       }
     }
+  },
+  "kstar": {
+    "model": "E4KT/E5KT/E6KT energy storage system",
+    "evidence": "KSTAR E4KT/E5KT/E6KT Energy Storage System Installation, Operation & Maintenance Manual 202409 Ver:2.0 (version printed on the title page), official kstarnewenergy.com PDF, sections 7.3.1 Error Codes of the System (printed pp. 124-127) and 7.3.2 Alarm Codes of the System (printed pp. 127-129); printed page = PDF page - 6, footers verified on every table page (PDF 129-136 = printed 123-130) plus both TOC entries. Verified record by record: all 50 db codes (27 F + 23 W) present; Description compared per record (db renders the manual's 'Title: detail.' as 'Title (detail)'; one full-width colon on W32); Possible Solutions compared per record, numbered items and trailing unnumbered line matching the db steps, including shared merged cells (F04/F05, F09/F19, F12/F13, W00-W03, W06/W07). Documented manual quirks kept out of the db: F21 prints its solution line twice; W11 prints item numbers without a space ('1.Check'); F03's solution ends with a semicolon. The manual lists 9 further BMS alarm codes not in this db source (W14-W18, W21, W22 in the 'BMS alarms' group, W23/W24 in the 'BMS protection warning' group - both refer to separate BMS warning sections); db stays a subset, nothing deleted. No separate cause column; cause stays empty.",
+    "records": {
+      "F00": {
+        "page": "124"
+      },
+      "F01": {
+        "page": "124"
+      },
+      "F02": {
+        "page": "124"
+      },
+      "F03": {
+        "page": "124"
+      },
+      "F04": {
+        "page": "124"
+      },
+      "F05": {
+        "page": "124"
+      },
+      "F06": {
+        "page": "124"
+      },
+      "F07": {
+        "page": "125"
+      },
+      "F08": {
+        "page": "125"
+      },
+      "F09": {
+        "page": "125"
+      },
+      "F19": {
+        "page": "125"
+      },
+      "F10": {
+        "page": "125"
+      },
+      "F11": {
+        "page": "125"
+      },
+      "F12": {
+        "page": "125"
+      },
+      "F13": {
+        "page": "125"
+      },
+      "F15": {
+        "page": "126"
+      },
+      "F16": {
+        "page": "126"
+      },
+      "F17": {
+        "page": "126"
+      },
+      "F18": {
+        "page": "126"
+      },
+      "F20": {
+        "page": "126"
+      },
+      "F21": {
+        "page": "126"
+      },
+      "F22": {
+        "page": "126"
+      },
+      "F23": {
+        "page": "126"
+      },
+      "F24": {
+        "page": "127"
+      },
+      "F25": {
+        "page": "127"
+      },
+      "F26": {
+        "page": "127"
+      },
+      "F32": {
+        "page": "127"
+      },
+      "W00": {
+        "page": "127"
+      },
+      "W01": {
+        "page": "127"
+      },
+      "W02": {
+        "page": "127"
+      },
+      "W03": {
+        "page": "127"
+      },
+      "W04": {
+        "page": "127"
+      },
+      "W05": {
+        "page": "128"
+      },
+      "W06": {
+        "page": "128"
+      },
+      "W07": {
+        "page": "128"
+      },
+      "W08": {
+        "page": "128"
+      },
+      "W09": {
+        "page": "128"
+      },
+      "W10": {
+        "page": "128"
+      },
+      "W11": {
+        "page": "128"
+      },
+      "W12": {
+        "page": "128"
+      },
+      "W13": {
+        "page": "128"
+      },
+      "W19": {
+        "page": "129"
+      },
+      "W20": {
+        "page": "129"
+      },
+      "W25": {
+        "page": "129"
+      },
+      "W26": {
+        "page": "129"
+      },
+      "W27": {
+        "page": "129"
+      },
+      "W29": {
+        "page": "129"
+      },
+      "W30": {
+        "page": "129"
+      },
+      "W31": {
+        "page": "129"
+      },
+      "W32": {
+        "page": "129"
+      }
+    }
   }
 }

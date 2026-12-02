@@ -614,3 +614,184 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Verified: all 45 db codes present (manual also skips 1023); names match after de-hyphenation except 2 documented editorial differences (2002, 2007). Step texts rewritten to the manual's own SUGGESTION wording (see rewrite section above). The document prints no page numbers; page citations use PDF page order (cover = page 1), stated in the evidence.
 - Honest notes: manual lists 7 further in-scope codes not in this db source (3004-3007, 3009, 3010, 4003) plus a 12-code 5xxx EV charging-pile section for a different product - db stays a subset, nothing deleted. Manual quirks kept verbatim and documented: 'troulessshooting' typo and 'port>' in 1018's suggestion. No per-record cause column; cause stays empty. Page-citation coverage now 1223/2728 records.
 - Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle.
+
+## 2026-12-02 - Delta fix-text rewrite: 43 records from the official RPI-M15A/M20A manual (parent-approved)
+
+- Source: Delta RPI-M15A/M20A Operation and Installation Manual (official mydeltasolar.deltaww.com UM_RPI_M15A-M20A.pdf), section 7 Error message and Trouble Shooting, Tables 7-1 Error / 7-2 Warning / 7-3 Fault (printed pp. 40-45, printed page = PDF page, footers verified on all six pages). New fix text is the manual's own Action wording verbatim per record (117 new steps across 43 records; automated check: every step and cause item appears verbatim in the record's manual block - 234/234 after verifying two y-binning artifacts against exact word positions; negative controls: fabricated text flagged, old texts score 3/165). The cause field now carries the manual's own Possible-cause text per record.
+- Reason per record: all 43 records carried paraphrased steps merging cause into action (~3/165 verbatim) plus an invented line 'Added note (not from the manual): if it persists, contact Delta service.' on every record (dropped); '(technician only)' qualifiers had no manual basis. Names unchanged (4 records keep their ' (warning)' suffix marking Table 7-2 membership).
+- Manual quirks kept verbatim and documented in fault_meta: 'One ore more fans' (HW FAN), 'struck by lighting' (SPD Fail), 'must accords to manual' (HW Con. Fail), 'Replay CSC1 with new one' (HW CT A Fail), 'curcuit' (DC Current High), 'N/A' action items (HW Bus OVR, AC Current High).
+- Backup of data2.js before the rewrite: /tmp/data2.js.bak-20261202-delta. Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- AC Freq High: Check the utility frequency at the inverter terminal (actual frequency above the OFR setting).
+- AC Freq High: Check the country setting.
+- AC Freq High: Check the detection circuit inside the inverter (technician only).
+- AC Freq High: Added note (not from the manual): if it persists, contact Delta service.
+- AC Freq Low: Check the utility frequency at the inverter terminal (actual frequency below the UFR setting).
+- AC Freq Low: Check the country and grid setting.
+- AC Freq Low: Check the detection circuit inside the inverter (technician only).
+- AC Freq Low: Added note (not from the manual): if it persists, contact Delta service.
+- Grid Quality: Cause per manual: non-linear load in the grid close to the inverter.
+- Grid Quality: Connect the inverter far away from the non-linear load if necessary.
+- Grid Quality: Added note (not from the manual): if it persists, contact Delta service.
+- HW Con. Fail: Possible cause: wrong connection in the AC plug. Check the AC connection; it must follow the manual.
+- HW Con. Fail: Check the detection circuit inside the inverter (technician only).
+- HW Con. Fail: Added note (not from the manual): if it persists, contact Delta service.
+- No Grid: Possible causes: AC breaker is OFF, or the AC plug is disconnected.
+- No Grid: Switch on the AC breaker.
+- No Grid: Check the AC plug connection and make sure it connects to the inverter.
+- No Grid: Added note (not from the manual): if it persists, contact Delta service.
+- AC Volt Low: Check the utility voltage at the inverter terminal (below the UVR setting).
+- AC Volt Low: Check the country and grid setting.
+- AC Volt Low: Check the connection in the AC plug (wrong connection is a possible cause).
+- AC Volt Low: Check the detection circuit inside the inverter (technician only).
+- AC Volt Low: Added note (not from the manual): if it persists, contact Delta service.
+- AC Volt High: Check the utility voltage at the inverter terminal (above the OVR setting, or above the slow OVR setting during operation).
+- AC Volt High: Check the country and grid setting.
+- AC Volt High: Check the detection circuit inside the inverter (technician only).
+- AC Volt High: Added note (not from the manual): if it persists, contact Delta service.
+- Solar1 High: Cause per manual: Solar1 voltage is over 1000 Vdc.
+- Solar1 High: Modify the solar array setting so the Voc is less than 1000 Vdc.
+- Solar1 High: Check the detection circuit inside the inverter (technician only).
+- Solar1 High: Added note (not from the manual): if it persists, contact Delta service.
+- Solar2 High: Cause per manual: Solar2 voltage is over 1000 Vdc.
+- Solar2 High: Modify the solar array setting so the Voc is less than 1000 Vdc.
+- Solar2 High: Check the detection circuit inside the inverter (technician only).
+- Solar2 High: Added note (not from the manual): if it persists, contact Delta service.
+- Insulation: Check the insulation of the solar inputs (PV array insulation fault).
+- Insulation: Large PV array capacitance between plus/minus and ground is a possible cause: check the capacitance and dry the PV panels if necessary.
+- Insulation: Check the detection circuit inside the inverter (technician only).
+- Insulation: Added note (not from the manual): if it persists, contact Delta service.
+- Solar1 Low (warning): Check the Solar1 voltage connection to the inverter terminal.
+- Solar1 Low (warning): If the Solar1 voltage is close to 0, some devices inside the inverter may be damaged: check the switching devices in boost1 (technician only).
+- Solar1 Low (warning): Check the detection circuit inside the inverter (technician only).
+- Solar1 Low (warning): Added note (not from the manual): if it persists, contact Delta service.
+- Solar2 Low (warning): Check the Solar2 voltage connection to the inverter terminal.
+- Solar2 Low (warning): If the Solar2 voltage is close to 0, some devices inside the inverter may be damaged: check the switching devices in boost2 (technician only).
+- Solar2 Low (warning): Check the detection circuit inside the inverter (technician only).
+- Solar2 Low (warning): Added note (not from the manual): if it persists, contact Delta service.
+- HW FAN (warning): Possible causes: one or more fans are locked, defective or disconnected.
+- HW FAN (warning): Remove any object stuck in the fan(s).
+- HW FAN (warning): Replace the defective fan(s).
+- HW FAN (warning): Check the connections of all fans.
+- HW FAN (warning): Check the detection circuit inside the inverter (technician only).
+- HW FAN (warning): Added note (not from the manual): if it persists, contact Delta service.
+- SPD Fail (warning): Possible causes: inverter was struck by lightning, or one or more SPD are defective or disconnected.
+- SPD Fail (warning): Check the inverter status.
+- SPD Fail (warning): Replace the defective SPD.
+- SPD Fail (warning): Check the connections of the SPDs.
+- SPD Fail (warning): Check the detection circuit inside the inverter (technician only).
+- SPD Fail (warning): Added note (not from the manual): if it persists, contact Delta service.
+- HW DC Injection: Cause per manual: abnormal utility waveform.
+- HW DC Injection: Check the utility waveform; connect the inverter far away from a non-linear load if necessary.
+- HW DC Injection: Check the detection circuit inside the inverter (technician only).
+- HW DC Injection: Added note (not from the manual): if it persists, contact Delta service.
+- Temperature High: Cause per manual: ambient is over 60 C (abnormal installation).
+- Temperature High: Check the installation ambient and environment.
+- Temperature High: Check the detection circuit inside the inverter (technician only).
+- Temperature High: Added note (not from the manual): if it persists, contact Delta service.
+- Temperature Low: Cause per manual: ambient temperature below -30 C.
+- Temperature Low: Check the installation ambient and environment.
+- Temperature Low: Check the detection circuit inside the inverter (RTM1, RTB1, RTG1 and RTH1) (technician only).
+- Temperature Low: Added note (not from the manual): if it persists, contact Delta service.
+- HW NTC1 Fail: Ambient temperature above 90 C or below -30 C, or detection circuit malfunction.
+- HW NTC1 Fail: Check the installation ambient and environment.
+- HW NTC1 Fail: Check the detection circuit inside the inverter (RTM1) (technician only).
+- HW NTC1 Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW NTC2 Fail: Ambient temperature above 90 C or below -30 C, or detection circuit malfunction.
+- HW NTC2 Fail: Check the installation ambient and environment.
+- HW NTC2 Fail: Check the detection circuit inside the inverter (RTB1) (technician only).
+- HW NTC2 Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW NTC3 Fail: Ambient temperature above 90 C or below -30 C, or detection circuit malfunction.
+- HW NTC3 Fail: Check the installation ambient and environment.
+- HW NTC3 Fail: Check the detection circuit inside the inverter (RTG1) (technician only).
+- HW NTC3 Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW NTC4 Fail: Ambient temperature above 90 C or below -30 C, or detection circuit malfunction.
+- HW NTC4 Fail: Check the installation ambient and environment.
+- HW NTC4 Fail: Check the detection circuit inside the inverter (RTH1) (technician only).
+- HW NTC4 Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW DSP ADC1: Possible cause: insufficient input power. Check the input voltage; it must be above 150 Vdc.
+- HW DSP ADC1: Possible auxiliary power circuit malfunction (technician only).
+- HW DSP ADC1: Check the detection circuit inside the inverter (technician only).
+- HW DSP ADC1: Added note (not from the manual): if it persists, contact Delta service.
+- HW DSP ADC2: Possible cause: insufficient input power. Check the input voltage; it must be above 150 Vdc.
+- HW DSP ADC2: Possible auxiliary power circuit malfunction (technician only).
+- HW DSP ADC2: Check the detection circuit inside the inverter (technician only).
+- HW DSP ADC2: Added note (not from the manual): if it persists, contact Delta service.
+- HW DSP ADC3: Possible cause: insufficient input power. Check the input voltage; it must be above 150 Vdc.
+- HW DSP ADC3: Possible auxiliary power circuit malfunction (technician only).
+- HW DSP ADC3: Check the detection circuit inside the inverter (technician only).
+- HW DSP ADC3: Added note (not from the manual): if it persists, contact Delta service.
+- HW Red ADC1: Possible cause: insufficient input power. Check the input voltage; it must be above 150 Vdc.
+- HW Red ADC1: Possible auxiliary power circuit malfunction (technician only).
+- HW Red ADC1: Check the detection circuit inside the inverter (technician only).
+- HW Red ADC1: Added note (not from the manual): if it persists, contact Delta service.
+- HW Red ADC2: Possible cause: insufficient input power. Check the input voltage; it must be above 150 Vdc.
+- HW Red ADC2: Possible auxiliary power circuit malfunction (technician only).
+- HW Red ADC2: Check the detection circuit inside the inverter (technician only).
+- HW Red ADC2: Added note (not from the manual): if it persists, contact Delta service.
+- HW Efficiency: Possible causes: incorrect calibration or defective current feedback circuit.
+- HW Efficiency: Check the accuracy of current and power, and the current feedback circuit (technician only).
+- HW Efficiency: Added note (not from the manual): if it persists, contact Delta service.
+- HW COMM1: Possible causes: DSP is idling, communication connection disconnected, or communication circuit malfunction.
+- HW COMM1: Check reset and crystal in the DSP; check the connection between DSP and COMM; check the communication circuit (technician only).
+- HW COMM1: Added note (not from the manual): if it persists, contact Delta service.
+- HW COMM2: Possible causes: Red. CPU is idling, or communication connection disconnected.
+- HW COMM2: Check reset and crystal in the Red. CPU and the connection between Red. CPU and DSP (technician only).
+- HW COMM2: Added note (not from the manual): if it persists, contact Delta service.
+- Ground Current: Check the insulation of the solar inputs (PV array insulation fault).
+- Ground Current: Check the capacitance plus-to-ground and minus-to-ground; it must be below 2.5 uF. Install an external transformer if necessary.
+- Ground Current: Check the boost driver and boost choke (technician only).
+- Ground Current: Check the detection circuit inside the inverter (technician only).
+- Ground Current: Added note (not from the manual): if it persists, contact Delta service.
+- HW Connect Fail: Possible causes: power line disconnected inside the inverter, or defective current feedback circuit.
+- HW Connect Fail: Check the power lines and the current feedback circuit inside the inverter (technician only).
+- HW Connect Fail: Added note (not from the manual): if it persists, contact Delta service.
+- RCMU Fail: Possible causes: RCMU is disconnected or detection circuit malfunction.
+- RCMU Fail: Check the RCMU connection inside the inverter (technician only).
+- RCMU Fail: Added note (not from the manual): if it persists, contact Delta service.
+- Relay Test Short: Possible cause: one or more relays are sticking.
+- Relay Test Short: Replace the defective relay(s) and check the driver circuit (technician only).
+- Relay Test Short: Added note (not from the manual): if it persists, contact Delta service.
+- Relay Test Open: Possible causes: abnormal relay(s), relay driver malfunction, or incorrect Vgrid/Vout detection accuracy.
+- Relay Test Open: Replace the defective relay(s), check the driver circuit and the Vgrid and Vout detection accuracy (technician only).
+- Relay Test Open: Added note (not from the manual): if it persists, contact Delta service.
+- Bus Unbalance: Possible causes: inputs are not totally independent or parallel, PV array short to ground, or boost driver defective.
+- Bus Unbalance: Check the input connections and the PV array insulation.
+- Bus Unbalance: Check the boost driver circuit (technician only).
+- Bus Unbalance: Check the detection circuit inside the inverter (technician only).
+- Bus Unbalance: Added note (not from the manual): if it persists, contact Delta service.
+- HW Bus OVR: Possible causes: defective boost driver, Voc of the PV array over 1000 Vdc, or a surge during operation.
+- HW Bus OVR: Modify the solar array setting so the Voc is less than 1000 Vdc.
+- HW Bus OVR: Check the boost driver circuit (technician only).
+- HW Bus OVR: Check the detection circuit inside the inverter (technician only).
+- HW Bus OVR: Added note (not from the manual): if it persists, contact Delta service.
+- AC Current High: Possible causes: surge during operation, defective inverter-stage driver or switching device.
+- AC Current High: Check the driver circuit and all switching devices in the inverter stage (technician only).
+- AC Current High: Added note (not from the manual): if it persists, contact Delta service.
+- HW CT A Fail: Possible causes: test current loop is broken or CSC1 is defective.
+- HW CT A Fail: Check the connection of WC3 to CNC16; replace CSC1 (technician only).
+- HW CT A Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW CT B Fail: Possible causes: test current loop is broken or CSC2 is defective.
+- HW CT B Fail: Check the connection of WC3 to CNC16; replace CSC2 (technician only).
+- HW CT B Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW CT C Fail: Possible causes: test current loop is broken or CSC3 is defective.
+- HW CT C Fail: Check the connection of WC3 to CNC16; replace CSC3 (technician only).
+- HW CT C Fail: Added note (not from the manual): if it persists, contact Delta service.
+- HW AC OCR: Possible causes: large grid harmonics, or defective switching device.
+- HW AC OCR: Check the utility waveform; connect the inverter far from a non-linear load if necessary.
+- HW AC OCR: Check all switching devices in the inverter stage (technician only).
+- HW AC OCR: Added note (not from the manual): if it persists, contact Delta service.
+- HW ZC Fail: Cause per manual: malfunction of the detection circuit for the synchronous signal.
+- HW ZC Fail: Check that circuit inside the inverter (technician only).
+- HW ZC Fail: Added note (not from the manual): if it persists, contact Delta service.
+- DC Current High: Possible causes: defective switching device in boost, defective boost driver, or input current detection circuit malfunction.
+- DC Current High: Check all switching devices in boost, the boost driver and the input current detection circuit (technician only).
+- DC Current High: Added note (not from the manual): if it persists, contact Delta service.
+
+## 2026-12-02 - Phase 2b brand 21/64: Delta RPI-M15A/M20A (delta, 43 records)
+
+- Source: official mydeltasolar.deltaww.com PDF (above). Parsed via word-position columns (two page layouts, cuts 78/217 and 89/210); records wrap across lines and pages, boundaries verified against the raw layout dump.
+- Verified: all 43 db records present in the same order across Tables 7-1/7-2/7-3; names match the Message column (4 warning-suffix records documented). Step texts rewritten to the manual's own Action wording (see rewrite section above); cause field filled from the Possible-cause column for all 43. Code sets identical: nothing extra, nothing deleted.
+- Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1266/2728 records; cause coverage 0 -> 43.

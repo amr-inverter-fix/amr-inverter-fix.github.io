@@ -377,3 +377,11 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - HTML manual: no printed pages exist, so source_page is left empty for this source (honest gap, no invented numbers). cause left empty: the cause text is inside the same table cell as the message and corrective measures, not a separate column.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
 - Progress: 6 of 64 sources complete (743 records with model evidence; 633 of those also have manual page numbers from PDF sources).
+
+## 2026-12-02 - Release 2.164: result-card actions layout fix (owner-reported bug)
+
+- Owner screenshot (13:19) from live: action buttons as vertical letter-stacked columns, full-height green WhatsApp bar, overlapping text.
+- Cause: "design system v2" rules at the end of style.css (.cacts{flex-wrap:nowrap}, flex basis 110px) override the r15 mobile fix (wrap, 140px) by source order. Opening the ... menu stretches both buttons to the menu height and squeezes them under one word per line.
+- Fix: 3 corrective rules appended to style.css restoring the approved r15 layout. No HTML/text/colour change.
+- Reproduced broken on live in emulated 360x740 touch Chrome (cacts 299x346, buttons 67x346); after fix: buttons 146x44, menu own row, menu buttons 147x44. Negative control: removing the fix rules reproduces the broken numbers. Before/after phone screenshots dark+light attached to the parent report.
+- Build bumped r194 (sw inv-v254). Phase 2b brand 6 (smasi) shipped in the same release.

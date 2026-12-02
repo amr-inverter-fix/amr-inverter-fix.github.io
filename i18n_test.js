@@ -4,6 +4,7 @@
 // the high-voltage warning never translated (a leading emoji broke the prefix match), and the tab bead stayed at
 // its pre-switch physical position after the direction flip. Usage: node i18n_test.js [URL]
 // Negative control: on 2.159 the warn/tile/chips/onboarding/bead/qtag checks fail; on 2.160 all 10 checks pass.
+const {spawn}=require('child_process');
 const url=process.argv[2];
 const port=9402;
 const ch=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--no-first-run','--remote-debugging-port='+port,'--user-data-dir=/tmp/cdpi18n_'+Date.now(),'about:blank'],{stdio:'ignore'});

@@ -1573,3 +1573,87 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Warning - CT not connected: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
 - Warning - CT wrong direction: Warning: CT wrong direction (beeps once every second).
 - Warning - CT wrong direction: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+
+## 2026-12-03 - Phase 2b brand 30/64: SAJ Sununo Plus 1-6K (saj, 37 records) - all 37 rewritten verbatim + pages/causes (Phase 2b standing rewrite standard)
+
+- Source: SAJ Solar Inverter Sununo Plus Series user manual V6.02 (official saj-electric.com PDF, 55 pages). Chapter 7: Table 7.1 Error Code (37 codes with Explanation column, printed pp. 42-43) and Table 7.2 Troubleshooting (17 remedy rows, printed pp. 43-44). Extraction: Table 7.2 via pdftotext -bbox word geometry with ruling-line row bands (the row names are vertically centered, and the two pages have mirrored margins - measured per page), Table 7.1 from the layout text with absolute column cuts; codes 49/81 have explanations split across their row by vertical centering (both fragments verified in the text layer). Every step checked with a whitespace-insensitive containment test against the remedy-column text (0 failures) and both tables verified against the rendered pages.
+- All 37 old step lists were paraphrases of Table 7.2 (e.g. "If it occurs frequently, contact your distributor or SAJ." for the manual's "If this error occurs frequently, please contact your distributor or phone SAJ."), so all 37 records were rewritten: steps are now the manual's Troubleshooting cell verbatim, one step per bulleted line where the manual uses bullets. Manual quirks kept verbatim: "SAJ designer can help you.If" (missing space, Bus Voltage High row), "Frequency LowMaster" (Table 7.1), "DRM0Error M".
+- Table 7.2 row mapping (one row per fault family, matched by Fault Information): Relay Error=1; Storer Error=2; Temperature High Error=3,4 (the row text covers high and low); GFCI Device Error=6; DCI Device Error=7; Current Sensor Error=8; AC Voltage Error=9,10,15,61,62; Frequency Error=18,19,67,68; No Grid Error=24,73; GFCI Error=27; DCI Error=28; ISO Error=31; Current High=35,41; Bus Voltage High=33,38; PV Current High=39,40; PV Voltage Fault=76,77; Lost Communication=5,49,50,81 (the manual's only communication row). Codes 51, 54, 57 (consistency errors) and 86 (DRM0) have no Table 7.2 row, so they carry the approved no-procedure line.
+- Page citation on all 37 (mapped codes cite their Table 7.2 page, 43 or 44; unmapped codes cite Table 7.1 page 43). Cause filled for all 37 from Table 7.1's Explanation column verbatim. Record names left unchanged (they carry db-authored parenthetical glosses; name changes need a decision). Backup of data15.js before the rewrite: /tmp/data15.js.bak-saj-20261203-013312 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- Relay Error: If it occurs frequently, contact your distributor or SAJ.
+- Eeprom Error: If it occurs frequently, contact your distributor or SAJ.
+- Temp. High Err: Check whether the radiator is blocked and whether the inverter is in a too high or too low temperature.
+- Temp. High Err: If these are normal, contact your distributor or SAJ.
+- Temp. Low Err: Check whether the radiator is blocked and whether the inverter is in a too high or too low temperature.
+- Temp. Low Err: If these are normal, contact your distributor or SAJ.
+- Lost Com. M<->S: Check the communication cable connection between the control board and the display board.
+- Lost Com. M<->S: If it is normal, contact your distributor or SAJ.
+- GFCI Dev Err: If it occurs frequently, contact your distributor or SAJ.
+- DCI Dev Err: If it occurs frequently, contact your distributor or SAJ.
+- Cur Sensor Err: If it occurs frequently, contact your distributor or SAJ.
+- Grid Volt High: Check the connection between the inverter and the grid.
+- Grid Volt High: Check the on-grid standard settings of the inverter.
+- Grid Volt High: If the grid voltage is above the locally regulated value, ask the local grid operator whether they can adjust the voltage at the feed point or change the regulated value.
+- Grid Volt High: If the grid voltage is within the allowed range and the LCD still shows the error, contact your distributor or SAJ.
+- Grid Volt Low: Check the connection between the inverter and the grid.
+- Grid Volt Low: Check the on-grid standard settings of the inverter.
+- Grid Volt Low: If the grid voltage is above the locally regulated value, ask the local grid operator whether they can adjust the voltage at the feed point or change the regulated value.
+- Grid Volt Low: If the grid voltage is within the allowed range and the LCD still shows the error, contact your distributor or SAJ.
+- Volt 10m High: Check the connection between the inverter and the grid.
+- Volt 10m High: Check the on-grid standard settings of the inverter.
+- Volt 10m High: If the grid voltage is above the locally regulated value, ask the local grid operator whether they can adjust the voltage at the feed point or change the regulated value.
+- Volt 10m High: If the grid voltage is within the allowed range and the LCD still shows the error, contact your distributor or SAJ.
+- Freq High M: Check the country setting and the frequency of the local grid.
+- Freq High M: If both are normal, contact your distributor or SAJ.
+- Freq Low M: Check the country setting and the frequency of the local grid.
+- Freq Low M: If both are normal, contact your distributor or SAJ.
+- No Grid Err M: Check the connection between the AC side of the inverter and the grid.
+- No Grid Err M: If it is normal, contact your distributor or SAJ.
+- GFCI Error M: Check the insulation resistance of the positive and negative side of the solar panels.
+- GFCI Error M: Check whether the inverter is in a wet environment.
+- GFCI Error M: Check the grounding of the inverter.
+- GFCI Error M: If all are normal, contact your distributor or SAJ.
+- DCI Error M: If this error is always there, contact your distributor or SAJ.
+- ISO Error M: Check the insulation resistance of the positive and negative side of the solar panels.
+- ISO Error M: Check whether the inverter is in a wet environment.
+- ISO Error M: Check whether the grounding of the inverter is loose.
+- ISO Error M: If all are normal, contact your distributor or SAJ.
+- Bus Volt High M: Check the settings of the solar panels (the SAJ designer tool can help).
+- Bus Volt High M: If they are normal, contact your distributor or SAJ.
+- Current High M: Check the connection between the inverter and the grid and test whether the grid voltage is stable.
+- Current High M: If these are normal, contact your distributor or SAJ.
+- HW Bus Volt High M: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+- HW PV1 Curr High M: If this error is always there, contact your distributor or SAJ.
+- HW PV2 Curr High M: If this error is always there, contact your distributor or SAJ.
+- HW Curr High M: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+- Lost Com B<->C M: Check the communication cable connection between the control board and the display board.
+- Lost Com B<->C M: If it is normal, contact your distributor or SAJ.
+- Lost Com. M<->S S: Check the communication cable connection between the control board and the display board.
+- Lost Com. M<->S S: If it is normal, contact your distributor or SAJ.
+- Volt Consis Err S: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+- Freq Consis Err S: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+- GFCI Consis Err S: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+- Voltage High S: Check the connection between the inverter and the grid.
+- Voltage High S: Check the on-grid standard settings of the inverter.
+- Voltage High S: If the grid voltage is above the locally regulated value, ask the local grid operator whether they can adjust the voltage at the feed point or change the regulated value.
+- Voltage High S: If the grid voltage is within the allowed range and the LCD still shows the error, contact your distributor or SAJ.
+- Voltage Low S: Check the connection between the inverter and the grid.
+- Voltage Low S: Check the on-grid standard settings of the inverter.
+- Voltage Low S: If the grid voltage is above the locally regulated value, ask the local grid operator whether they can adjust the voltage at the feed point or change the regulated value.
+- Voltage Low S: If the grid voltage is within the allowed range and the LCD still shows the error, contact your distributor or SAJ.
+- Freq High S: Check the country setting and the frequency of the local grid.
+- Freq High S: If both are normal, contact your distributor or SAJ.
+- Freq Low S: Check the country setting and the frequency of the local grid.
+- Freq Low S: If both are normal, contact your distributor or SAJ.
+- No Grid Err S: Check the connection between the AC side of the inverter and the grid.
+- No Grid Err S: If it is normal, contact your distributor or SAJ.
+- PV1 Volt High M: Check the settings of the solar panels (the SAJ designer tool can help).
+- PV1 Volt High M: If they are normal, contact your distributor or SAJ.
+- PV2 Volt High M: Check the settings of the solar panels (the SAJ designer tool can help).
+- PV2 Volt High M: If they are normal, contact your distributor or SAJ.
+- Lost Com. D<->C M: Check the communication cable connection between the control board and the display board.
+- Lost Com. D<->C M: If it is normal, contact your distributor or SAJ.
+- DRM0 Error M: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.

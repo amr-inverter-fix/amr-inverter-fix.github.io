@@ -2,7 +2,13 @@ name: build-db
 on:
   push:
     branches: [dev]
-    paths: ['.github/workflows/build-db.yml']
+    paths:
+      - '.github/workflows/build-db.yml'
+      - 'db_build.py'
+      - 'data*.js'
+      - 'verif.js'
+      - 'source_meta.json'
+      - 'fault_meta.json'
   workflow_dispatch:
 permissions:
   contents: write

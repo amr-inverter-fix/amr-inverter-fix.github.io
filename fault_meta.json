@@ -4017,5 +4017,146 @@
    "10284": {},
    "10286": {}
   }
+ },
+ "sigenergy": {
+  "model": "SigenStor / SigenStor inverters",
+  "evidence": "Sigenergy Alarm List Version 04 (release date 2024-11-18), official PDF from sigenergy.com, 13 pages. Table: CODE | FAULT | ID | ID NAME | POSSIBLE CAUSE | SUGGESTION; codes carry multiple ID sub-rows under merged FAULT/CAUSE/SUGGESTION cells (parsed via drawn table rects; header repeats at page breaks; line-break hyphens de-hyphenated). The document prints no page numbers, so the page field cites the PDF page order (cover = page 1, table starts page 2). All 45 db codes verified present (1001-1027 except 1023, which the manual also skips; 2001-2008; 3001/3002/3003/3008/3011-3015; 4001/4004). REWRITE (parent-approved 2026-12-02): all 85 previous step texts were editorial paraphrases of the manual's SUGGESTION column (0/85 verbatim) with occasional added actions; the 126 new step texts are the manual's own SUGGESTION wording, verbatim per record (automated check 126/126; negative controls: a fabricated step is flagged, the old texts score 0/85). Old texts preserved in DAILY_DEVELOPMENT_LOG.md. Names unchanged: 43/45 match the FAULT column after de-hyphenation; 2 editorial (2002 db drops the leading 'The ... has'; 2007 spacing of the manual's line-break in 'under-voltage'). db is a subset, nothing deleted: the manual also lists 3004-3007, 3009, 3010, 4003 (in-scope, not in this db source) and a 12-code 5xxx EV charging-pile section (different product, out of scope). Manual quirks kept verbatim and documented: 'troulessshooting' typo in 1018's suggestion; 'port>' in the same sentence as printed. No cause column in the table per record beyond the shared POSSIBLE CAUSE cell; cause stays empty.",
+  "records": {
+   "1001": {
+    "page": "2"
+   },
+   "1002": {
+    "page": "2"
+   },
+   "1003": {
+    "page": "2"
+   },
+   "1004": {
+    "page": "2"
+   },
+   "1005": {
+    "page": "2"
+   },
+   "1006": {
+    "page": "2"
+   },
+   "1007": {
+    "page": "3"
+   },
+   "1008": {
+    "page": "3"
+   },
+   "1009": {
+    "page": "4"
+   },
+   "1010": {
+    "page": "4"
+   },
+   "1011": {
+    "page": "4"
+   },
+   "1012": {
+    "page": "4"
+   },
+   "1013": {
+    "page": "4"
+   },
+   "1014": {
+    "page": "5"
+   },
+   "1015": {
+    "page": "5"
+   },
+   "1016": {
+    "page": "5"
+   },
+   "1017": {
+    "page": "5"
+   },
+   "1018": {
+    "page": "5"
+   },
+   "1019": {
+    "page": "6"
+   },
+   "1020": {
+    "page": "6"
+   },
+   "1021": {
+    "page": "7"
+   },
+   "1022": {
+    "page": "7"
+   },
+   "1024": {
+    "page": "7"
+   },
+   "1025": {
+    "page": "7"
+   },
+   "1026": {
+    "page": "7"
+   },
+   "1027": {
+    "page": "7"
+   },
+   "2001": {
+    "page": "7"
+   },
+   "2002": {
+    "page": "7"
+   },
+   "2003": {
+    "page": "7"
+   },
+   "2004": {
+    "page": "8"
+   },
+   "2005": {
+    "page": "8"
+   },
+   "2006": {
+    "page": "8"
+   },
+   "2007": {
+    "page": "8"
+   },
+   "2008": {
+    "page": "8"
+   },
+   "3001": {
+    "page": "8"
+   },
+   "3002": {
+    "page": "8"
+   },
+   "3003": {
+    "page": "9"
+   },
+   "3008": {
+    "page": "9"
+   },
+   "3011": {
+    "page": "10"
+   },
+   "3012": {
+    "page": "10"
+   },
+   "3013": {
+    "page": "10"
+   },
+   "3014": {
+    "page": "10"
+   },
+   "3015": {
+    "page": "10"
+   },
+   "4001": {
+    "page": "10"
+   },
+   "4004": {
+    "page": "10"
+   }
+  }
  }
 }

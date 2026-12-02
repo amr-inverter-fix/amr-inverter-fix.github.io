@@ -385,3 +385,10 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Fix: 3 corrective rules appended to style.css restoring the approved r15 layout. No HTML/text/colour change.
 - Reproduced broken on live in emulated 360x740 touch Chrome (cacts 299x346, buttons 67x346); after fix: buttons 146x44, menu own row, menu buttons 147x44. Negative control: removing the fix rules reproduces the broken numbers. Before/after phone screenshots dark+light attached to the parent report.
 - Build bumped r194 (sw inv-v254). Phase 2b brand 6 (smasi) shipped in the same release.
+
+## 2026-12-02 - Phase 2b brand 7: Fronius Symo / Eco (fronius, 89 records)
+
+- fault_meta.json: model "Fronius Symo / Fronius Eco" for all 89 records, from the official Fronius Symo / Fronius Eco Operating Instructions e-Manual (manuals.fronius.com/html/4204101909/en.html, document version 044-17072025), chapter "Status diagnostics and troubleshooting", tables "Class 1/3/4/5/6/7 status codes" (Code | Description | Behaviour | Remedy) plus the Class 10-12 range 1000 - 1299. All 89 db codes verified present in the tables (ranged keys as "701 - 704", combined keys as "426, 428"). Names compared record-by-record: 89/89 match (3 manual cells have missing spaces in the HTML source only, content identical). Fix texts compared against Behaviour + Remedy: all remedy clauses covered.
+- HTML e-Manual: no printed pages exist, so source_page is left empty for this source (honest gap, no invented numbers). cause left empty: the tables have no separate cause column.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 7 of 64 sources complete (832 records with model evidence; 633 of those also have manual page numbers from PDF sources).

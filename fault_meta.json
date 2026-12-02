@@ -4516,5 +4516,175 @@
     "cause": ""
    }
   }
+ },
+ "fimerpvs": {
+  "2001": {
+   "page": "7",
+   "cause": "1–10. The PV array is not properly configured. Excessive PV modules are connected in series in the PV string, and therefore the PV string open-circuit voltage exceeds the maximum operating voltage of the device. 13. Too many PV modules are connected in series in MPPT1 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 14. Too many PV modules are connected in series in MPPT2 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 15. Too many PV modules are connected in series in MPPT3 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 16. Too many PV modules are connected in series in MPPT4 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 17. Too many PV modules are connected in series in MPPT5 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 18. Too many PV modules are connected in series in MPPT6 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 19. Too many PV modules are connected in series in MPPT7 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 20. Too many PV modules are connected in series in MPPT8 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 21. Too many PV modules are connected in series in MPPT9 PV string, and the open-circuit voltage exceeds the limit at the current altitude. 22. Too many PV modules are connected in series in MPPT10 PV string, and the open-circuit voltage exceeds the limit at the current altitude."
+  },
+  "2002": {
+   "page": "9",
+   "cause": "1–10. The PV string power cable arcs or is in poor contact."
+  },
+  "2003": {
+   "page": "9",
+   "cause": "1–28. The PV string power cables arc or are in poor contact."
+  },
+  "2004": {
+   "page": "10",
+   "cause": "1. The DC bus voltage of the device exceeds the upper threshold."
+  },
+  "2005": {
+   "page": "10",
+   "cause": "1. The DC bus of the device is connected in reverse polarity."
+  },
+  "2006": {
+   "page": "11",
+   "cause": "1. The DC bus of the device is short-circuited or connected in reverse polarity."
+  },
+  "2007": {
+   "page": "11",
+   "cause": "1. The DC buses of the device are connected in series."
+  },
+  "2008": {
+   "page": "12",
+   "cause": "1. The DC bus of the device is not securely connected."
+  },
+  "2009": {
+   "page": "12",
+   "cause": "1. 1. A short circuit has occurred between the PV array and the ground. 2. The ambient air of the PV array is damp and the insulation between the PV array and the ground is poor."
+  },
+  "2010": {
+   "page": "13",
+   "cause": "1. 1. DC switch 1 is OFF. 2. PV strings 1 to 9 are not connected. 2. The DC switch has tripped unexpectedly. 4. 1. DC switch 1 is OFF. 2. PV strings 1 to 9 are not connected."
+  },
+  "2011": {
+   "page": "14",
+   "cause": "1–36. 1. A PV string is connected in reverse polarity. 2. PV+ is short-circuited to PV–."
+  },
+  "2012": {
+   "page": "14",
+   "cause": "1–36. 1. Only a few PV modules are connected in series in the PV string. Therefore, the terminal voltage is lower than that of other PV strings. 2. Reverse polarity occurs in the string."
+  },
+  "2013": {
+   "page": "15",
+   "cause": "1–36. 1. The PV string has been shaded for a long time. 2. The PV string deteriorates abnormally."
+  },
+  "2014": {
+   "page": "15",
+   "cause": "1. The string-to-ground voltage is abnormal, which may cause power degradation risks."
+  },
+  "2015": {
+   "page": "16",
+   "cause": "1–36. 1. A single string is lost. 2. Both 2-in-1 PV strings are lost. 3. Either of the 2-in-1 PV strings is lost."
+  },
+  "2021": {
+   "page": "16",
+   "cause": "1,2. AFCI check failed."
+  },
+  "2031": {
+   "page": "17",
+   "cause": "1. The phase wire is short-circuited to PE or its impedance to PE is low."
+  },
+  "2032": {
+   "page": "17",
+   "cause": "1. 1. The power grid experiences an outage. 2. The AC circuit is disconnected or the AC circuit breaker is off."
+  },
+  "2033": {
+   "page": "18",
+   "cause": "1. The grid voltage is below the lower threshold or the low voltage duration has lasted for more than the value specified by LVRT."
+  },
+  "2034": {
+   "page": "18",
+   "cause": "1. The power grid line voltage exceeds the upper threshold."
+  },
+  "2035": {
+   "page": "19",
+   "cause": "1. The three phases of the power grid differ greatly in voltage."
+  },
+  "2036": {
+   "page": "19",
+   "cause": "1. Power grid exception: The power grid frequency is higher than the frequency required in the local standard."
+  },
+  "2037": {
+   "page": "20",
+   "cause": "1. Power grid exception: The power grid frequency is lower than the frequency required in the local standard."
+  },
+  "2038": {
+   "page": "20",
+   "cause": "1. Power grid exception: The actual grid frequency change rate does not comply with the local power grid standard."
+  },
+  "2039": {
+   "page": "21",
+   "cause": "1. The grid experiences a dramatic voltage drop or is short-circuited. As a result, the transient AC current of the device exceeds the upper threshold and triggers protection."
+  },
+  "2040": {
+   "page": "21",
+   "cause": "1. The DC component in the AC current exceeds the upper threshold."
+  },
+  "2041": {
+   "page": "22",
+   "cause": "1. The phase sequence on the AC side is reversed."
+  },
+  "2042": {
+   "page": "22",
+   "cause": "1. The L/N phase sequence on the AC side is reversed."
+  },
+  "2051": {
+   "page": "23",
+   "cause": "1. The input-to-ground insulation resistance decreases during device operation."
+  },
+  "2061": {
+   "page": "23",
+   "cause": "1. 1. The neutral wire or PE cable of the device is not connected. 2. The output mode of the device does not match the actual cable connection."
+  },
+  "2062": {
+   "page": "24",
+   "cause": "1. 1. A short circuit has occurred between the PV array and the ground. 2. The ambient air of the PV array is damp and the insulation between the PV array and the ground is poor. 2. 1. The battery rack is short-circuited to the ground. 2. The battery rack is in a humid environment and the insulation between the circuit and ground is poor."
+  },
+  "2063": {
+   "page": "25",
+   "cause": "1–2. 1. The device is installed in a place with poor ventilation. 2. The ambient temperature is high. 3. The device is faulty."
+  },
+  "2064": {
+   "page": "26",
+   "cause": "1/10/11/12/20. A major fault has occurred on the internal circuit of the device. 2–9,13–19. 1. A major fault has occurred on the internal circuit of the device. 2. The device is faulty or protected due to external factors such as the power grid."
+  },
+  "2065": {
+   "page": "27",
+   "cause": "1–7. The update failed. 8. The communication protocol version is incorrect. 9. 1. The temperature in the device is too high. 2. The DC side of the device is not powered on. 10. The optimizer needs to be updated. Otherwise, system performance may be deteriorated."
+  },
+  "2066": {
+   "page": "28",
+   "cause": "1. 1. The authorization certificate has entered the grace period. 2. The authorization feature is about to expire."
+  },
+  "2067": {
+   "page": "28",
+   "cause": "1. The power meter communication is interrupted. 2. The CT is disconnected from the meter. 3. The PT is disconnected from the meter."
+  },
+  "2068": {
+   "page": "29",
+   "cause": "1–5. 1. The battery is faulty. 2. Communication with the battery is interrupted. 3. The battery circuit breaker is disconnected during the running of the inverter. 4. A battery port is connected to more than two batteries. 6. Incompatible energy storage devices are connected. 7. Communication congestion occurred due to low baud rate of the meter. 8. The number of battery racks connected to the inverter exceeds the upper limit. 9. 1. The PV terminals are incorrectly connected to the BAT terminals. 2. The BAT terminals are loosely connected or not connected. 10. The ESS software version is outdated. This item applies only to the SUN2000-(6K-15K)-MBL0 series."
+  },
+  "2070": {
+   "page": "30",
+   "cause": "1. When the power grid experiences an AC power outage, the device detects islanding proactively."
+  },
+  "2071": {
+   "page": "30",
+   "cause": "1. When the power grid experiences an AC power outage, the device detects islanding passively."
+  },
+  "2072": {
+   "page": "31",
+   "cause": "1. The device detects that the phase voltage exceeds the transient AC overvoltage protection threshold."
+  },
+  "2075": {
+   "page": "31",
+   "cause": "1. The device alarm port is short-circuited when supplying 12 V power to peripherals."
+  },
+  "2077": {
+   "page": "32",
+   "cause": "1–2. 1. The output is overloaded or short-circuited. 2. The irradiance or battery is low."
+  }
  }
 }

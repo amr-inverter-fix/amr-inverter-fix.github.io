@@ -1,7 +1,7 @@
 {
  "version": "Release 2.163",
  "build": "2026-12-02-r193",
- "updated": "2026-12-02T09:41:21+02:00",
+ "updated": "2026-12-02T10:18:18+02:00",
  "last_test_run": "r182 2026-12-01",
  "tests_run": 23,
  "tests_passed": 22,
@@ -11,7 +11,7 @@
   "Real-phone verification of print and capture not done",
   "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
   "Daily AI read limit is 150 (temporary, restore to 30 when the owner says)",
-  "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
+  "0 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
   "Release 2.163 (r193): Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the ...",
@@ -117,13 +117,13 @@
   }
  ],
  "verification": {
-  "V": 2690,
+  "V": 2693,
   "A": 3,
   "T": 32,
   "C": 0,
   "B": 0,
-  "N": 3,
-  "checked_by_text": 2693,
+  "N": 0,
+  "checked_by_text": 2696,
   "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.163 (r193)",
   "total": 2728
  },

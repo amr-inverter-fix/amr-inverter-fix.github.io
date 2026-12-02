@@ -346,3 +346,11 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Brand 2 KOSTAL PIKO IQ / PLENTICORE G1/G2 (129 records): model = PIKO IQ / PLENTICORE G1/G2, source_page 7-17 (Event list 2025, section 4 Event codes; footer printed page = PDF page). cause empty: the manual's Description/possible cause text is already the record name.
 - retrieval_report.py: inputs_fingerprint now hashes canonical db CONTENT (sorted rows) instead of raw sqlite bytes, so byte-different but content-identical CI/local builds no longer false-flag retrieval_metrics.json as stale. Negative controls: content-equal dbs match, content-different dbs differ.
 - build-db.yml: concurrency group + pull --rebase with 3 push retries (the fault_meta.json run had failed on a push race with a same-minute text commit).
+
+## 2026-12-02 - Phase 2b brand 3: ZCS 1-phase (zcs1ph, 125 records)
+
+- fault_meta.json: model "1PH HYD3000-HYD6000-ZP1" + source_page for all 125 records, from the official ZCS Azzurro User's Manual 1PH HYD3000-HYD6000-ZP1 Rev. 1.0, section 12 Troubleshooting (ID No./Name/Solution table), printed pp. 128-135 (PDF 129-136; footer "N/193" verified on all 8 table pages: printed = PDF - 1).
+- Note: the 31 ID8xx alarm codes appear in the manual with a space ("ID 801"); matched and mapped to printed pp. 134-135.
+- cause left empty for all 125: the manual table has no cause column (ID/Name/Solution only). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32).
+- Progress: 3 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125 = 393 records with model+page).

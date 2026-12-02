@@ -1486,3 +1486,90 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Coverage gap found and left as-is: Table 12-2 has two more rows the db does not carry ("No display on meter after power on", "Abnormal electrical data on meter"). Not added; adding records is outside the approved rewrite shape - flagged for a decision.
 - Build: fault_meta.json only (no data file changed); build-db bot rebuilt inverterfix.db; local db synced to the bot's bytes before reports; db_verify 0 mismatches; CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1547/2728 records; cause coverage 286 -> 316.
 - Correction to earlier briefs: the cause-coverage numbers reported for brands 26-27 (220 -> 258) were understated; the database's actual counts are 248 after brand 26 (eg4) and 286 after brand 27 (lux). Current count 316 is measured directly from the database.
+
+- Decision (2026-12-03, relayed via parent under Amr's 2025-11-29 standing rule "no new records until everything is reviewed word-for-word"): the two SolaX Table 12-2 rows missing from the db ("No display on meter after power on", "Abnormal electrical data on meter") stay OUT until the full-review pass; noted here for that pass.
+
+## 2026-12-03 - Phase 2b brand 29/64: Anern IP65 hybrid (anern, 37 records) - 14 records rewritten verbatim + pages/causes (Phase 2b standing rewrite standard)
+
+- Source: Anern IP65 6KW-12KW single phase hybrid solar inverter user manual (official anern.com PDF, 50 pages, text layer). 5.5 Fault Reference Code (30 codes, printed p. 31) and 5.6 Warning Indicator (9 rows, printed p. 32). Extraction by pdfplumber word positions with measured column cuts (code x<60, event 60-152, description >=152; the header labels are centered, not column-aligned), verified against rendered printed pages 31-32 and a whitespace-insensitive containment check of every extracted event/description against the text layer (0 failures; code 07's two description fragments verified separately because the manual prints them split across the row).
+- 23 of 30 coded records already carried the manual's exact event+description text; 7 were rewritten verbatim: 05 ("Output Short circuited" case), 15 ("Internal SCl Fail", the manual's spelling), 55 ("Ac output" case), 75 ("Settings" case), 81/82 ("signal Loss" case), and 07 (the manual's text is the broken "Over load(note:if the alarm is overloaded over three time,the machine will not startagain.)" - kept verbatim, replacing a cleaned-up paraphrase). Steps keep the approved no-remedy shape: the manual lists only code/event/description for 5.5, so each record keeps the honest "no further procedure" line.
+- All 7 warning records (5.6) rewritten: old steps were a db-authored synthesis of the three columns; now the Warning Event verbatim plus the manual's own Audible Alarm and Icon Flashing cell texts as separate steps, plus the no-procedure line (worded "this warning"). Page citation on all 37 (coded=31, warnings=32); cause filled for the 30 coded records from the Description column verbatim.
+- Record NAMES left unchanged even where they normalize the manual's case (7 records: 05, 07, 15, 55, 75, 81, 82) - changing names is outside the approved rewrite shape; flagged for a decision. Coverage gaps left as-is under the no-new-records rule: 5.6 has two warning rows the db does not carry ("The battery is being activated.", "Battery is equalizing.").
+- fault_meta entry: code-keyed for the 30 coded records (with cause), name-keyed for the 7 warnings (page only). Backup of data13.js before the rewrite: /tmp/data13.js.bak-anern-20261203-010855 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- Fault 01 - Fan Lock: Manual lists this as: Fan Lock - Fan is lock when inverter is on.
+- Fault 01 - Fan Lock: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 02 - Over Temp: Manual lists this as: Over Temp - Over temperature.
+- Fault 02 - Over Temp: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 03 - Bat Vol High: Manual lists this as: Bat Vol High - Battery voltage is too high.
+- Fault 03 - Bat Vol High: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 05 - Output Short: Manual lists this as: Output Short - Output short circuited.
+- Fault 05 - Output Short: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 06 - Output Vol High: Manual lists this as: Output Vol High - Output voltage is too high.
+- Fault 06 - Output Vol High: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 07 - Over Load: Manual lists this as: Over Load - Over load (manual note: if the alarm is overloaded over three times, the machine will not start again).
+- Fault 07 - Over Load: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 08 - Bus Vol Over: Manual lists this as: Bus Vol Over - Bus voltage is over.
+- Fault 08 - Bus Vol Over: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 12 - Soft Start Fail: Manual lists this as: Soft Start Fail - Soft start fail.
+- Fault 12 - Soft Start Fail: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 15 - Internal SCI Fail: Manual lists this as: Internal SCI Fail - Internal communication fault.
+- Fault 15 - Internal SCI Fail: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 17 - LLC Fault: Manual lists this as: LLC Fault - LLC short-circuit.
+- Fault 17 - LLC Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 18 - BMS Error: Manual lists this as: BMS Error - Lithium communication fault.
+- Fault 18 - BMS Error: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 19 - PV current over: Manual lists this as: PV current over - PV current is over.
+- Fault 19 - PV current over: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 21 - GFCI Fault: Manual lists this as: GFCI Fault - Leakage current fault.
+- Fault 21 - GFCI Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 23 - PV ISO Fault: Manual lists this as: PV ISO Fault - PV isolation resistance is too low.
+- Fault 23 - PV ISO Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 25 - RELAY Check Fault: Manual lists this as: RELAY Check Fault - Relay self-check failed.
+- Fault 25 - RELAY Check Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 51 - Over Current: Manual lists this as: Over Current - Over current or surge.
+- Fault 51 - Over Current: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 52 - Bus Vol Under: Manual lists this as: Bus Vol Under - Bus voltage is too low.
+- Fault 52 - Bus Vol Under: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 53 - Inv Soft Fail: Manual lists this as: Inv Soft Fail - Inverter soft start fail.
+- Fault 53 - Inv Soft Fail: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 55 - Load DC Vol Over: Manual lists this as: Load DC Vol Over - Over DC voltage in AC output.
+- Fault 55 - Load DC Vol Over: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 57 - Current Hall Fault: Manual lists this as: Current Hall Fault - Current sensor failed.
+- Fault 57 - Current Hall Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 58 - Output Vol Under: Manual lists this as: Output Vol Under - Output voltage is too low.
+- Fault 58 - Output Vol Under: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 59 - PV Vol Over: Manual lists this as: PV Vol Over - PV voltage is over limitation.
+- Fault 59 - PV Vol Over: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 60 - Parallel Neg Power: Manual lists this as: Parallel Neg Power - Parallel failure.
+- Fault 60 - Parallel Neg Power: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 71 - Parallel Version Diff: Manual lists this as: Parallel Version Diff - Parallel version is inconsistent.
+- Fault 71 - Parallel Version Diff: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 75 - Parallel Setting Fault: Manual lists this as: Parallel Setting Fault - Parallel settings are inconsistent.
+- Fault 75 - Parallel Setting Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 80 - Parallel CAN Loss: Manual lists this as: Parallel CAN Loss - Parallel communication failure.
+- Fault 80 - Parallel CAN Loss: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 81 - Host Line Loss: Manual lists this as: Host Line Loss - Host signal loss.
+- Fault 81 - Host Line Loss: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 82 - Syn phase Loss: Manual lists this as: Syn phase Loss - Synchronization signal loss.
+- Fault 82 - Syn phase Loss: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 86 - Parallel Mode Diff: Manual lists this as: Parallel Mode Diff - Parallel mode is incorrect.
+- Fault 86 - Parallel Mode Diff: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Fault 99 - Other Fault: Manual lists this as: Other Fault - Other fault.
+- Fault 99 - Other Fault: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - Low battery: Warning: low battery (beeps once every second, battery low icon flashes).
+- Warning - Low battery: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - Overload: Warning: overload (beeps once every second, overload icon flashes).
+- Warning - Overload: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - BMS no communication: Warning: BMS no communication (beeps once every second).
+- Warning - BMS no communication: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - PV energy weak: Warning: PV energy weak (beeps once every second, PV weak icon flashes).
+- Warning - PV energy weak: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - Battery energy weak: Warning: battery energy weak (beeps once every second).
+- Warning - Battery energy weak: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - CT not connected: Warning: CT not connected (beeps once every second).
+- Warning - CT not connected: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Warning - CT wrong direction: Warning: CT wrong direction (beeps once every second).
+- Warning - CT wrong direction: The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer.

@@ -31,7 +31,8 @@ overlay = json.loads(ov_path.read_text()) if ov_path.exists() else {}
 metadata_rows = db.execute('SELECT id,uid,cause,model,source_page,model_confirmed,review_method FROM faults ORDER BY id').fetchall()
 for row, fault in zip(metadata_rows, snap['faults']):
     uid = hashlib.sha1(('%s|%s|%s' % (fault['b'], fault['c'], fault['n'])).encode('utf-8')).hexdigest()[:12]
-    ov = overlay.get(fault['b'], {}); rec = ov.get('records', {}).get(fault['c'], {})
+    ov = overlay.get(fault['b'], {})
+    rec = ov.get('records', {}).get(fault['c'] if fault['c'] else 'name:' + fault['n'], {})
     expected = (uid, rec.get('cause'), ov.get('model'), rec.get('page'), 0, 'manual_comparison' if fault['v'] == 'V' else None)
     if tuple(row[1:]) != expected:
         bad += 1; print('FAULT METADATA MISMATCH id', row[0])

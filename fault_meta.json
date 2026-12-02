@@ -4158,5 +4158,183 @@
     "page": "10"
    }
   }
+ },
+ "delta": {
+  "model": "RPI-M15A / M20A",
+  "evidence": "Delta RPI-M15A/M20A Operation and Installation Manual (official mydeltasolar.deltaww.com UM_RPI_M15A-M20A.pdf), section 7 Error message and Trouble Shooting, Tables 7-1 Error Message, 7-2 Warning Message, 7-3 Fault Message (Message | Possible cause | Action), printed pages 40-45; printed page = PDF page (offset 0, footers verified on all six pages). All 43 db records (empty codes, name-keyed) verified present in the same order; db names match the manual's Message column, with 4 records carrying the documented ' (warning)' suffix for Table 7-2 membership. REWRITE (parent-approved 2026-12-02): the old db steps were paraphrases merging cause into action with invented additions (0/~165 verbatim; 43 invented 'Added note (not from the manual)' lines, one per record, dropped). New step texts are the manual's own Action wording verbatim per record, and the cause field now carries the manual's own Possible-cause text per record. Automated check: every new step and cause item appears verbatim in the record's manual block (negative controls: fabricated text flagged; old texts score ~3/165). Old texts preserved in DAILY_DEVELOPMENT_LOG.md. Cause items joined as numbered sentences exactly as printed. Manual quirks kept verbatim and documented: 'One ore more fans' (HW FAN), 'struck by lighting' (SPD Fail), 'must accords to manual' (HW Con. Fail), 'Replay CSC1 with new one' (HW CT A Fail), 'curcuit' (DC Current High), 'N/A' action items (HW Bus OVR, AC Current High), (RTM1)/(RTB1)/(RTG1)/(RTH1) suffixes, 'Red. CPU' (HW COMM2). Table cell wraps de-hyphenated where the manual breaks words across lines. db is the full English section: code sets identical, nothing extra, nothing deleted.",
+  "records": {
+   "name:AC Freq High": {
+    "page": "40",
+    "cause": "1. Actual utility frequency is over the OFR setting 2. Incorrect country setting 3. Detection circuit malfunction"
+   },
+   "name:AC Freq Low": {
+    "page": "40",
+    "cause": "1. Actual utility frequency is under the UFR setting 2. Incorrect country or Grid setting 3. Detection circuit malfunction"
+   },
+   "name:Grid Quality": {
+    "page": "40",
+    "cause": "Non-linear load in Grid and near to inverter"
+   },
+   "name:HW Con. Fail": {
+    "page": "40",
+    "cause": "1. Wrong connection in AC plug 2. Detection circuit malfunction"
+   },
+   "name:No Grid": {
+    "page": "40",
+    "cause": "1. AC breaker is OFF 2. Disconnect in AC plug"
+   },
+   "name:AC Volt Low": {
+    "page": "40",
+    "cause": "1. Actual utility voltage is under the UVR setting 2. Incorrect country or Grid setting 3. Wrong connections in AC plug 4. Detection circuit malfunction"
+   },
+   "name:AC Volt High": {
+    "page": "40",
+    "cause": "1. Actual utility voltage is over the OVR setting 2. Utility voltage is over the Slow OVR setting during operation 3. Incorrect country or Grid setting 4. Detection circuit malfunction"
+   },
+   "name:Solar1 High": {
+    "page": "40",
+    "cause": "1. Actual Solar1 voltage is over 1000Vdc 2. Detection circuit malfunction"
+   },
+   "name:Solar2 High": {
+    "page": "41",
+    "cause": "1. Actual Solar2 voltage is over 1000Vdc 2. Detection circuit malfunction"
+   },
+   "name:Insulation": {
+    "page": "41",
+    "cause": "1. PV array insulation fault 2. Large PV array capacitance between Plus to Ground or Minus to Ground or both. 3. Detection circuit malfunction"
+   },
+   "name:Solar1 Low (warning)": {
+    "page": "41",
+    "cause": "1. Actual Solar1 voltage is under the limit 2. Some devices were damaged inside the inverter if the actual Solar1 voltage is close to \"0\" 3. Detection circuit malfunction"
+   },
+   "name:Solar2 Low (warning)": {
+    "page": "41",
+    "cause": "1. Actual Solar2 voltage is under the limit 2. Some devices were damaged inside the inverter if the actual Solar2 voltage is close to \"0\" 3. Detection circuit malfunction"
+   },
+   "name:HW FAN (warning)": {
+    "page": "41",
+    "cause": "1. One or more fans are locked 2. One or more fans are defective 3. One ore more fans are disconnected 4. Detection circuit malfunction"
+   },
+   "name:SPD Fail (warning)": {
+    "page": "41",
+    "cause": "1. Inverter was struck by lighting. 2. One or more SPD are defective 3. One or more SPD are disconnected 4. Detection circuit malfunction"
+   },
+   "name:HW DC Injection": {
+    "page": "42",
+    "cause": "1. Utility waveform is abnormal 2. Detection circuit malfunction"
+   },
+   "name:Temperature High": {
+    "page": "42",
+    "cause": "1. The ambient is over 60℃ (The installation is abnormal) 2. Detection circuit malfunction"
+   },
+   "name:Temperature Low": {
+    "page": "42",
+    "cause": "1. Ambient temperature is <-30℃ 2. Detection circuit malfunction"
+   },
+   "name:HW NTC1 Fail": {
+    "page": "42",
+    "cause": "1. Ambient temperature >90℃ or <-30℃ 2. Detection circuit malfunction"
+   },
+   "name:HW NTC2 Fail": {
+    "page": "42",
+    "cause": "1. Ambient temperature >90℃or <-30℃ 2. Detection circuit malfunction"
+   },
+   "name:HW NTC3 Fail": {
+    "page": "42",
+    "cause": "1. Ambient temperature >90℃or <-30℃ 2. Detection circuit malfunction"
+   },
+   "name:HW NTC4 Fail": {
+    "page": "42",
+    "cause": "1. Ambient temperature >90℃or <-30℃ 2. Detection circuit malfunction"
+   },
+   "name:HW DSP ADC1": {
+    "page": "42",
+    "cause": "1. Insufficient input power 2. Auxiliary power circuitry malfunction 3. Detection circuit malfunction"
+   },
+   "name:HW DSP ADC2": {
+    "page": "42",
+    "cause": "1. Insufficient input power 2. Auxiliary power circuitry malfunction 3. Detection circuit malfunction"
+   },
+   "name:HW DSP ADC3": {
+    "page": "43",
+    "cause": "1. Insufficient input power 2. Auxiliary power circuitry malfunction 3. Detection circuit malfunction"
+   },
+   "name:HW Red ADC1": {
+    "page": "43",
+    "cause": "1. Insufficient input power 2. Auxiliary power circuitry malfunction 3. Detection circuit malfunction"
+   },
+   "name:HW Red ADC2": {
+    "page": "43",
+    "cause": "1. Insufficient input power 2. Auxiliary power circuitry malfunction 3. Detection circuit malfunction"
+   },
+   "name:HW Efficiency": {
+    "page": "43",
+    "cause": "1. The calibration is incorrect 2. Current feedback circuit is defective"
+   },
+   "name:HW COMM1": {
+    "page": "43",
+    "cause": "1. DSP is idling 2. The communication connection is disconnected 3. The communication circuit malfunction"
+   },
+   "name:HW COMM2": {
+    "page": "43",
+    "cause": "1. Red. CPU is idling 2. The communication connection is disconnected"
+   },
+   "name:Ground Current": {
+    "page": "43",
+    "cause": "1. PV array insulation fault 2. Large PV array capacitance between Plus to Ground or Minus to Ground 3. Either side of boost driver or boost choke malfunction 4. Detection circuit malfunction"
+   },
+   "name:HW Connect Fail": {
+    "page": "43",
+    "cause": "1. Power line is disconnected inside the inverter 2. Current feedback circuit is defective"
+   },
+   "name:RCMU Fail": {
+    "page": "44",
+    "cause": "1. RCMU is disconnected 2. Detection circuit malfunction"
+   },
+   "name:Relay Test Short": {
+    "page": "44",
+    "cause": "1. One or more relays are sticking 2. The driver circuit for the relay malfunction"
+   },
+   "name:Relay Test Open": {
+    "page": "44",
+    "cause": "1. One or more relays are abnormal 2. The driver circuit for the relay malfunction 3. The detection accuracy is not correct for Vgrid and Vout"
+   },
+   "name:Bus Unbalance": {
+    "page": "44",
+    "cause": "1. Not totally independent or parallel between inputs 2. PV Array short to Ground 3. Driver for boost is defective or disconnected 4. Detection circuit malfunction"
+   },
+   "name:HW Bus OVR": {
+    "page": "44",
+    "cause": "1. Driver for boost is defective 2. Voc of PV array is over 1000Vdc 3. Surge occurs during operation 4. Detection circuit malfunction"
+   },
+   "name:AC Current High": {
+    "page": "44",
+    "cause": "1. Surge occurs during operation 2. Driver for inverter stage is defective 3. Switching device is defective 4. Detection circuit malfunction"
+   },
+   "name:HW CT A Fail": {
+    "page": "44",
+    "cause": "1. Test current loop is broken 2. CSC1 is defective 3. Detection circuit malfunction"
+   },
+   "name:HW CT B Fail": {
+    "page": "44",
+    "cause": "1. Test current loop is broken 2. CSC2 is defective 3. Detection circuit malfunction"
+   },
+   "name:HW CT C Fail": {
+    "page": "45",
+    "cause": "1. Test current loop is broken 2. CSC3 is defective 3. Detection circuit malfunction"
+   },
+   "name:HW AC OCR": {
+    "page": "45",
+    "cause": "1. Large Grid harmonics 2. Switching device is defective 3. Detection circuit malfunction"
+   },
+   "name:HW ZC Fail": {
+    "page": "45",
+    "cause": "The detection circuit for synchronal signal malfunction"
+   },
+   "name:DC Current High": {
+    "page": "45",
+    "cause": "1. Switching device in boost is defective 2. Driver for boost is defective 3. Input current detection circuit malfunction"
+   }
+  }
  }
 }

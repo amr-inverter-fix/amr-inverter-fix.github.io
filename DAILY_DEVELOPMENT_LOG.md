@@ -1230,3 +1230,78 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 
 - Source and parsing as above. All 41 db codes = the manual table's 41 codes, same order; names match the Content column. Step texts rewritten (see above); cause filled for all 41; page citation on all 41.
 - Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1392/2728 records; cause coverage 100 -> 141.
+
+## 2026-12-02 - REFUsol fix-text rewrite: 41 records from the official REFUsol 20K-50K-3/4T user manual (parent-approved standing approval)
+
+- Source: REFUsol 02050K-34T User Manual V02 EN (official refu.com PDF, 81 pages, text layer; extracted with pdfplumber word positions + column cuts, merged-cell groups by row-band union, every record verified against rendered pages and an independent whitespace-insensitive containment check of all 41 solution and description cells against per-column page crops). Alarm table in chapter 8 Troubleshooting, columns ID | Name | Description | Solution, printed pp. 64-71. Printed page = PDF page index - 2.
+- Steps now carry the manual's Solution cell verbatim, one step per record (the cells are single unnumbered paragraphs). Cause field filled for all 41 from the Description column verbatim. Page citation on all 41 (09 spans printed 64-65, 50 spans 67-68, 57-59 shared cell spans 68-69).
+- Removed: the old paraphrased step texts. Only 7 of 41 old records contained the manual's full solution wording; the rest were paraphrases (e.g. old 01 "the reason may be the power grid" vs manual "then the reason may be the power grid"; old 49 "Switch the DC switch OFF, wait 5 minutes and switch it ON again" vs manual "wait 5 minutes and then switch the DC switch ON"). Old record 01 also carried a second generalized step that is the manual's remedy for ID04 (a code not in the db); that text is no longer attached to 01.
+- Merged Solution cells kept as printed and shared per code group: 01-03, 06-07, 10-11, 15-24, 26-27, 49-55, 57-59, 65-70 each share one Solution cell in the manual; each record carries the full shared cell text.
+- Manual quirks kept verbatim and documented: 17 Description prints "Grid current measurement errort" (printed trailing-t typo, confirmed against the rendered page); 09 solution ends "...its normal operating state" with no period across the printed 64-65 page break; 50 Description ends "...is not consistent" with no period (printed 67-68 break); 51 and 52 Descriptions also print without a trailing period; name-column wraps like "IpvUnbala nce" are the manual's line wraps of IpvUnbalance (db names unchanged).
+- db is a subset of the manual table: the 41 db codes (01-07, 09-12, 14-23, 28-30, 33, 49-59, 65-69) all match the table's 63 readable codes; the remaining table IDs are not added (no invented records). Names unchanged. Backup of data2.js before the rewrite: /tmp/data2.js.bak-refusol-20261202-225748 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- 01: If the alarm occurs occasionally, the reason may be the power grid. The inverter automatically returns to its normal operating state when the grid is back to normal.
+- 01: If the alarm occurs frequently, check whether the grid voltage/frequency is within a permissible range. If it is, check the AC circuit breaker and the AC cables of the inverter.
+- 01: If it occurs repeatedly, contact technical support to adjust the voltage and frequency limits after approval from the local grid operator.
+- 02: If the alarm occurs occasionally, the reason may be the power grid. The inverter automatically returns to its normal operating state when the grid is back to normal.
+- 02: If the alarm occurs frequently, check whether the grid voltage/frequency is within a permissible range. If it is, check the AC circuit breaker and the AC cables of the inverter.
+- 02: If it occurs repeatedly, contact technical support to adjust the voltage and frequency limits after approval from the local grid operator.
+- 03: If the alarm occurs occasionally, the reason may be the power grid. The inverter automatically returns to its normal operating state when the grid is back to normal.
+- 03: If the alarm occurs frequently, check whether the grid voltage/frequency is within a permissible range. If it is, check the AC circuit breaker and the AC cables of the inverter.
+- 03: If it occurs repeatedly, contact technical support to adjust the voltage and frequency limits after approval from the local grid operator.
+- 04: If the alarm occurs occasionally, the reason may be the power grid. The inverter automatically returns to its normal operating state when the grid is back to normal.
+- 04: If the alarm occurs frequently, check whether the grid voltage/frequency is within a permissible range. If it is, check the AC circuit breaker and the AC cables of the inverter.
+- 04: If it occurs repeatedly, contact technical support to adjust the voltage and frequency limits after approval from the local grid operator.
+- 05: Check whether too few PV modules have been switched in series and correct this if required. The inverter automatically returns to its normal operating state.
+- 06: Check whether the grid voltage is fluctuating strongly.
+- 07: Check whether the grid voltage is fluctuating strongly.
+- 09: Check whether too many PV modules have been switched in series and correct this if required. The inverter automatically returns to its normal operating state.
+- 10: Check the setting of the MPPT input mode (parallel mode/independent mode) of the inverter and correct it if required.
+- 11: Check the setting of the MPPT input mode (parallel mode/independent mode) of the inverter and correct it if required.
+- 12: If the error occurs occasionally, external factors may be to blame; the inverter automatically returns to its normal operating state.
+- 12: If it occurs frequently and lasts for a prolonged period, check whether the insulation resistance between the PV generator and earth (ground) is too low and examine the PV cable insulation.
+- 14: Check whether the input current is higher than the maximum permissible input current of the inverter. Check the input cables. If both are correct, contact the technical support department.
+- 15: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 16: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 17: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 18: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 19: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 20: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 21: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 22: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 23: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 28: Check the setting of the MPPT input mode (parallel mode/independent mode) of the inverter and correct if required.
+- 29: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 30: Check whether the input current is higher than the maximum permissible input current of the inverter, then check the input cables. If both are correct, contact the technical support department.
+- 33: Check whether the power is outside the permissible range. If so, set the power to the correct range.
+- 49: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 50: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 51: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 52: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 53: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 54: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 55: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 56: Check the insulation resistance between the PV generator and earth (ground), and rectify the error in the event of short-circuiting.
+- 57: Ensure that the mounting position and method both comply with the necessary requirements.
+- 57: Check whether the ambient temperature at the installation location exceeds the upper limit; if so, improve the ventilation to reduce the temperature.
+- 58: Ensure that the mounting position and method both comply with the necessary requirements.
+- 58: Check whether the ambient temperature at the installation location exceeds the upper limit; if so, improve the ventilation to reduce the temperature.
+- 59: Ensure that the mounting position and method both comply with the necessary requirements.
+- 59: Check whether the ambient temperature at the installation location exceeds the upper limit; if so, improve the ventilation to reduce the temperature.
+- 65: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 66: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 67: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 68: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+- 69: Internal inverter error. Switch the DC switch OFF, wait 5 minutes and switch it ON again. Check whether the error is rectified; if not, contact the technical support department.
+
+## 2026-12-02 - fault_meta.json shape fix: fimerpvs, megarevo converted to the nested records shape
+
+- db_build.py reads only the documented nested shape ({"<brand>": {"records": {"<code>": {"page", "cause"}}}}); the flat entries committed for fimerpvs and megarevo were silently ignored, so their page and cause values never reached inverterfix.db (db rows had NULL page/cause while delta and must populated). Both entries converted to the nested shape with every page and cause value unchanged; refusol added in the nested shape. Rebuilt db now carries page+cause on all 41 refusol, 41 megarevo and 42 fimerpvs rows; db_verify 0 mismatches; no record text changed.
+
+## 2026-12-02 - Phase 2b brand 25/64: REFUsol 20K-50K-3/4T (refusol, 41 records)
+
+- Source and parsing as above. The 41 db codes are a subset of the alarm table's 63 readable codes (01-07, 09-12, 14-23, 28-30, 33, 49-59, 65-69); names match the Name column. Step texts rewritten (see above); cause filled for all 41 from the Description column verbatim; page citation on all 41.
+- Build: data2.js + fault_meta.json committed first; build-db bot rebuilt inverterfix.db from canonical sources; local db synced to the bot's bytes before reports; db_verify 0 mismatches; CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1433/2728 records; cause coverage 141 -> 182.
+- Commit note: the fault_meta.json commit (ed867b6f) carries an unrelated pre-filled editor draft title ("Update print statement from 'Hello' to 'Goodbye'") that the commit dialog kept; its content is exactly the intended fault_meta.json change (verified semantically identical to the reviewed local file). The same commit normalized the file's JSON indentation to 2 spaces.

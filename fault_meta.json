@@ -5024,5 +5024,161 @@
         "cause": "The bus voltage is unsymmetrical and has caused an unrectifiable error"
       }
     }
-  }
+  },
+  "eg4": {
+    "records": {
+      "name:M3 Rx failure - M3 microprocessor fails to receive data from DSP": {
+        "page": "10",
+        "cause": "M3 microprocessor fails to receive data from DSP"
+      },
+      "name:EPS short circuit - Inverter detected short-circuit on load output terminals": {
+        "page": "10",
+        "cause": "Inverter detected short-circuit on load output terminals"
+      },
+      "name:EPS power reversed - Inverter detected power flowing into load terminal": {
+        "page": "10",
+        "cause": "Inverter detected power flowing into load terminal"
+      },
+      "name:EPS connect fault - Load terminal and grid terminal are connected wired incorrectly or reversed": {
+        "page": "10",
+        "cause": "Load terminal and grid terminal are connected wired incorrectly or reversed"
+      },
+      "name:PV volt high - PV voltage is too high": {
+        "page": "10",
+        "cause": "PV voltage is too high"
+      },
+      "name:Hard over curr - Hardware level over current protection triggered": {
+        "page": "10",
+        "cause": "Hardware level over current protection triggered"
+      },
+      "name:Neutral fault - Voltage between N and G is greater than 30V": {
+        "page": "10",
+        "cause": "Voltage between N and G is greater than 30V"
+      },
+      "name:PV short circuit (fault) - Short circuit detected on PV input": {
+        "page": "10",
+        "cause": "Short circuit detected on PV input"
+      },
+      "name:Temperature fault - Heat sink temperature too high": {
+        "page": "10",
+        "cause": "Heat sink temperature too high"
+      },
+      "name:Para Comm error - Parallel communication abnormal": {
+        "page": "10",
+        "cause": "Parallel communication abnormal"
+      },
+      "name:Para master loss - No Master in the parallel system": {
+        "page": "11",
+        "cause": "No Master in the parallel system"
+      },
+      "name:Para rating Diff - Rated power of parallel inverters is inconsistent": {
+        "page": "11",
+        "cause": "Rated power of parallel inverters is inconsistent"
+      },
+      "name:Para Phase set error - Incorrect setting of phase in parallel": {
+        "page": "11",
+        "cause": "Incorrect setting of phase in parallel"
+      },
+      "name:Para Gen in Accord - Inconsistent generator connection in parallel": {
+        "page": "11",
+        "cause": "Inconsistent generator connection in parallel"
+      },
+      "name:Para sync loss - Parallel inverter fault": {
+        "page": "11",
+        "cause": "Parallel inverter fault"
+      },
+      "name:Bat com failure - Inverter fails to communicate with battery": {
+        "page": "12",
+        "cause": "Inverter fails to communicate with battery"
+      },
+      "name:AFCI com failure - Inverter fails to communicate with AFCI module": {
+        "page": "12",
+        "cause": "Inverter fails to communicate with AFCI module"
+      },
+      "name:AFCI high - PV arc fault is detected": {
+        "page": "12",
+        "cause": "PV arc fault is detected"
+      },
+      "name:Meter com failure - Inverter fails to communicate with the meter": {
+        "page": "12",
+        "cause": "Inverter fails to communicate with the meter"
+      },
+      "name:Bat Fault - Battery cannot charge or discharge": {
+        "page": "12",
+        "cause": "Battery cannot charge or discharge"
+      },
+      "name:LCD com failure - LCD fails to communicate with M3 microprocessor": {
+        "page": "12",
+        "cause": "LCD fails to communicate with M3 microprocessor"
+      },
+      "name:Fwm mismatch - Firmware version mismatch between the microprocessors": {
+        "page": "12",
+        "cause": "Firmware version mismatch between the microprocessors"
+      },
+      "name:Fan stuck - Cooling fan(s) are stuck": {
+        "page": "12",
+        "cause": "Cooling fan(s) are stuck"
+      },
+      "name:Trip by GFCI high - Inverter detected leakage current on AC side": {
+        "page": "12",
+        "cause": "Inverter detected leakage current on AC side"
+      },
+      "name:Trip by dci high - Inverter detected high DC injection current on Grid terminal": {
+        "page": "12",
+        "cause": "Inverter detected high DC injection current on Grid terminal"
+      },
+      "name:PV short circuit (alarm) - Inverter detected a short circuit in PV input": {
+        "page": "13",
+        "cause": "Inverter detected a short circuit in PV input"
+      },
+      "name:GFCI module fault - GFCI module is abnormal": {
+        "page": "13",
+        "cause": "GFCI module is abnormal"
+      },
+      "name:Bat volt high - Battery voltage too high": {
+        "page": "13",
+        "cause": "Battery voltage too high"
+      },
+      "name:Bat volt low - Battery voltage too low": {
+        "page": "13",
+        "cause": "Battery voltage too low"
+      },
+      "name:Bat open - Battery is disconnected from inverter": {
+        "page": "13",
+        "cause": "Battery is disconnected from inverter"
+      },
+      "name:Off-grid overload - Overload on Load terminal": {
+        "page": "13",
+        "cause": "Overload on Load terminal"
+      },
+      "name:Off-grid overvolt - Load voltage is too high": {
+        "page": "13",
+        "cause": "Load voltage is too high"
+      },
+      "name:Meter reversed - Meter connection is reversed": {
+        "page": "13",
+        "cause": "Meter connection is reversed"
+      },
+      "name:Off-grid dcv high - High DC voltage component on load output when running off-grid": {
+        "page": "13",
+        "cause": "High DC voltage component on load output when running off-grid"
+      },
+      "name:RSD Active - Rapid shutdown activated": {
+        "page": "13",
+        "cause": "Rapid shutdown activated"
+      },
+      "name:Para phase loss - Phase losing in parallel system": {
+        "page": "13",
+        "cause": "Phase losing in parallel system"
+      },
+      "name:Para no BM set - Master is not set in the parallel system": {
+        "page": "13",
+        "cause": "Master is not set in the parallel system"
+      },
+      "name:Para multi BM set - Multiple Primaries have been set in the parallel system": {
+        "page": "13",
+        "cause": "Multiple Primaries have been set in the parallel system"
+      }
     }
+  }
+      }

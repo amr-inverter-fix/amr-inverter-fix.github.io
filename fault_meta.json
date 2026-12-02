@@ -4686,5 +4686,171 @@
    "page": "32",
    "cause": "1–2. 1. The output is overloaded or short-circuited. 2. The irradiance or battery is low."
   }
+ },
+ "megarevo": {
+  "01": {
+   "page": "61",
+   "cause": "Battery discharge over current. When the battery is loaded, the load is too large."
+  },
+  "02": {
+   "page": "61",
+   "cause": "The load power is greater than other power. (PV, BAT)"
+  },
+  "03": {
+   "page": "61",
+   "cause": "Battery Disconnect. (Battery voltage not identified)"
+  },
+  "04": {
+   "page": "61",
+   "cause": "Battery voltage low that normal range."
+  },
+  "05": {
+   "page": "61-62",
+   "cause": "Bat Low capacity"
+  },
+  "06": {
+   "page": "62",
+   "cause": "The battery voltage is greater than the Inverter maximum voltage."
+  },
+  "07": {
+   "page": "62",
+   "cause": "Grid voltage is abnormal"
+  },
+  "08": {
+   "page": "62",
+   "cause": "Grid voltage is abnormal"
+  },
+  "09": {
+   "page": "62",
+   "cause": "Grid Frequency is abnormal."
+  },
+  "10": {
+   "page": "62",
+   "cause": "Grid Frequency is abnormal."
+  },
+  "11": {
+   "page": "62",
+   "cause": "Inverter GFCI exceeds standard."
+  },
+  "14": {
+   "page": "62",
+   "cause": "BUS voltage is lower than normal."
+  },
+  "15": {
+   "page": "62",
+   "cause": "BUS voltage is over maximum value."
+  },
+  "16": {
+   "page": "62",
+   "cause": "The inverter current exceeds the normal value."
+  },
+  "17": {
+   "page": "62",
+   "cause": "Battery charge current over than the Inverter maximum voltage."
+  },
+  "18": {
+   "page": "62",
+   "cause": "Meter Comm Fail"
+  },
+  "19": {
+   "page": "62",
+   "cause": "INV voltage is abnormal"
+  },
+  "20": {
+   "page": "62",
+   "cause": "INV voltage is abnormal"
+  },
+  "21": {
+   "page": "63",
+   "cause": "INV frequency is abnormal"
+  },
+  "22": {
+   "page": "63",
+   "cause": "The inverter temperature is higher than the allowed value"
+  },
+  "23": {
+   "page": "63",
+   "cause": "Battery temperature is higher than the allowed value."
+  },
+  "25": {
+   "page": "63",
+   "cause": "Battery temperature is low than the allowed value."
+  },
+  "26": {
+   "page": "63",
+   "cause": "Grid side relay open circuit detection"
+  },
+  "28": {
+   "page": "63",
+   "cause": "Communication between lithium battery and inverter is abnormal."
+  },
+  "29": {
+   "page": "63",
+   "cause": "Fan fail"
+  },
+  "31": {
+   "page": "63",
+   "cause": "The grid fault phase."
+  },
+  "32": {
+   "page": "63",
+   "cause": "PV Arc Fault"
+  },
+  "33": {
+   "page": "63",
+   "cause": "Hardware may be damaged and need to troubleshoot the cause"
+  },
+  "34": {
+   "page": "64",
+   "cause": "Hardware may be damaged and need to troubleshoot the cause"
+  },
+  "35": {
+   "page": "64",
+   "cause": "Hardware may be damaged and need to troubleshoot the cause"
+  },
+  "36": {
+   "page": "64",
+   "cause": "Hardware may be damaged and need to troubleshoot the cause"
+  },
+  "37": {
+   "page": "64",
+   "cause": "Fan fault."
+  },
+  "38": {
+   "page": "64",
+   "cause": "PV iso low"
+  },
+  "39": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "40": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "41": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "42": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "45": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "46": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "47": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  },
+  "48": {
+   "page": "64",
+   "cause": "The inverter may be damaged"
+  }
  }
 }

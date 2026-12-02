@@ -1,5 +1,8 @@
 name: build-db
 on:
+  push:
+    branches: [dev]
+    paths: ['.github/workflows/build-db.yml']
   workflow_dispatch:
 permissions:
   contents: write

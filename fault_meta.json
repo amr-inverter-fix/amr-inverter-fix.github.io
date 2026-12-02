@@ -3302,5 +3302,182 @@
         "page": "62"
       }
     }
+  },
+  "srne": {
+    "model": "HESP48160SH3 | HESP48180SH3 | HESP48200SH3 (HESP Series EU 16-20kW three-phase hybrid)",
+    "evidence": "SRNE HESP Series EU 16-20kW three-phase solar hybrid inverter User Manual V01 (2025-08-11), official srnesolar.com PDF (version printed on the document title page, model line HESP48160SH3 | HESP48180SH3 | HESP48200SH3), section 7.1 Fault Codes table (Code | Fault name | Whether it affects output | Description), printed pp. 47-49; printed page = PDF page (offset 0, footers verified on PDF pp. 45-49 and TOC). Verified record by record: all 57 db codes and names match 7.1 (artifacts handled: column wraps, full-width parens, curly quotes, hyphen line-breaks). Manual 7.1 carries 2 codes not in the db: 37 (ParaShareCurrErr) and 38; the db is a subset, nothing deleted. Section 7.2 Troubleshooting (printed p. 49) covers exactly the 11 codes the db cites (01,03,04,06,13,14,19,20,21,26,28); cause and remedy text verified verbatim, plus the general after-sales note under the table. No separate per-record cause column in the code table, so cause stays empty.",
+    "records": {
+      "01": {
+        "page": "47"
+      },
+      "02": {
+        "page": "47"
+      },
+      "03": {
+        "page": "47"
+      },
+      "04": {
+        "page": "47"
+      },
+      "05": {
+        "page": "47"
+      },
+      "06": {
+        "page": "47"
+      },
+      "07": {
+        "page": "47"
+      },
+      "08": {
+        "page": "47"
+      },
+      "09": {
+        "page": "47"
+      },
+      "10": {
+        "page": "47"
+      },
+      "11": {
+        "page": "47"
+      },
+      "12": {
+        "page": "47"
+      },
+      "13": {
+        "page": "47"
+      },
+      "14": {
+        "page": "47"
+      },
+      "15": {
+        "page": "47"
+      },
+      "16": {
+        "page": "47"
+      },
+      "17": {
+        "page": "47"
+      },
+      "18": {
+        "page": "47"
+      },
+      "19": {
+        "page": "47"
+      },
+      "20": {
+        "page": "47"
+      },
+      "21": {
+        "page": "47"
+      },
+      "22": {
+        "page": "47"
+      },
+      "23": {
+        "page": "47"
+      },
+      "24": {
+        "page": "47"
+      },
+      "25": {
+        "page": "47"
+      },
+      "26": {
+        "page": "47"
+      },
+      "27": {
+        "page": "47"
+      },
+      "28": {
+        "page": "48"
+      },
+      "29": {
+        "page": "48"
+      },
+      "30": {
+        "page": "48"
+      },
+      "31": {
+        "page": "48"
+      },
+      "32": {
+        "page": "48"
+      },
+      "33": {
+        "page": "48"
+      },
+      "34": {
+        "page": "48"
+      },
+      "35": {
+        "page": "48"
+      },
+      "36": {
+        "page": "48"
+      },
+      "39": {
+        "page": "48"
+      },
+      "40": {
+        "page": "48"
+      },
+      "41": {
+        "page": "48"
+      },
+      "42": {
+        "page": "48"
+      },
+      "43": {
+        "page": "48"
+      },
+      "44": {
+        "page": "48"
+      },
+      "45": {
+        "page": "48"
+      },
+      "49": {
+        "page": "48"
+      },
+      "50": {
+        "page": "48"
+      },
+      "51": {
+        "page": "48"
+      },
+      "52": {
+        "page": "48"
+      },
+      "53": {
+        "page": "48"
+      },
+      "54": {
+        "page": "48"
+      },
+      "55": {
+        "page": "48"
+      },
+      "56": {
+        "page": "48"
+      },
+      "57": {
+        "page": "48"
+      },
+      "58": {
+        "page": "48"
+      },
+      "60": {
+        "page": "49"
+      },
+      "61": {
+        "page": "49"
+      },
+      "62": {
+        "page": "49"
+      },
+      "63": {
+        "page": "49"
+      }
+    }
   }
 }

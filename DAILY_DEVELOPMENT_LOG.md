@@ -453,3 +453,10 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - 2089: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
 - 2103: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
 - 2104: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+
+## 2026-12-02 - Phase 2b brand 11/64: Studer Innotec Xtender (studer, 66 records)
+
+- Source: User manual for off-grid in Australia V1.3.1 (Studer Innotec SA, Xtender XTH/XTM/XTS), section 15 Troubleshooting, official PDF from studer-innotec.com (fetched directly, no third party).
+- Verified: all 66 db codes present in the section-15 message table (codes 0-235, non-contiguous), names and Troubleshoot texts compared record by record. Printed pages 47-52 assigned per record; printed page = PDF page - 2, footer-verified on every table page (47-52) plus the TOC entry.
+- Honest notes: the manual merges Troubleshoot cells - 25/26/28/30/32 share one cell (hardware incompatibility / software upgrade), 36/37/38/40 share one cell (software problem / upgrade), 60/61 share one cell (AUX relay time security); each db fix text matches its row's shared cell. No separate cause column in this table, so cause stays empty. Code 40's number is printed on its own line in the PDF layout (verified visually).
+- Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle.

@@ -336,3 +336,52 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r181 (12:20: no-notes release, emulated phone and tablet pass): removed limit, debug and status notes from the app screens, 28 px close button now 32 px, mobile_emul_test.js added to the repo. Data unchanged. Real update test r180 to r181 5/5. Emulated devices only, not tested on a real phone.
 
 - r182 (12:47: second no-notes pass): removed footer status line with cache name and file count, footer fault count line, internet note in photo tips. Data unchanged. Not tested on a real phone.
+
+## 2026-12-02 (later) - Phase 2a landed, Phase 2b started (SOFAR)
+- Phase 2a complete: dedup guard in consistency_check.py (negative control passed); verif.js cleaned (88 stale keys); 3 N records now V (GoodWe DT/SDT Wi-Fi module + No display per manual sec 6 p28-29; APsystems DS3 startup blinks per DS3 APAC Rev 1.5 sec 6.1.1 p15); reports regenerated; zero true duplicates confirmed (axpert brand+code groups are legit Fault/Warning pairs).
+- inverterfix.db rebuilt: 2728 records, V 2693 / A 3 / T 32 / N 0, db_verify 0 mismatches. Binary committed via new CI utility .github/workflows/build-db.yml (web binary upload kept failing HTTP 400; workflow rebuilds from canonical data + verifies + commits).
+- Phase 2b started: new fault_meta.json overlay fills faults.model / faults.source_page / faults.cause (db_build.py + db_verify.py extended; unknown overlay source/code fails the build = negative control). Brand 1 SOFAR HYD 3-6K-EP: all 139 records got model = HYD 3-6K-EP and source_page 83-90 (manual Issue 20 1.2025, Table 7-1; printed page = PDF page - 4, footers verified). cause left empty: Table 7-1 has no cause column.
+
+## 2026-12-02 (Phase 2b) - KOSTAL filled; CI db pipeline hardened
+- Brand 2 KOSTAL PIKO IQ / PLENTICORE G1/G2 (129 records): model = PIKO IQ / PLENTICORE G1/G2, source_page 7-17 (Event list 2025, section 4 Event codes; footer printed page = PDF page). cause empty: the manual's Description/possible cause text is already the record name.
+- retrieval_report.py: inputs_fingerprint now hashes canonical db CONTENT (sorted rows) instead of raw sqlite bytes, so byte-different but content-identical CI/local builds no longer false-flag retrieval_metrics.json as stale. Negative controls: content-equal dbs match, content-different dbs differ.
+- build-db.yml: concurrency group + pull --rebase with 3 push retries (the fault_meta.json run had failed on a push race with a same-minute text commit).
+
+## 2026-12-02 - Phase 2b brand 3: ZCS 1-phase (zcs1ph, 125 records)
+
+- fault_meta.json: model "1PH HYD3000-HYD6000-ZP1" + source_page for all 125 records, from the official ZCS Azzurro User's Manual 1PH HYD3000-HYD6000-ZP1 Rev. 1.0, section 12 Troubleshooting (ID No./Name/Solution table), printed pp. 128-135 (PDF 129-136; footer "N/193" verified on all 8 table pages: printed = PDF - 1).
+- Note: the 31 ID8xx alarm codes appear in the manual with a space ("ID 801"); matched and mapped to printed pp. 134-135.
+- cause left empty for all 125: the manual table has no cause column (ID/Name/Solution only). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32).
+- Progress: 3 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125 = 393 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 4: ZCS 3-phase (zcs, 121 records)
+
+- fault_meta.json: model "3PH HYD5000-HYD20000-ZSS" + source_page for all 121 records, from the official ZCS Azzurro User's Manual 3PH HYD5000-HYD20000-ZSS Rev. 1.4, section 6 Troubleshooting (Code/Name/Description/Solution table), printed pp. 229-236 (PDF 230-237; footer "N/287" verified on all 8 table pages: printed = PDF - 1).
+- Trap avoided: ID001/ID005/ID042 also appear in a section 3.3.3 event-list display example (PDF p. 220); pages mapped from the troubleshooting table only.
+- cause left empty for all 121: the table has no cause column (Description is the error text, not a cause). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 4 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121 = 514 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 5: SolarEdge (solaredge, 119 records)
+
+- fault_meta.json: model "Residential Inverters (single and three phase)" + source_page for all 119 records, from the official SolarEdge Inverters Error Codes and Troubleshooting guide v1.3 (November 2026), Table 5 Residential Inverters Error Codes List (Error Code/Description/Troubleshooting), printed pp. 9-30 (PDF 11-32; footer "All rights reserved. N" verified on 10 table pages: printed = PDF - 2).
+- Access note: knowledge-center.solaredge.com sits behind Cloudflare; the official PDF was fetched through an interactive browser session on the same origin (444,085 bytes, valid PDF, 61 pages).
+- cause left empty for all 119: the table has no cause column (Description is the error text, not a cause). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 5 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121, solaredge 119 = 633 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 6: SMA Sunny Island (smasi, 110 records)
+
+- fault_meta.json: model "SUNNY ISLAND 4.4M / 6.0H / 8.0H" for all 110 records, from the official SMA SUNNY ISLAND 4.4M / 6.0H / 8.0H Operating manual (manuals.sma.de/SI-12), "Event Messages" table (Event number | Message, cause and corrective measures). All 110 db codes verified present in the table (range codes appear as "504 to 505").
+- HTML manual: no printed pages exist, so source_page is left empty for this source (honest gap, no invented numbers). cause left empty: the cause text is inside the same table cell as the message and corrective measures, not a separate column.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 6 of 64 sources complete (743 records with model evidence; 633 of those also have manual page numbers from PDF sources).
+
+## 2026-12-02 - Release 2.164: result-card actions layout fix (owner-reported bug)
+
+- Owner screenshot (13:19) from live: action buttons as vertical letter-stacked columns, full-height green WhatsApp bar, overlapping text.
+- Cause: "design system v2" rules at the end of style.css (.cacts{flex-wrap:nowrap}, flex basis 110px) override the r15 mobile fix (wrap, 140px) by source order. Opening the ... menu stretches both buttons to the menu height and squeezes them under one word per line.
+- Fix: 3 corrective rules appended to style.css restoring the approved r15 layout. No HTML/text/colour change.
+- Reproduced broken on live in emulated 360x740 touch Chrome (cacts 299x346, buttons 67x346); after fix: buttons 146x44, menu own row, menu buttons 147x44. Negative control: removing the fix rules reproduces the broken numbers. Before/after phone screenshots dark+light attached to the parent report.
+- Build bumped r194 (sw inv-v254). Phase 2b brand 6 (smasi) shipped in the same release.

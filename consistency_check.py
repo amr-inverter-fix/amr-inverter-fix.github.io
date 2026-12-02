@@ -35,6 +35,14 @@ for f in ['db_quality_report.json','retrieval_metrics.json','RELEASE_NOTES.md','
     if f not in HL and not hist.search(t): bad.append(f+' has no HISTORICAL banner')
 qc=json.load(open('db_quality_current.json'))
 if qc['total_records']!=n or qc['verification_counts']!={k:dbver.get(k,0) for k in 'VATCBN'} or sum(v['records'] for v in qc['per_source'].values())!=n: bad.append('db_quality_current.json does not match the data')
+# dedup guard (Master Directive 2026-12-02 section 2): no true duplicate records may exist.
+# A true duplicate = same brand AND same code AND same name. Fault/Warning pairs that share a
+# number (axpert F01/W01) differ by name and are legitimate; records whose manual lists no code
+# are compared by brand+name only. Shared generic step text across different faults is allowed.
+dup=db.execute("select source_id,lower(code),lower(name),count(*) c from faults where code<>'' group by 1,2,3 having c>1").fetchall()
+if dup: bad.append('duplicate brand+code+name records: %r'%(dup[:5],))
+dupnc=db.execute("select source_id,lower(name),count(*) c from faults where code='' group by 1,2 having c>1").fetchall()
+if dupnc: bad.append('duplicate no-code brand+name records: %r'%(dupnc[:5],))
 if bad:
     print('CONSISTENCY FAIL'); [print(' -',x) for x in bad]; sys.exit(1)
 print('CONSISTENCY OK records',n,'brands',b,dbver)

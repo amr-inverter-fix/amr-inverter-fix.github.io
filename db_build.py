@@ -21,9 +21,21 @@ meta = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 for k, s in snap['src'].items():
     extra = {x: s[x] for x in s if x not in known}
     db.execute('INSERT INTO sources VALUES(?,?,?,?,?,?,?,?)', (k, s['name'], s.get('doc'), s.get('url'), json.dumps(extra, ensure_ascii=False, sort_keys=True) if extra else None, meta.get(k, {}).get('manual_version'), meta.get(k, {}).get('manual_date'), meta.get(k, {}).get('basis')))
+# Optional per-record metadata overlay (fault_meta.json next to this script):
+# {"<source_id>": {"model": str, "records": {"<code>": {"page": str, "cause": str}}}}
+# Build FAILS on any overlay entry that does not match an existing (source_id, code) record.
+overlay_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fault_meta.json')
+overlay = json.load(open(overlay_path, encoding='utf-8')) if os.path.exists(overlay_path) else {}
+valid = {}
+for f in snap['faults']: valid.setdefault(f['b'], set()).add(f['c'])
+for sid, ov in overlay.items():
+    if sid not in valid: raise SystemExit('fault_meta overlay: unknown source ' + sid)
+    for code in ov.get('records', {}):
+        if code not in valid[sid]: raise SystemExit('fault_meta overlay: unknown code %s for %s' % (code, sid))
 for i, f in enumerate(snap['faults'], 1):
     uid = hashlib.sha1(('%s|%s|%s' % (f['b'], f['c'], f['n'])).encode('utf-8')).hexdigest()[:12]
-    db.execute('INSERT INTO faults(id,source_id,code,name,category,verification,has_aliases,uid,model_confirmed,review_method) VALUES(?,?,?,?,?,?,?,?,?,?)', (i, f['b'], f['c'], f['n'], f['k'], f['v'], 0 if f['a'] is None else 1, uid, 0, 'manual_comparison' if f['v'] == 'V' else None))
+    ov = overlay.get(f['b'], {}); rec = ov.get('records', {}).get(f['c'], {})
+    db.execute('INSERT INTO faults(id,source_id,code,name,category,verification,has_aliases,uid,model_confirmed,review_method,model,source_page,cause) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)', (i, f['b'], f['c'], f['n'], f['k'], f['v'], 0 if f['a'] is None else 1, uid, 0, 'manual_comparison' if f['v'] == 'V' else None, ov.get('model'), rec.get('page'), rec.get('cause')))
     for p, t in enumerate(f['s']): db.execute('INSERT INTO steps VALUES(?,?,?)', (i, p, t))
     for p, t in enumerate(f['a'] or []): db.execute('INSERT INTO aliases VALUES(?,?,?)', (i, p, t))
 db.commit(); db.execute('VACUUM'); db.close()

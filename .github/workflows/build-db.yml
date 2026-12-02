@@ -1,0 +1,46 @@
+name: build-db
+on:
+  push:
+    branches: [dev]
+    paths:
+      - '.github/workflows/build-db.yml'
+      - 'db_build.py'
+      - 'data*.js'
+      - 'verif.js'
+      - 'source_meta.json'
+      - 'fault_meta.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-db-dev
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify db
+        run: |
+          node db_export_js.js snapshot.json
+          python3 db_build.py snapshot.json inverterfix.db
+          python3 db_verify.py snapshot.json inverterfix.db
+      - name: Commit db
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inverterfix.db
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Release 2.163: rebuilt inverterfix.db (CI build from canonical sources)"
+          for i in 1 2 3; do
+            git pull --rebase origin dev && git push origin HEAD:dev && exit 0
+            sleep 5
+          done
+          echo "push failed after retries"; exit 1

@@ -1305,3 +1305,106 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Source and parsing as above. The 41 db codes are a subset of the alarm table's 63 readable codes (01-07, 09-12, 14-23, 28-30, 33, 49-59, 65-69); names match the Name column. Step texts rewritten (see above); cause filled for all 41 from the Description column verbatim; page citation on all 41.
 - Build: data2.js + fault_meta.json committed first; build-db bot rebuilt inverterfix.db from canonical sources; local db synced to the bot's bytes before reports; db_verify 0 mismatches; CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1433/2728 records; cause coverage 141 -> 182.
 - Commit note: the fault_meta.json commit (ed867b6f) carries an unrelated pre-filled editor draft title ("Update print statement from 'Hello' to 'Goodbye'") that the commit dialog kept; its content is exactly the intended fault_meta.json change (verified semantically identical to the reviewed local file). The same commit normalized the file's JSON indentation to 2 spaces.
+
+## 2026-12-02 - EG4 12kPV fix-text rewrite: 38 records from the official Troubleshooting & Maintenance Guide (parent-approved standing approval)
+
+- Source: EG4 12kPV Hybrid Inverter Troubleshooting & Maintenance Guide v1.2.8 (official eg4electronics.com PDF, 24 pages, text layer). Fault list in section 4.3.1 (printed pp. 10-11), alarm list in section 4.4 (printed pp. 12-13). Printed page = PDF page index - 1. Extraction transcribed from 150dpi page renders and every record then verified by an independent whitespace-insensitive containment check of all 38 meaning and troubleshooting texts against the PDF text layer (line-tolerance word grouping, upright-normal glyphs only); name/meaning consistency checked for all 38.
+- The guide gives no numeric codes; db records are name-keyed (fault_meta keys "name:<exact record name>"). db names = "<LCD name> - <meaning>"; the "(fault)"/"(alarm)" suffixes on the two PV short circuit records are db disambiguators (the guide has one PV short circuit row in each list); names unchanged.
+- Steps now carry the TROUBLESHOOTING cell verbatim, one step per record; numbered items keep the printed "(n.)" markers inside the single cell text. Cause field filled for all 38 from the MEANING column verbatim. Page citation on all 38 (printed 10 for faults, 11 for the parallel-system faults, 12-13 for alarms).
+- Removed from every record: the db-authored framing line "Shown on the LCD as a fault/alarm. <meaning>." (the meaning now lives in the cause field). 23 of 38 old step sets already contained the manual's troubleshooting text; the other 15 were paraphrased or edited (e.g. old EPS short circuit "to see if the fault remains" vs manual "to see if fault remains"; old PV volt high "Check if the PV string voltage" vs manual "Please check if the PV string voltage"; old EPS connect fault "are wired correctly" normalized the manual's printed "are wired. correctly." - the rewrite restores the manual's exact wording including the printed period, documented here).
+- Shared TROUBLESHOOTING cells kept as printed and shared per row group, as the guide prints them: M3 Rx failure/Model fault; EPS short circuit/EPS power reversed; Bus short circuit/Relay fault/M8 Tx failure/M3 Tx failure; Bus sample fault/Inconsistent/M8 Rx fault; LCD com failure/Fwm mismatch/Fan stuck.
+- db is a subset of the guide's lists: the fault list's 24 rows minus 9 the header note marks as not unambiguous in the extracted text (Model fault, Bus short circuit, Relay fault, Vbus over range, M8 Tx failure, M3 Tx failure, Bus sample fault, Inconsistent, M8 Rx fault) = the 15 db fault records; all 23 alarm-list rows are in the db. LCD-screen-only alarms without table rows (Auto test failure, Bat reversed, Trip by no AC, Trip by Fac/Vac abnormal, Trip by iso low, Alarm A) are not in the table and not added (no invented records).
+- Backup of data17.js before the rewrite: /tmp/data17.js.bak-eg4-20261202-233429 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- M3 Rx failure - M3 microprocessor fails to receive data from DSP: Shown on the LCD as a fault. M3 microprocessor fails to receive data from DSP.
+- M3 Rx failure - M3 microprocessor fails to receive data from DSP: Restart the inverter. If the error persists, contact the supplier.
+- EPS short circuit - Inverter detected short-circuit on load output terminals: Shown on the LCD as a fault. Inverter detected short-circuit on load output terminals.
+- EPS short circuit - Inverter detected short-circuit on load output terminals: Check if the L1, L2, and N wires are connected correctly at the inverter load output terminal.
+- EPS short circuit - Inverter detected short-circuit on load output terminals: Disconnect the load breaker to see if the fault remains. If the fault persists, contact the supplier.
+- EPS power reversed - Inverter detected power flowing into load terminal: Shown on the LCD as a fault. Inverter detected power flowing into load terminal.
+- EPS power reversed - Inverter detected power flowing into load terminal: Restart the inverter. If the fault persists, contact the supplier.
+- EPS connect fault - Load terminal and grid terminal are connected wired incorrectly or reversed: Shown on the LCD as a fault. Load terminal and grid terminal are connected wired incorrectly or reversed.
+- EPS connect fault - Load terminal and grid terminal are connected wired incorrectly or reversed: Check if the wires on load terminal and grid terminal are wired correctly. If the fault persists, contact the supplier.
+- PV volt high - PV voltage is too high: Shown on the LCD as a fault. PV voltage is too high.
+- PV volt high - PV voltage is too high: Check if the PV string voltage is within the inverter specification. If string voltage is within range and this fault persists, contact the supplier.
+- Hard over curr - Hardware level over current protection triggered: Shown on the LCD as a fault. Hardware level over current protection triggered.
+- Hard over curr - Hardware level over current protection triggered: Restart the inverter. If the fault persists, contact the supplier.
+- Neutral fault - Voltage between N and G is greater than 30V: Shown on the LCD as a fault. Voltage between N and G is greater than 30V.
+- Neutral fault - Voltage between N and G is greater than 30V: Ensure the neutral wire is connected correctly.
+- PV short circuit (fault) - Short circuit detected on PV input: Shown on the LCD as a fault. Short circuit detected on PV input.
+- PV short circuit (fault) - Short circuit detected on PV input: Disconnect all PV strings from the inverter. If the error persists, contact the supplier.
+- Temperature fault - Heat sink temperature too high: Shown on the LCD as a fault. Heat sink temperature too high.
+- Temperature fault - Heat sink temperature too high: Install the inverter in a place with good ventilation and no direct sunlight.
+- Temperature fault - Heat sink temperature too high: If the installation site is okay, check if the NTC connector inside the inverter is loose.
+- Para Comm error - Parallel communication abnormal: Shown on the LCD as a fault. Parallel communication abnormal.
+- Para Comm error - Parallel communication abnormal: Check whether the connection of the parallel cable is loose. Connect the parallel cable correctly.
+- Para Comm error - Parallel communication abnormal: Ensure the PIN status of the CAN communication cable from the first to the end inverter is connected correctly.
+- Para master loss - No Master in the parallel system: Shown on the LCD as a fault. No Master in the parallel system.
+- Para master loss - No Master in the parallel system: If a Master has been configured in the system, the fault will automatically be removed after the Master works.
+- Para master loss - No Master in the parallel system: If a Master has not been configured and there are only Slaves in the system, set the Master first. For a single-unit system, set the inverter role as "1 phase Master".
+- Para rating Diff - Rated power of parallel inverters is inconsistent: Shown on the LCD as a fault. Rated power of parallel inverters is inconsistent.
+- Para rating Diff - Rated power of parallel inverters is inconsistent: Confirm that the rated power of all inverters is the same.
+- Para Phase set error - Incorrect setting of phase in parallel: Shown on the LCD as a fault. Incorrect setting of phase in parallel.
+- Para Phase set error - Incorrect setting of phase in parallel: First confirm the wiring for the parallel system is correct. Once verified, connect each inverter to the grid. The system will automatically detect the phase sequence and the fault resolves automatically after that. If the fault persists, contact the supplier.
+- Para Gen in Accord - Inconsistent generator connection in parallel: Shown on the LCD as a fault. Inconsistent generator connection in parallel.
+- Para Gen in Accord - Inconsistent generator connection in parallel: Some inverters are connected to generators and some are not. Confirm all inverters in parallel are connected to a common generator output, or none are connected to generators.
+- Para sync loss - Parallel inverter fault: Shown on the LCD as a fault. Parallel inverter fault.
+- Para sync loss - Parallel inverter fault: Restart the inverter. If the fault persists, contact the supplier.
+- Bat com failure - Inverter fails to communicate with battery: Shown on the LCD as an alarm. Inverter fails to communicate with battery.
+- Bat com failure - Inverter fails to communicate with battery: Check if the communication cable pinout is correct, and if the correct battery brand is selected on the inverter LCD. If all is correct but the alarm persists, contact the supplier.
+- AFCI com failure - Inverter fails to communicate with AFCI module: Shown on the LCD as an alarm. Inverter fails to communicate with AFCI module.
+- AFCI com failure - Inverter fails to communicate with AFCI module: Restart inverter. If the error continues, contact the supplier.
+- AFCI high - PV arc fault is detected: Shown on the LCD as an alarm. PV arc fault is detected.
+- AFCI high - PV arc fault is detected: Check each PV string for correct open-circuit voltage and short-circuit current. If the PV strings are in good condition, clear the alarm on the inverter LCD.
+- Meter com failure - Inverter fails to communicate with the meter: Shown on the LCD as an alarm. Inverter fails to communicate with the meter.
+- Meter com failure - Inverter fails to communicate with the meter: Check if the communication cable is connected correctly and in good working condition. Restart inverter. If the alarm persists, contact the supplier.
+- Bat Fault - Battery cannot charge or discharge: Shown on the LCD as an alarm. Battery cannot charge or discharge.
+- Bat Fault - Battery cannot charge or discharge: Check the battery communication cable for correct pinout on both inverter and battery end.
+- Bat Fault - Battery cannot charge or discharge: Check if an incorrect battery brand is selected.
+- Bat Fault - Battery cannot charge or discharge: Check if there is a fault on the battery indicator. If there is, contact the battery supplier.
+- LCD com failure - LCD fails to communicate with M3 microprocessor: Shown on the LCD as an alarm. LCD fails to communicate with M3 microprocessor.
+- LCD com failure - LCD fails to communicate with M3 microprocessor: Restart the inverter. If the fault still occurs, contact the supplier.
+- Fwm mismatch - Firmware version mismatch between the microprocessors: Shown on the LCD as an alarm. Firmware version mismatch between the microprocessors.
+- Fwm mismatch - Firmware version mismatch between the microprocessors: Restart the inverter. If the fault still occurs, contact the supplier.
+- Fan stuck - Cooling fan(s) are stuck: Shown on the LCD as an alarm. Cooling fan(s) are stuck.
+- Fan stuck - Cooling fan(s) are stuck: Restart the inverter. If the fault still occurs, contact the supplier.
+- Trip by GFCI high - Inverter detected leakage current on AC side: Shown on the LCD as an alarm. Inverter detected leakage current on AC side.
+- Trip by GFCI high - Inverter detected leakage current on AC side: Check if there is a ground fault on grid and load side.
+- Trip by GFCI high - Inverter detected leakage current on AC side: Restart inverter. If the alarm persists, contact the supplier.
+- Trip by dci high - Inverter detected high DC injection current on Grid terminal: Shown on the LCD as an alarm. Inverter detected high DC injection current on Grid terminal.
+- Trip by dci high - Inverter detected high DC injection current on Grid terminal: Restart inverter. If the alarm persists, contact the supplier.
+- PV short circuit (alarm) - Inverter detected a short circuit in PV input: Shown on the LCD as an alarm. Inverter detected a short circuit in PV input.
+- PV short circuit (alarm) - Inverter detected a short circuit in PV input: Check whether each PV string is connected correctly.
+- PV short circuit (alarm) - Inverter detected a short circuit in PV input: Restart inverter. If the alarm persists, contact the supplier.
+- GFCI module fault - GFCI module is abnormal: Shown on the LCD as an alarm. GFCI module is abnormal.
+- GFCI module fault - GFCI module is abnormal: Restart inverter. If the alarm persists, contact the supplier.
+- Bat volt high - Battery voltage too high: Shown on the LCD as an alarm. Battery voltage too high.
+- Bat volt high - Battery voltage too high: Check whether the battery voltage exceeds 59.9V; battery voltage should be within inverter specification.
+- Bat volt low - Battery voltage too low: Shown on the LCD as an alarm. Battery voltage too low.
+- Bat volt low - Battery voltage too low: Check whether the battery voltage is under 40V; battery voltage should be within inverter specification.
+- Bat open - Battery is disconnected from inverter: Shown on the LCD as an alarm. Battery is disconnected from inverter.
+- Bat open - Battery is disconnected from inverter: Check battery breaker or battery fuse. Reconnect as needed.
+- Off-grid overload - Overload on Load terminal: Shown on the LCD as an alarm. Overload on Load terminal.
+- Off-grid overload - Overload on Load terminal: Check if load power on inverter LOAD terminal is within inverter specification.
+- Off-grid overvolt - Load voltage is too high: Shown on the LCD as an alarm. Load voltage is too high.
+- Off-grid overvolt - Load voltage is too high: Restart inverter. If the alarm persists, contact the supplier.
+- Meter reversed - Meter connection is reversed: Shown on the LCD as an alarm. Meter connection is reversed.
+- Meter reversed - Meter connection is reversed: Check if the meter communication cable is connected correctly on the inverter and meter sides.
+- Off-grid dcv high - High DC voltage component on load output when running off-grid: Shown on the LCD as an alarm. High DC voltage component on load output when running off-grid.
+- Off-grid dcv high - High DC voltage component on load output when running off-grid: Restart inverter. If the alarm persists, contact the supplier.
+- RSD Active - Rapid shutdown activated: Shown on the LCD as an alarm. Rapid shutdown activated.
+- RSD Active - Rapid shutdown activated: Check if the RSD switch is pressed.
+- Para phase loss - Phase losing in parallel system: Shown on the LCD as an alarm. Phase losing in parallel system.
+- Para phase loss - Phase losing in parallel system: Confirm that the wiring of the inverter is correct. If the Master is set to 3-phase Master, the number of parallel inverters must be 3 or more (grid input of each inverter connected to Grid L1, L2, L3).
+- Para phase loss - Phase losing in parallel system: If the Master is set to 2x 208 Master, the number of parallel inverters must be 2 or more (grid input of each inverter connected to Grid L1, L2, L3).
+- Para no BM set - Master is not set in the parallel system: Shown on the LCD as an alarm. Master is not set in the parallel system.
+- Para no BM set - Master is not set in the parallel system: Set one of the inverters in the parallel system as the Master.
+- Para multi BM set - Multiple Primaries have been set in the parallel system: Shown on the LCD as an alarm. Multiple Primaries have been set in the parallel system.
+- Para multi BM set - Multiple Primaries have been set in the parallel system: At least two inverters are set as the Master. Keep one Master and set the other as Slave.
+
+## 2026-12-02 - Phase 2b brand 26/64: EG4 12kPV (eg4, 38 records)
+
+- Source and parsing as above. All 38 db records map to the guide's fault/alarm list rows (15 faults of 24 rows, 23 alarms = the full alarm list); names match the LCD names with the meaning appended. Step texts rewritten (see above); cause filled for all 38 from the MEANING column verbatim; page citation on all 38 (printed 10-13). fault_meta entry name-keyed (the guide gives no numeric codes).
+- Build: data17.js + fault_meta.json committed first; build-db bot rebuilt inverterfix.db from canonical sources; local db synced to the bot's bytes before reports; db_verify 0 mismatches; CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1471/2728 records; cause coverage 182 -> 220.

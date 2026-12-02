@@ -5336,5 +5336,153 @@
         "cause": "Meter connection reversed"
       }
     }
+  },
+  "solaxg2": {
+    "records": {
+      "name:TzFault: Over Current Fault": {
+        "page": "82",
+        "cause": "Over Current Fault."
+      },
+      "name:GridLostFault: Grid Lost Fault": {
+        "page": "82",
+        "cause": "Grid Lost Fault."
+      },
+      "name:GridVoltFault: Grid Voltage Out of Range": {
+        "page": "82",
+        "cause": "Grid Voltage Out of Range."
+      },
+      "name:GridFreqFault: Grid Frequency Out of Range": {
+        "page": "83",
+        "cause": "Grid Frequency Out of Range."
+      },
+      "name:PvVoltFault: PV Voltage Fault": {
+        "page": "83",
+        "cause": "PV Voltage Fault."
+      },
+      "name:BusVoltFault: DC Bus Voltage Out of Normal Range": {
+        "page": "83",
+        "cause": "DC Bus Voltage Out of Normal Range."
+      },
+      "name:GridVolt10MFault: Grid Overvoltage for Ten Minutes Fault": {
+        "page": "83",
+        "cause": "Grid Overvoltage for Ten Minutes Fault."
+      },
+      "name:DcInjOcp: DCI Overcurrent Protection Fault": {
+        "page": "83",
+        "cause": "DCI Overcurrent Protection Fault."
+      },
+      "name:HardLimitFault: Hard Limit Fault (in Australian standard)": {
+        "page": "83",
+        "cause": "Hard Limit Fault (in Australian standard)."
+      },
+      "name:SW OCP Fault: Software Overcurrent Protection Fault": {
+        "page": "83",
+        "cause": "Software Overcurrent Protection Fault."
+      },
+      "name:ResidualOCP: Overcurrent Protection Fault": {
+        "page": "83",
+        "cause": "Overcurrent Protection Fault."
+      },
+      "name:IsoFault: Isolation Fault": {
+        "page": "83",
+        "cause": "Isolation Fault."
+      },
+      "name:OverTempFault: Over Temperature Fault": {
+        "page": "83",
+        "cause": "Over Temperature Fault."
+      },
+      "name:LowTempFault: Low Temperature Fault": {
+        "page": "83",
+        "cause": "Low Temperature Fault."
+      },
+      "name:InternalComFault: Internal Communication Fault": {
+        "page": "84",
+        "cause": "Internal Communication Fault."
+      },
+      "name:FanFault: Fan Fault": {
+        "page": "84",
+        "cause": "Fan Fault."
+      },
+      "name:AcTerminalOTP: AC Terminal Overtemperature Fault": {
+        "page": "84",
+        "cause": "AC Terminal Overtemperature Fault."
+      },
+      "name:EepromFault: DSP EEPROM Fault": {
+        "page": "84",
+        "cause": "DSP EEPROM Fault."
+      },
+      "name:RcDeviceFault: Residual Current Device Fault": {
+        "page": "84",
+        "cause": "Residual Current Device Fault."
+      },
+      "name:PvConnDirFault: PV Direction Fault": {
+        "page": "84",
+        "cause": "PV Direction Fault."
+      },
+      "name:GridRelayFault: Relay Fault": {
+        "page": "84",
+        "cause": "Relay Fault."
+      },
+      "name:OtherDeviceFault: Model Incorrectly Set Fault": {
+        "page": "84",
+        "cause": "Model Incorrectly Set Fault."
+      },
+      "name:Mgr EEPROM Fault: ARM EEPROM Fault": {
+        "page": "84",
+        "cause": "ARM EEPROM Fault."
+      },
+      "name:Meter Fault: Meter Fault": {
+        "page": "84",
+        "cause": "Meter Fault."
+      },
+      "name:Fan1 Warning: External Fan 1 Abnormal Warning": {
+        "page": "84",
+        "cause": "External Fan 1 Abnormal Warning."
+      },
+      "name:Fan2 Warning: External Fan 2 Abnormal Warning": {
+        "page": "84",
+        "cause": "External Fan 2 Abnormal Warning."
+      },
+      "name:PowerTypeFault: Power Type Fault": {
+        "page": "85",
+        "cause": "Power Type Fault."
+      },
+      "name:Arc Fault: Arc Fault": {
+        "page": "85",
+        "cause": "Arc Fault."
+      },
+      "name:ArcHW_Fault: Arc Communication Lost Fault": {
+        "page": "85",
+        "cause": "Arc Communication Lost Fault."
+      },
+      "name:ArcSelfTestFault: Arc Self-check Fault": {
+        "page": "85",
+        "cause": "Arc Self-check Fault."
+      },
+      "name:Screen not on": {
+        "page": "85"
+      },
+      "name:Abnormal sound on fan": {
+        "page": "85"
+      },
+      "name:Screen on but no content display": {
+        "page": "85"
+      },
+      "name:LCD screen stuck in Waiting state": {
+        "page": "85"
+      },
+      "name:No readings on Load (on App or Web)": {
+        "page": "85"
+      },
+      "name:No readings on Grid (on App or Web)": {
+        "page": "85"
+      },
+      "name:No Feedin data (on App or Web)": {
+        "page": "86"
+      },
+      "name:No data on App or Web": {
+        "page": "86"
+      }
+    }
   }
       }

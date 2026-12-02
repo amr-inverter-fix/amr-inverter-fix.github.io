@@ -1408,3 +1408,71 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 
 - Source and parsing as above. All 38 db records map to the guide's fault/alarm list rows (15 faults of 24 rows, 23 alarms = the full alarm list); names match the LCD names with the meaning appended. Step texts rewritten (see above); cause filled for all 38 from the MEANING column verbatim; page citation on all 38 (printed 10-13). fault_meta entry name-keyed (the guide gives no numeric codes).
 - Build: data17.js + fault_meta.json committed first; build-db bot rebuilt inverterfix.db from canonical sources; local db synced to the bot's bytes before reports; db_verify 0 mismatches; CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1471/2728 records; cause coverage 182 -> 220.
+
+## 2026-12-03 - LuxPower LXP 3-6K fix-text rewrite: 38 records from the official user manual (Phase 2b standing rewrite standard)
+
+- Source: LuxPower LXP 3-6K hybrid user manual 2024-08-28 (official luxpowertek.com PDF, 56 pages, text layer). Section 6.1.3 Troubleshooting Based On LCD Displays, table Code | Description | LCD Display | Trouble shooting, printed pp. 42-44. Printed page = PDF page index - 3. Extraction by pdfplumber word positions with midpoint row bands and per-table column cuts (the W table's LCD Display column extends past the E table's, per-page cuts used), verified against 150dpi page renders and an independent whitespace-insensitive containment check of all 38 description and trouble-shooting texts against the text layer (0 failures).
+- Steps now carry the Trouble shooting cell verbatim, one step per record. Cause field filled for all 38 from the Description column verbatim. Page citation on all 38 (E-codes printed 42-43, W-codes printed 44).
+- All 38 old step texts were paraphrases (0 of 38 contained the manual's wording, e.g. old E000 "Restart the inverter. If the error still exists, contact us." vs manual "Restart inverter, if the error still exist, contact us"). Removed: 16 db-authored "Qualified technician only: switching or disconnecting is not for self-service." lines (not from the manual).
+- Manual quirks kept verbatim and documented: "fault1" (E000, no space); "voltageis" (E021, no space); "at less." (E010, printed for "at least"); "manufactyre" (W004, printed for "manufacture"); "have choose" (W000); "subordinates. and balance resistor" (E009, printed period); "triphase" (E015); E001 Model fault's remedy is the CAN-cable check and E008 Parallel CAN fault's remedy is the model reset - the remedies read swapped in the manual itself and are kept exactly as printed.
+- db codes == the manual table's 38 codes exactly (E000-E031 partial list per the manual, W000-W030); names match the Description column. Backup of data.js before the rewrite: /tmp/data.js.bak-lux-20261202-235833 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- E000: Restart the inverter. If the error still exists, contact us.
+- E000: Qualified technician only: switching or disconnecting is not for self-service.
+- E001: Check the parallel CAN cables between the inverters, and that the balance resistor is in the right place.
+- E008: Reset the model. Check that the safety standard switch is in the right place.
+- E009: Check the parallel CAN cables between primary and subordinates, and the balance resistor.
+- E009: Check whether the parallel system lacks a primary inverter, and reconfigure a primary.
+- E010: Check whether the parallel system has two or more primaries.
+- E010: Only one primary is allowed. Reconfigure the others as subordinates.
+- E011: Check the AC connection between the parallel inverters.
+- E012: Check the UPS L, N connection.
+- E012: Disconnect the UPS connector. If the error still exists, contact us.
+- E012: Qualified technician only: switching or disconnecting is not for self-service.
+- E013: Restart the inverter. If the error still exists, contact us.
+- E013: Qualified technician only: switching or disconnecting is not for self-service.
+- E015: Check the AC connection between the three-phase parallel system.
+- E016: Restart the inverter. If the error still exists, please contact us.
+- E016: Qualified technician only: switching or disconnecting is not for self-service.
+- E017: Restart the inverter. If the error still exists, please contact us.
+- E017: Qualified technician only: switching or disconnecting is not for self-service.
+- E018: Restart the inverter. If the error still exists, please contact us.
+- E018: Qualified technician only: switching or disconnecting is not for self-service.
+- E019: Wait for the inverter to restart automatically. If this error repeats several times, please contact us.
+- E020: Check the UPS and AC connections.
+- E021: Check the PV input connection and whether the PV voltage is within range.
+- E022: Restart the inverter. If the error still exists, please contact us.
+- E022: Qualified technician only: switching or disconnecting is not for self-service.
+- E023: Check the neutral connection.
+- E024: Disconnect both PV connections. If the error still exists, contact us.
+- E024: Qualified technician only: switching or disconnecting is not for self-service.
+- E025: Check the NTC connection.
+- E026: Restart the inverter. If the error still exists, please contact us.
+- E026: Qualified technician only: switching or disconnecting is not for self-service.
+- E027: Restart the inverter. If the error still exists, please contact us.
+- E027: Qualified technician only: switching or disconnecting is not for self-service.
+- E031: Restart the inverter. If the error still exists, please contact us.
+- E031: Qualified technician only: switching or disconnecting is not for self-service.
+- W000: Check that the communication cable is right and the right battery brand is chosen. If the warning still exists, contact us.
+- W003: Fix the communication cable. If the warning still exists, contact us.
+- W004: Restart the battery. If the warning still exists, please contact us and the battery manufacturer.
+- W004: Qualified technician only: switching or disconnecting is not for self-service.
+- W005: Restart the inverter. If the warning still exists, please contact us.
+- W005: Qualified technician only: switching or disconnecting is not for self-service.
+- W016: Check the AC connection.
+- W017: Check the AC grid voltage.
+- W018: Check the AC grid frequency.
+- W020: Restart the inverter. If the error still exists, please contact us.
+- W020: Qualified technician only: switching or disconnecting is not for self-service.
+- W021: Restart the inverter. If the error still exists, please contact us.
+- W021: Qualified technician only: switching or disconnecting is not for self-service.
+- W022: Restart the inverter. If the error still exists, please contact us.
+- W022: Qualified technician only: switching or disconnecting is not for self-service.
+- W023: Check and fix the PV input connection.
+- W025: Check and fix the battery connection.
+- W026: Check and fix the battery connection.
+- W027: Check and fix the battery connection.
+- W028: Check and adjust the UPS load.
+- W030: Check and fix the meter connection.

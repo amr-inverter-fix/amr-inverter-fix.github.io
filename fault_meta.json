@@ -1195,5 +1195,374 @@
     "page": "135"
    }
   }
+ },
+ "zcs": {
+  "model": "3PH HYD5000-HYD20000-ZSS",
+  "evidence": "ZCS Azzurro User's Manual 3PH HYD5000-HYD20000-ZSS Rev. 1.4, section 6 Troubleshooting (Code/Name/Description/Solution table), printed pp. 229-236; footer 'N/287' gives printed page = PDF page - 1 (verified on all 8 table pages, PDF 230-237). Three codes (ID001, ID005, ID042) also appear in a section 3.3.3 event-list display example on PDF p. 220; mapped from the troubleshooting table only. cause left empty: the table has no cause column (Code/Name/Description/Solution only; Description is the error text, not a cause).",
+  "records": {
+   "ID001": {
+    "page": "229"
+   },
+   "ID002": {
+    "page": "229"
+   },
+   "ID003": {
+    "page": "229"
+   },
+   "ID004": {
+    "page": "229"
+   },
+   "ID005": {
+    "page": "229"
+   },
+   "ID006": {
+    "page": "229"
+   },
+   "ID007": {
+    "page": "229"
+   },
+   "ID008": {
+    "page": "229"
+   },
+   "ID009": {
+    "page": "229"
+   },
+   "ID010": {
+    "page": "229"
+   },
+   "ID011": {
+    "page": "229"
+   },
+   "ID012": {
+    "page": "229"
+   },
+   "ID017": {
+    "page": "229"
+   },
+   "ID018": {
+    "page": "230"
+   },
+   "ID019": {
+    "page": "230"
+   },
+   "ID020": {
+    "page": "230"
+   },
+   "ID021": {
+    "page": "230"
+   },
+   "ID022": {
+    "page": "230"
+   },
+   "ID023": {
+    "page": "230"
+   },
+   "ID024": {
+    "page": "230"
+   },
+   "ID029": {
+    "page": "230"
+   },
+   "ID030": {
+    "page": "230"
+   },
+   "ID033": {
+    "page": "230"
+   },
+   "ID034": {
+    "page": "230"
+   },
+   "ID035": {
+    "page": "230"
+   },
+   "ID036": {
+    "page": "230"
+   },
+   "ID037": {
+    "page": "230"
+   },
+   "ID038": {
+    "page": "230"
+   },
+   "ID041": {
+    "page": "230"
+   },
+   "ID042": {
+    "page": "230"
+   },
+   "ID043": {
+    "page": "230"
+   },
+   "ID044": {
+    "page": "231"
+   },
+   "ID045": {
+    "page": "231"
+   },
+   "ID047": {
+    "page": "231"
+   },
+   "ID049": {
+    "page": "231"
+   },
+   "ID050": {
+    "page": "231"
+   },
+   "ID051": {
+    "page": "231"
+   },
+   "ID052": {
+    "page": "231"
+   },
+   "ID053": {
+    "page": "231"
+   },
+   "ID054": {
+    "page": "231"
+   },
+   "ID055": {
+    "page": "231"
+   },
+   "ID057": {
+    "page": "231"
+   },
+   "ID058": {
+    "page": "231"
+   },
+   "ID059": {
+    "page": "231"
+   },
+   "ID060": {
+    "page": "231"
+   },
+   "ID061": {
+    "page": "231"
+   },
+   "ID065": {
+    "page": "231"
+   },
+   "ID066": {
+    "page": "232"
+   },
+   "ID067": {
+    "page": "232"
+   },
+   "ID068": {
+    "page": "232"
+   },
+   "ID069": {
+    "page": "232"
+   },
+   "ID070": {
+    "page": "232"
+   },
+   "ID071": {
+    "page": "232"
+   },
+   "ID072": {
+    "page": "232"
+   },
+   "ID073": {
+    "page": "232"
+   },
+   "ID081": {
+    "page": "232"
+   },
+   "ID082": {
+    "page": "232"
+   },
+   "ID083": {
+    "page": "232"
+   },
+   "ID084": {
+    "page": "232"
+   },
+   "ID085": {
+    "page": "233"
+   },
+   "ID086": {
+    "page": "233"
+   },
+   "ID087": {
+    "page": "233"
+   },
+   "ID088": {
+    "page": "233"
+   },
+   "ID097": {
+    "page": "233"
+   },
+   "ID098": {
+    "page": "233"
+   },
+   "ID099": {
+    "page": "233"
+   },
+   "ID100": {
+    "page": "233"
+   },
+   "ID102": {
+    "page": "233"
+   },
+   "ID103": {
+    "page": "233"
+   },
+   "ID110": {
+    "page": "233"
+   },
+   "ID111": {
+    "page": "233"
+   },
+   "ID112": {
+    "page": "233"
+   },
+   "ID113": {
+    "page": "233"
+   },
+   "ID114": {
+    "page": "233"
+   },
+   "ID115": {
+    "page": "234"
+   },
+   "ID116": {
+    "page": "234"
+   },
+   "ID117": {
+    "page": "234"
+   },
+   "ID124": {
+    "page": "234"
+   },
+   "ID125": {
+    "page": "234"
+   },
+   "ID129": {
+    "page": "234"
+   },
+   "ID130": {
+    "page": "234"
+   },
+   "ID131": {
+    "page": "234"
+   },
+   "ID132": {
+    "page": "234"
+   },
+   "ID133": {
+    "page": "234"
+   },
+   "ID134": {
+    "page": "234"
+   },
+   "ID135": {
+    "page": "234"
+   },
+   "ID137": {
+    "page": "234"
+   },
+   "ID138": {
+    "page": "234"
+   },
+   "ID139": {
+    "page": "234"
+   },
+   "ID140": {
+    "page": "234"
+   },
+   "ID141": {
+    "page": "234"
+   },
+   "ID145": {
+    "page": "234"
+   },
+   "ID146": {
+    "page": "234"
+   },
+   "ID147": {
+    "page": "235"
+   },
+   "ID148": {
+    "page": "235"
+   },
+   "ID149": {
+    "page": "235"
+   },
+   "ID150": {
+    "page": "235"
+   },
+   "ID153": {
+    "page": "235"
+   },
+   "ID154": {
+    "page": "235"
+   },
+   "ID155": {
+    "page": "235"
+   },
+   "ID156": {
+    "page": "235"
+   },
+   "ID157": {
+    "page": "235"
+   },
+   "ID158": {
+    "page": "235"
+   },
+   "ID161": {
+    "page": "235"
+   },
+   "ID162": {
+    "page": "236"
+   },
+   "ID163": {
+    "page": "236"
+   },
+   "ID165": {
+    "page": "236"
+   },
+   "ID166": {
+    "page": "236"
+   },
+   "ID167": {
+    "page": "236"
+   },
+   "ID169": {
+    "page": "236"
+   },
+   "ID170": {
+    "page": "236"
+   },
+   "ID171": {
+    "page": "236"
+   },
+   "ID172": {
+    "page": "236"
+   },
+   "ID173": {
+    "page": "236"
+   },
+   "ID174": {
+    "page": "236"
+   },
+   "ID177": {
+    "page": "236"
+   },
+   "ID178": {
+    "page": "236"
+   },
+   "ID179": {
+    "page": "236"
+   },
+   "ID180": {
+    "page": "236"
+   },
+   "ID181": {
+    "page": "236"
+   },
+   "ID182": {
+    "page": "236"
+   }
+  }
  }
 }

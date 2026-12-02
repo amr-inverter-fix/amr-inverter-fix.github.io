@@ -484,3 +484,12 @@ html[data-theme=dark] .cacts .linkbtn{background:var(--surface2);color:var(--tex
 
 .grp{margin:10px 0 4px;padding:6px 10px;border-radius:8px;font-size:.9rem}.grp-ok{background:rgba(46,160,67,.12)}.grp-approx{background:rgba(214,158,46,.15)}
 html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}
+/* fix 2026-12-02: result-card actions broke on phone (letters stacked, full-height green bar).
+   Cause: the design-system-v2 rules (.cacts{flex-wrap:nowrap} and flex basis 110px) override the
+   r15 mobile fix (flex-wrap:wrap, basis 140px) and win by source order. With nowrap the opened
+   more-menu cannot wrap to its own line, so the single flex line stretches both buttons to the
+   menu's full height and squeezes them below one word per line.
+   Restore the approved r15 layout: wrapping row, 140px basis, opened menu takes its own full row. */
+.cacts{flex-wrap:wrap}
+.cacts .sharebtn,.cacts .linkbtn{flex:1 1 140px}
+.cacts .more[open]{flex:1 1 100%;order:5}

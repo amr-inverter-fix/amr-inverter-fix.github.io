@@ -16,13 +16,30 @@ ROOT = Path(__file__).resolve().parent
 REPORT = ROOT / 'retrieval_metrics.json'
 
 
+def _canonical_db_bytes(path):
+    # Byte-identical content hash for the db: sqlite file bytes may differ across builds
+    # (sqlite version), so hash the canonical row content in fixed order instead.
+    import sqlite3
+    db = sqlite3.connect(str(path))
+    out = []
+    for table, cols in (('sources', 'source_id,name,doc,url,extra,manual_version,manual_date,meta_basis'),
+                        ('faults', 'id,source_id,code,name,category,cause,model,source_page,verification,has_aliases,uid,model_confirmed,review_method'),
+                        ('steps', 'fault_id,pos,text'),
+                        ('aliases', 'fault_id,pos,alias')):
+        for row in db.execute('SELECT %s FROM %s ORDER BY 1,2' % (cols, table)):
+            out.append(repr(row))
+    db.close()
+    return ('\n'.join(out)).encode('utf-8')
+
+
 def inputs_fingerprint(root=ROOT):
-    names = sorted(set(['app.js', 'index.html', 'dbload.js', 'inverterfix.db', 'steps-ar.js', 'retrieval_metrics_gen.js',
+    names = sorted(set(['app.js', 'index.html', 'dbload.js', 'steps-ar.js', 'retrieval_metrics_gen.js',
                         'retrieval_report.py', 'verif.js', 'source_meta.json']
                        + [p.name for p in root.glob('data*.js')]))
     h = hashlib.sha256()
     for name in names:
         h.update(name.encode() + b'\0' + (root / name).read_bytes() + b'\0')
+    h.update(b'inverterfix.db\0' + _canonical_db_bytes(root / 'inverterfix.db') + b'\0')
     return h.hexdigest()
 
 

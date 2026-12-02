@@ -2144,244 +2144,460 @@
   "evidence": "UNO-DM-1.2/2.0/3.0/3.3/4.0/4.6/5.0-TL-PLUS string inverters Product manual EN-Rev F (M000036FG), footer 'EFFECTIVE 21/05/2019' (fimer.com official download), chapter 8 Maintenance, table 'Alarm Messages of the Inverter' (columns: Code on display / Error message / Signal | Name of Alarm and Cause | Solution), printed pp. 173-181. Printed page = PDF page (offset 0; footers verified on every table page 173-181 and the TOC). All 80 db codes verified present in this table only (codes E029-E034 also appear in a display-menu example elsewhere in the manual - ignored). Names and solutions compared record by record; manual prints some codes on this table without the leading dash (e.g. ' E046'). cause left empty: the cause text is inside the combined 'Name of Alarm and Cause' column, not a separate column.",
   "records": {
    "R-Iso Low / Ground Fault": {
-    "source_page": "173"
+    "page": "173"
    },
    "SET COUNTRY / NO NATION": {
-    "source_page": "173"
+    "page": "173"
    },
    "Missing Grid": {
-    "source_page": "173"
+    "page": "173"
    },
    "Memory fail": {
-    "source_page": "173"
+    "page": "173"
    },
    "Waiting Sun": {
-    "source_page": "173"
+    "page": "173"
    },
    "W001": {
-    "source_page": "173"
+    "page": "173"
    },
    "W002": {
-    "source_page": "173"
+    "page": "173"
    },
    "W003": {
-    "source_page": "174"
+    "page": "174"
    },
    "W004": {
-    "source_page": "174"
+    "page": "174"
    },
    "W005": {
-    "source_page": "174"
+    "page": "174"
    },
    "W006": {
-    "source_page": "174"
+    "page": "174"
    },
    "W007": {
-    "source_page": "174"
+    "page": "174"
    },
    "W010": {
-    "source_page": "174"
+    "page": "174"
    },
    "W011": {
-    "source_page": "175"
+    "page": "175"
    },
    "W012": {
-    "source_page": "175"
+    "page": "175"
    },
    "W013": {
-    "source_page": "175"
+    "page": "175"
    },
    "W015": {
-    "source_page": "175"
+    "page": "175"
    },
    "W017": {
-    "source_page": "175"
+    "page": "175"
    },
    "W018": {
-    "source_page": "175"
+    "page": "175"
    },
    "W019": {
-    "source_page": "175"
+    "page": "175"
    },
    "W022": {
-    "source_page": "175"
+    "page": "175"
    },
    "W023": {
-    "source_page": "175"
+    "page": "175"
    },
    "W024": {
-    "source_page": "175"
+    "page": "175"
    },
    "W026": {
-    "source_page": "176"
+    "page": "176"
    },
    "W027": {
-    "source_page": "176"
+    "page": "176"
    },
    "W046": {
-    "source_page": "176"
+    "page": "176"
    },
    "W047": {
-    "source_page": "176"
+    "page": "176"
    },
    "W048": {
-    "source_page": "176"
+    "page": "176"
    },
    "W049": {
-    "source_page": "176"
+    "page": "176"
    },
    "W058": {
-    "source_page": "176"
+    "page": "176"
    },
    "E001": {
-    "source_page": "176"
+    "page": "176"
    },
    "E002": {
-    "source_page": "176"
+    "page": "176"
    },
    "E003": {
-    "source_page": "176"
+    "page": "176"
    },
    "E004": {
-    "source_page": "176"
+    "page": "176"
    },
    "E005": {
-    "source_page": "177"
+    "page": "177"
    },
    "E006": {
-    "source_page": "177"
+    "page": "177"
    },
    "E007": {
-    "source_page": "177"
+    "page": "177"
    },
    "E009": {
-    "source_page": "177"
+    "page": "177"
    },
    "E010": {
-    "source_page": "177"
+    "page": "177"
    },
    "E011": {
-    "source_page": "177"
+    "page": "177"
    },
    "E012": {
-    "source_page": "177"
+    "page": "177"
    },
    "E013": {
-    "source_page": "177"
+    "page": "177"
    },
    "E014": {
-    "source_page": "177"
+    "page": "177"
    },
    "E015": {
-    "source_page": "177"
+    "page": "177"
    },
    "E016": {
-    "source_page": "177"
+    "page": "177"
    },
    "E017": {
-    "source_page": "177"
+    "page": "177"
    },
    "E018": {
-    "source_page": "178"
+    "page": "178"
    },
    "E019": {
-    "source_page": "178"
+    "page": "178"
    },
    "E020": {
-    "source_page": "178"
+    "page": "178"
    },
    "E021": {
-    "source_page": "178"
+    "page": "178"
    },
    "E022": {
-    "source_page": "178"
+    "page": "178"
    },
    "E023": {
-    "source_page": "178"
+    "page": "178"
    },
    "E024": {
-    "source_page": "178"
+    "page": "178"
    },
    "E025": {
-    "source_page": "179"
+    "page": "179"
    },
    "E026": {
-    "source_page": "179"
+    "page": "179"
    },
    "E027": {
-    "source_page": "179"
+    "page": "179"
    },
    "E028": {
-    "source_page": "179"
+    "page": "179"
    },
    "E029": {
-    "source_page": "179"
+    "page": "179"
    },
    "E030": {
-    "source_page": "179"
+    "page": "179"
    },
    "E031": {
-    "source_page": "179"
+    "page": "179"
    },
    "E032": {
-    "source_page": "179"
+    "page": "179"
    },
    "E033": {
-    "source_page": "179"
+    "page": "179"
    },
    "E034": {
-    "source_page": "179"
+    "page": "179"
    },
    "E035": {
-    "source_page": "179"
+    "page": "179"
    },
    "E036": {
-    "source_page": "180"
+    "page": "180"
    },
    "E046": {
-    "source_page": "180"
+    "page": "180"
    },
    "E049": {
-    "source_page": "180"
+    "page": "180"
    },
    "E050": {
-    "source_page": "180"
+    "page": "180"
    },
    "E053": {
-    "source_page": "180"
+    "page": "180"
    },
    "E054": {
-    "source_page": "180"
+    "page": "180"
    },
    "E055": {
-    "source_page": "180"
+    "page": "180"
    },
    "E056": {
-    "source_page": "180"
+    "page": "180"
    },
    "E057": {
-    "source_page": "180"
+    "page": "180"
    },
    "E058": {
-    "source_page": "180"
+    "page": "180"
    },
    "E077": {
-    "source_page": "180"
+    "page": "180"
    },
    "E078": {
-    "source_page": "180"
+    "page": "180"
    },
    "E079": {
-    "source_page": "180"
+    "page": "180"
    },
    "E081": {
-    "source_page": "181"
+    "page": "181"
    },
    "E084": {
-    "source_page": "181"
+    "page": "181"
    },
    "E089": {
-    "source_page": "181"
+    "page": "181"
+   }
+  }
+ },
+ "foxess": {
+  "model": "H1(G2) / AC1(G2)",
+  "evidence": "Fox ESS H1(G2)/AC1(G2) SERIES user manual V1.6 (pk.fox-ess.com/download/upfiles/EN-H1AC1(G2)-Manual-V1.6.pdf), section 9.1 Alarm List (Fault Code | Solution, each with a one-line fault description), printed pp. 39-45 (printed = PDF - 3; footer verified on every table page and the TOC). Faults have names, no numeric codes. All 70 db records verified present in the list; names and solutions compared record by record. One naming difference: the manual's fault name is 'Bat Relay Short' where the db record is named 'Bat Relay Short Circuit' (same fault, description 'The battery relay keeps close.'); the db name is kept unchanged and the record is mapped to the manual's 'Bat Relay Short' entry. cause left empty: the list has no cause column (the one-line description is part of the fault entry, not a separate column).",
+  "records": {
+   "name:Grid Lost Fault": {
+    "page": "39"
+   },
+   "name:Grid Volt Fault": {
+    "page": "39"
+   },
+   "name:Grid Freq Fault": {
+    "page": "40"
+   },
+   "name:10min Volt Fault": {
+    "page": "40"
+   },
+   "name:SW Inv Cur Fault": {
+    "page": "40"
+   },
+   "name:DCI Fault": {
+    "page": "40"
+   },
+   "name:HW Inv Cur Fault": {
+    "page": "40"
+   },
+   "name:SW Bus Vol Fault": {
+    "page": "40"
+   },
+   "name:Bat Volt Fault": {
+    "page": "40"
+   },
+   "name:SW Bat Cur Fault": {
+    "page": "40"
+   },
+   "name:Iso Fault": {
+    "page": "40"
+   },
+   "name:Res Cur Fault": {
+    "page": "40"
+   },
+   "name:Pv Volt Fault": {
+    "page": "40"
+   },
+   "name:SW Pv Cur Fault": {
+    "page": "40"
+   },
+   "name:Temp Fault": {
+    "page": "41"
+   },
+   "name:Ground Fault": {
+    "page": "41"
+   },
+   "name:Over Load Fault": {
+    "page": "41"
+   },
+   "name:Eps Over Load": {
+    "page": "41"
+   },
+   "name:Bat Power Low": {
+    "page": "41"
+   },
+   "name:HW Bus Vol Fault": {
+    "page": "41"
+   },
+   "name:HW Pv Cur Fault": {
+    "page": "41"
+   },
+   "name:HW Bat Cur Fault": {
+    "page": "41"
+   },
+   "name:SCI Fault": {
+    "page": "41"
+   },
+   "name:MDSP SPI Fault": {
+    "page": "41"
+   },
+   "name:MDSP Smpl Fault": {
+    "page": "41"
+   },
+   "name:Res Cur HW Fault": {
+    "page": "42"
+   },
+   "name:Inv EEPROM Fault": {
+    "page": "42"
+   },
+   "name:PvCon Dir Fault": {
+    "page": "42"
+   },
+   "name:Bat Relay Open": {
+    "page": "42"
+   },
+   "name:Bat Relay Short Circuit": {
+    "page": "42"
+   },
+   "name:Bat Buck Fault": {
+    "page": "42"
+   },
+   "name:Bat Boost Fault": {
+    "page": "42"
+   },
+   "name:Eps Relay Fault": {
+    "page": "42"
+   },
+   "name:BatCon Dir Fault": {
+    "page": "42"
+   },
+   "name:Main Relay Open": {
+    "page": "42"
+   },
+   "name:S1 Close Fault": {
+    "page": "42"
+   },
+   "name:S2 Close Fault": {
+    "page": "42"
+   },
+   "name:M1 Close Fault": {
+    "page": "43"
+   },
+   "name:M2 Close Fault": {
+    "page": "43"
+   },
+   "name:GridV Cons Fault": {
+    "page": "43"
+   },
+   "name:GridF Cons Fault": {
+    "page": "43"
+   },
+   "name:Dci Cons Fault": {
+    "page": "43"
+   },
+   "name:Rc Cons Fault": {
+    "page": "43"
+   },
+   "name:RDSP SPI Fault": {
+    "page": "43"
+   },
+   "name:RDSP Smpl Fault": {
+    "page": "43"
+   },
+   "name:ARM EEPROM Fault": {
+    "page": "43"
+   },
+   "name:Meter Lost Fault": {
+    "page": "43"
+   },
+   "name:BMS Lost": {
+    "page": "43"
+   },
+   "name:Bms Ext Fault": {
+    "page": "43"
+   },
+   "name:Bms Int Fault": {
+    "page": "43"
+   },
+   "name:Bms Volt High": {
+    "page": "44"
+   },
+   "name:Bms Volt Low": {
+    "page": "44"
+   },
+   "name:Bms ChgCur High": {
+    "page": "44"
+   },
+   "name:Bms DchgCur High": {
+    "page": "44"
+   },
+   "name:Bms Temp High": {
+    "page": "44"
+   },
+   "name:Bms Temp Low": {
+    "page": "44"
+   },
+   "name:BmsCellImbalance": {
+    "page": "44"
+   },
+   "name:Bms HW Protect": {
+    "page": "44"
+   },
+   "name:BmsCircuit Fault": {
+    "page": "44"
+   },
+   "name:Bms Insul Fault": {
+    "page": "44"
+   },
+   "name:BmsVoltsSen Fault": {
+    "page": "44"
+   },
+   "name:BmsTempSen Fault": {
+    "page": "44"
+   },
+   "name:BmsCurSen Fault": {
+    "page": "44"
+   },
+   "name:Bms Relay Fault": {
+    "page": "44"
+   },
+   "name:Bms Type Unmatch": {
+    "page": "44"
+   },
+   "name:Bms Ver Unmatch": {
+    "page": "44"
+   },
+   "name:Bms Mfg Unmatch": {
+    "page": "45"
+   },
+   "name:Bms SwHw Unmatch": {
+    "page": "45"
+   },
+   "name:Bms M&S Unmatch": {
+    "page": "45"
+   },
+   "name:Bms ChgReq NoAck": {
+    "page": "45"
    }
   }
  }

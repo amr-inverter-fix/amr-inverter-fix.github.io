@@ -362,3 +362,11 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - cause left empty for all 121: the table has no cause column (Description is the error text, not a cause). No invented values.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
 - Progress: 4 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121 = 514 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 5: SolarEdge (solaredge, 119 records)
+
+- fault_meta.json: model "Residential Inverters (single and three phase)" + source_page for all 119 records, from the official SolarEdge Inverters Error Codes and Troubleshooting guide v1.3 (November 2026), Table 5 Residential Inverters Error Codes List (Error Code/Description/Troubleshooting), printed pp. 9-30 (PDF 11-32; footer "All rights reserved. N" verified on 10 table pages: printed = PDF - 2).
+- Access note: knowledge-center.solaredge.com sits behind Cloudflare; the official PDF was fetched through an interactive browser session on the same origin (444,085 bytes, valid PDF, 61 pages).
+- cause left empty for all 119: the table has no cause column (Description is the error text, not a cause). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 5 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121, solaredge 119 = 633 records with model+page).

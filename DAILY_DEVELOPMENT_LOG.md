@@ -417,3 +417,39 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Content issue found, reported to parent, records NOT rewritten: 14 records carry a stale "different document, not confirmed for SUN2000" note that this official SUN2000MB reference contradicts for 11 of them (2004, 2005, 2032, 2036, 2038, 2040, 2061, 2077, 2088, 2089, 2104); 5 more records are pointer-only to Issue 01 (2003, 2021, 2067, 2068, 2103). A fix-text update from this reference is proposed.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
 - Progress: 10 of 64 sources complete (1049 records with model evidence; 863 of those also have manual page numbers).
+
+## 2026-12-02 - Huawei fix-text rewrite: 16 records from the official SUN2000MB reference (parent-approved)
+
+- Source: Huawei Inverter Alarm Reference, SUN2000MB Smart PV Controller (support.huawei.com/enterprise/en/doc/EDOC1100345192), Issue 14 (2026-06-15), topic update date 2026-07-14. New fix text is the manual's own Suggestion text, verbatim (145 new steps across 16 records; automated check: every step appears verbatim in the official topic text; negative control: a sentence not in the manual is correctly flagged).
+- Reason per record: 11 records (2004, 2005, 2032, 2036, 2038, 2040, 2061, 2077, 2088, 2089, 2104) carried a stale "different document, not confirmed for SUN2000" note that this current official SUN2000MB reference contradicts; 5 records (2003, 2021, 2067, 2068, 2103) were pointer-only to Issue 01 with no real fix text. 2105/2106/2107 keep their note: the current reference does not cover them. Names unchanged (incl. 2032 "Grid Failure", 2063 "Overtemperature").
+- Backup of data.js before the rewrite: /tmp/data.js.bak-20261202-huawei. Old record texts kept below.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32); dev db spot-checked (2067 steps = manual text). Reports regenerated in the same cycle. Commit message on the data.js web-edit came out as GitHub's suggested placeholder ("Update print statement from 'Hello' to 'Goodbye'", commit d79430017) - cosmetic only, content verified via API.
+
+### Old texts (pre-rewrite)
+
+- 2003: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
+- 2004: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2005: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2005: Manual step, qualified technician: power off (AC switch and DC switch OFF, wait the time on the safety label).
+- 2005: Manual step, qualified technician: check whether the DC terminals are in reverse polarity. If yes, correct the polarity.
+- 2021: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
+- 2032: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2032: Check that the AC voltage is normal.
+- 2032: Check the AC power cable is connected and the AC switch is ON.
+- 2036: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2038: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2040: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2061: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2061: Power off the device and wait the time on the safety label.
+- 2061: Check the PE cable is connected properly.
+- 2061: On a TN grid, check the neutral wire and voltage to ground.
+- 2061: After power-on, check the output mode matches the actual cabling.
+- 2067: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
+- 2068: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
+- 2077: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2088: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2088: Manual step, qualified technician: turn off AC and DC switches, wait 5 minutes, turn on again.
+- 2088: If it persists, contact your dealer or technical support.
+- 2089: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.
+- 2103: See the full entry in the Huawei Inverter Alarm Reference (Issue 01, 2023-12-13) for causes by cause ID and suggestions.
+- 2104: Scope: this code is listed in the Huawei Smart Power Control System Alarm Reference (EDOC1100315385), a different document from the SUN2000 inverter alarm reference. It is not confirmed for SUN2000 inverters such as the 12-25K-MB0.

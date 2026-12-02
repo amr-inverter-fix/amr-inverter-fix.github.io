@@ -370,3 +370,10 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - cause left empty for all 119: the table has no cause column (Description is the error text, not a cause). No invented values.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
 - Progress: 5 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121, solaredge 119 = 633 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 6: SMA Sunny Island (smasi, 110 records)
+
+- fault_meta.json: model "SUNNY ISLAND 4.4M / 6.0H / 8.0H" for all 110 records, from the official SMA SUNNY ISLAND 4.4M / 6.0H / 8.0H Operating manual (manuals.sma.de/SI-12), "Event Messages" table (Event number | Message, cause and corrective measures). All 110 db codes verified present in the table (range codes appear as "504 to 505").
+- HTML manual: no printed pages exist, so source_page is left empty for this source (honest gap, no invented numbers). cause left empty: the cause text is inside the same table cell as the message and corrective measures, not a separate column.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 6 of 64 sources complete (743 records with model evidence; 633 of those also have manual page numbers from PDF sources).

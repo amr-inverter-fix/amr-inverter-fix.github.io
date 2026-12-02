@@ -354,3 +354,11 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - cause left empty for all 125: the manual table has no cause column (ID/Name/Solution only). No invented values.
 - Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32).
 - Progress: 3 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125 = 393 records with model+page).
+
+## 2026-12-02 - Phase 2b brand 4: ZCS 3-phase (zcs, 121 records)
+
+- fault_meta.json: model "3PH HYD5000-HYD20000-ZSS" + source_page for all 121 records, from the official ZCS Azzurro User's Manual 3PH HYD5000-HYD20000-ZSS Rev. 1.4, section 6 Troubleshooting (Code/Name/Description/Solution table), printed pp. 229-236 (PDF 230-237; footer "N/287" verified on all 8 table pages: printed = PDF - 1).
+- Trap avoided: ID001/ID005/ID042 also appear in a section 3.3.3 event-list display example (PDF p. 220); pages mapped from the troubleshooting table only.
+- cause left empty for all 121: the table has no cause column (Description is the error text, not a cause). No invented values.
+- Verification: db_build + db_verify 0 mismatches (local and against the CI-rebuilt dev db); consistency_check CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Reports regenerated in the same cycle.
+- Progress: 4 of 64 sources complete (sofarep 139, kostal 129, zcs1ph 125, zcs 121 = 514 records with model+page).

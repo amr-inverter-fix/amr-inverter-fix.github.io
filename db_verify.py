@@ -25,10 +25,14 @@ for sid, version, date, basis in source_rows:
     expected = meta.get(sid, {})
     if (version, date, basis) != (expected.get('manual_version'), expected.get('manual_date'), expected.get('basis')):
         bad += 1; print('SOURCE METADATA MISMATCH', sid)
+# Expected model/source_page/cause come from the fault_meta.json overlay (absent = must be None).
+ov_path = Path(__file__).resolve().parent / 'fault_meta.json'
+overlay = json.loads(ov_path.read_text()) if ov_path.exists() else {}
 metadata_rows = db.execute('SELECT id,uid,cause,model,source_page,model_confirmed,review_method FROM faults ORDER BY id').fetchall()
 for row, fault in zip(metadata_rows, snap['faults']):
     uid = hashlib.sha1(('%s|%s|%s' % (fault['b'], fault['c'], fault['n'])).encode('utf-8')).hexdigest()[:12]
-    expected = (uid, None, None, None, 0, 'manual_comparison' if fault['v'] == 'V' else None)
+    ov = overlay.get(fault['b'], {}); rec = ov.get('records', {}).get(fault['c'], {})
+    expected = (uid, rec.get('cause'), ov.get('model'), rec.get('page'), 0, 'manual_comparison' if fault['v'] == 'V' else None)
     if tuple(row[1:]) != expected:
         bad += 1; print('FAULT METADATA MISMATCH id', row[0])
 if db.execute('PRAGMA user_version').fetchone()[0] != 3:

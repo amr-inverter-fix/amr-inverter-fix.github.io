@@ -1070,3 +1070,163 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 
 - Source and parsing as above. All 42 db codes verified present in the manual's per-alarm sections in order; names match the manual's alarm names. Step texts rewritten (see above); cause filled for all 42 from the Possible Cause table; page citation on all 42.
 - Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1351/2728 records; cause coverage 58 -> 100.
+
+## 2026-12-02 - Megarevo fix-text rewrite: 41 records from the official R12-R16KLNA-P6 user manual (parent-approved)
+
+- Source: Megarevo R12~R16KLNA-P6 series (Color screen) hybrid inverter user manual (official megarevo.com PDF, 66 pages, text layer; extracted with pdfplumber rect-band + column cuts, every cell verified against 150dpi page renders). Fault diagnosis table in section 11, printed pp. 61-64. Printed page = PDF page - 1.
+- Steps now carry the manual's Solutions cell verbatim, one step per (n) item, including the printed "(n)" markers. Cause field filled for all 41 from the Explanation column verbatim. Page citation on all 41 (05 spans printed 61-62).
+- Removed: 18 db-authored lines — 17 "Added safety note (not from the manual): ..." lines and 1 "The manual gives no further remedy for this code." (05); the manual gives 05 one remedy, which is now its step. Also removed the "Manual cause: ..." step prefixes (cause now lives in the cause field; 19 of 41 old cause lines were paraphrased or expanded, e.g. 05, 15, 31).
+- Merged cells kept as printed and shared per code: 07/08, 09/10, 19/20, 33-36, 39-42+45-48 each share one Explanation and one Solutions cell in the manual; each record carries the full shared text.
+- Manual quirks kept verbatim and documented: 01 solution (3) ends "...then check" (printed truncation, verified visually); "Gird low vol" (07, printed typo for Grid); "Bat Low capacity" (05 content name); "Fan fail" (29) vs "fan fault" (37) are two distinct rows as printed; 31 solution "(1) Check power grid wiring" printed without a period; 05 solution continues "(SOC<100%-DOD)" on the next printed page.
+- db codes == the manual table's 41 codes exactly; names unchanged (db names carry " - explanation" suffixes, documented in fault_meta review fields). Backup of data4.js before the rewrite: /tmp/data4.js.bak-20261202-megarevo. Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- 01: Manual cause: Battery discharge over current. When the battery is loaded, the load is too large.
+- 01: Nothing needed to do, wait one minute for the inverter to restart.
+- 01: Check whether the load is in compliance with the specification.
+- 01: Cut off all the power and shut down all the inverters, disconnect the load and plug in to restart the inverters, then check.
+- 02: Manual cause: The load power is greater than the other power (PV, BAT).
+- 02: Check whether the load is in compliance with the maximum power of the inverter.
+- 02: Cut off all the power and shut down all the inverters, disconnect the load and plug in to restart the inverters, then check whether the load is short circuited if the fault has been eliminated.
+- 02: Contact customer service if the error warning continues.
+- 03: Manual cause: Battery disconnect (battery voltage not identified).
+- 03: Check whether the battery is connected.
+- 03: Check if the battery wiring port is open circuited.
+- 03: Contact customer service if the error warning continues.
+- 04: Manual cause: Battery voltage lower than the normal range.
+- 04: Check the system settings. If so, power off and restart.
+- 04: Check if the grid power is down. If so, wait for the grid to power up, the inverter will automatically charge.
+- 04: Contact customer service if the error warning continues.
+- 05: Manual cause: Bat Low capacity: the battery is lower than the set capacity (SOC<100%-DOD).
+- 05: The manual gives no further remedy for this code.
+- 06: Manual cause: The battery voltage is greater than the inverter maximum voltage.
+- 06: Check the system settings. If so, power off and restart.
+- 06: Contact customer service if the error warning continues.
+- 07: Manual cause: Grid voltage is abnormal.
+- 07: Check if the grid is abnormal.
+- 07: Restart the inverter and wait until it functions normally.
+- 07: Contact customer service if the error warning continues.
+- 08: Manual cause: Grid voltage is abnormal.
+- 08: Check if the grid is abnormal.
+- 08: Restart the inverter and wait until it functions normally.
+- 08: Contact customer service if the error warning continues.
+- 09: Manual cause: Grid frequency is abnormal.
+- 09: Check if the grid is abnormal.
+- 09: Restart the inverter and wait until it functions normally.
+- 09: Contact customer service if the error warning continues.
+- 10: Manual cause: Grid frequency is abnormal.
+- 10: Check if the grid is abnormal.
+- 10: Restart the inverter and wait until it functions normally.
+- 10: Contact customer service if the error warning continues.
+- 11: Manual cause: Inverter GFCI exceeds the standard.
+- 11: Check the PV string for direct or indirect grounding phenomenon.
+- 11: Check the peripherals of the inverter for current leakage.
+- 11: Contact the local inverter customer service if the fault remains unremoved.
+- 11: Added safety note (not from the manual): treat it as a shock risk until a qualified technician has checked it.
+- 14: Manual cause: BUS voltage is lower than normal.
+- 14: Check the input mode setting is correct.
+- 14: Restart the inverter and wait until it functions normally.
+- 14: Contact customer service if the error warning continues.
+- 15: Manual cause: BUS voltage is over the maximum value.
+- 15: Check the input mode setting is correct.
+- 15: Restart the inverter and wait until it functions normally.
+- 16: Manual cause: The inverter current exceeds the normal value.
+- 16: Restart the inverter and wait until it functions normally.
+- 17: Manual cause: Battery charge current is over the inverter maximum.
+- 17: Restart the inverter and wait until it functions normally.
+- 18: Manual cause: Meter communication fail.
+- 18: Check whether the meter communication line is connected correctly.
+- 19: Manual cause: Inverter (INV) voltage is abnormal.
+- 19: Check if the INV voltage is abnormal.
+- 19: Restart the inverter and wait until it functions normally.
+- 19: Contact customer service if the error warning continues.
+- 20: Manual cause: Inverter (INV) voltage is abnormal.
+- 20: Check if the INV voltage is abnormal.
+- 20: Restart the inverter and wait until it functions normally.
+- 20: Contact customer service if the error warning continues.
+- 21: Manual cause: Inverter (INV) frequency is abnormal.
+- 21: Check if the INV frequency is abnormal.
+- 21: Restart the inverter and wait until it functions normally.
+- 21: Contact customer service if the error warning continues.
+- 22: Manual cause: The inverter temperature is higher than the allowed value.
+- 22: Cut off all the power of the inverter and wait one hour, then turn on the power of the inverter.
+- 23: Manual cause: Battery temperature is higher than the allowed value.
+- 23: Disconnect the battery and reconnect it after an hour.
+- 25: Manual cause: Battery temperature is lower than the allowed value.
+- 25: Check the ambient temperature near the battery to see if it meets the specifications.
+- 26: Manual cause: Grid side relay open circuit detection.
+- 26: The manual says this code is used to detect whether the relay on the grid side is disconnected due to a fault. It gives no user remedy.
+- 26: Added safety note (not from the manual): do not open the inverter yourself.
+- 28: Manual cause: Communication between the lithium battery and the inverter is abnormal.
+- 28: Check the cable, crystal, line sequence.
+- 28: Check the battery switch.
+- 29: Manual cause: Fan fault.
+- 29: Check whether the inverter temperature is abnormal.
+- 29: Check whether the fan runs properly (if you can see it).
+- 31: Manual cause: The grid fault phase.
+- 31: Check the power grid wiring.
+- 32: Manual cause: PV arc fault.
+- 32: Check the photovoltaic panels and the PV wire.
+- 32: Contact customer service if the error warning continues.
+- 32: Added safety note (not from the manual): treat this as a fire risk: keep people away from the PV wiring and call a qualified technician.
+- 33: Manual cause: Hardware may be damaged and need to troubleshoot the cause.
+- 33: Restart the inverter and wait until it functions normally.
+- 33: Contact customer service if the error warning continues.
+- 33: Added safety note (not from the manual): do not open the inverter yourself.
+- 34: Manual cause: Hardware may be damaged and need to troubleshoot the cause.
+- 34: Restart the inverter and wait until it functions normally.
+- 34: Contact customer service if the error warning continues.
+- 34: Added safety note (not from the manual): do not open the inverter yourself.
+- 35: Manual cause: Hardware may be damaged and need to troubleshoot the cause.
+- 35: Restart the inverter and wait until it functions normally.
+- 35: Contact customer service if the error warning continues.
+- 35: Added safety note (not from the manual): do not open the inverter yourself.
+- 36: Manual cause: Hardware may be damaged and need to troubleshoot the cause.
+- 36: Restart the inverter and wait until it functions normally.
+- 36: Contact customer service if the error warning continues.
+- 36: Added safety note (not from the manual): do not open the inverter yourself.
+- 37: Manual cause: Fan fault.
+- 37: Check whether the inverter temperature is abnormal.
+- 37: Check whether the fan runs properly (if you can see it).
+- 38: Manual cause: PV insulation to ground is low.
+- 38: Check if the PE line is connected to the inverter and is connected to the ground.
+- 38: Contact customer service if the error warning continues.
+- 38: Added safety note (not from the manual): treat it as a shock risk until it is checked, do not touch the PV wiring.
+- 39: Manual cause: The inverter may be damaged.
+- 39: Restart the inverter and wait until it functions normally.
+- 39: Contact customer service if the error warning continues.
+- 39: Added safety note (not from the manual): do not open the inverter yourself.
+- 40: Manual cause: The inverter may be damaged.
+- 40: Restart the inverter and wait until it functions normally.
+- 40: Contact customer service if the error warning continues.
+- 40: Added safety note (not from the manual): do not open the inverter yourself.
+- 41: Manual cause: The inverter may be damaged.
+- 41: Restart the inverter and wait until it functions normally.
+- 41: Contact customer service if the error warning continues.
+- 41: Added safety note (not from the manual): do not open the inverter yourself.
+- 42: Manual cause: The inverter may be damaged.
+- 42: Restart the inverter and wait until it functions normally.
+- 42: Contact customer service if the error warning continues.
+- 42: Added safety note (not from the manual): do not open the inverter yourself.
+- 45: Manual cause: The inverter may be damaged.
+- 45: Restart the inverter and wait until it functions normally.
+- 45: Contact customer service if the error warning continues.
+- 45: Added safety note (not from the manual): do not open the inverter yourself.
+- 46: Manual cause: The inverter may be damaged.
+- 46: Restart the inverter and wait until it functions normally.
+- 46: Contact customer service if the error warning continues.
+- 46: Added safety note (not from the manual): do not open the inverter yourself.
+- 47: Manual cause: The inverter may be damaged.
+- 47: Restart the inverter and wait until it functions normally.
+- 47: Contact customer service if the error warning continues.
+- 47: Added safety note (not from the manual): do not open the inverter yourself.
+- 48: Manual cause: The inverter may be damaged.
+- 48: Restart the inverter and wait until it functions normally.
+- 48: Contact customer service if the error warning continues.
+- 48: Added safety note (not from the manual): do not open the inverter yourself.
+
+## 2026-12-02 - Phase 2b brand 24/64: Megarevo R12-R16KLNA-P6 (megarevo, 41 records)
+
+- Source and parsing as above. All 41 db codes = the manual table's 41 codes, same order; names match the Content column. Step texts rewritten (see above); cause filled for all 41; page citation on all 41.
+- Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1392/2728 records; cause coverage 100 -> 141.

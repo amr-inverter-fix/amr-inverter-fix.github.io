@@ -2939,5 +2939,188 @@
       "10352": {},
       "10353": {}
     }
+  },
+  "sofar": {
+    "model": "HYD 3K~6K-ES",
+    "evidence": "SOFAR HYD 3K~6K-ES User Manual (header 'HYD 3K~6K-ES User manual' on every page; version V1.0 dated 2022-03-25 per the official SOFAR download filename on downloads.sofarsolar.eu - the document itself prints no version), Table 7-1 Eventlist (Code | Name | Description | Solution), printed pp. 46-51; printed page = PDF page - 5, footers verified on every table page (46-52) and the TOC ('7. Troubleshooting ... - 46 -'). All 59 db codes verified present in this table; Name column matched per record (squashed); Description/Solution compared record by record. Table extracted with cell boundaries (merged Solution cells span ID01-04, ID09-12, ID17-26, ID28-31, ID48-51, ID53-55, ID65-67, ID75-77 and split across page breaks - verified visually in the rendered PDF). Manual's own typos kept out of the db: ID52 printed 'BatCommunicaton Flag' (db keeps 'BatCommunicationFlag'), ID74 printed 'Unrecover PvInatant' (db keeps 'UnrecoverPvInstant'); ID12 'HwBatOCP' and ID53 'SpiCommLose' print split across page breaks. db adds a 'qualified technician/electrician only' caution to some internal-fault records (not in the manual; editorial safety note, kept). The manual lists 8 further codes not in this db source (ID06, ID34, ID35, ID86, ID95, ID96, ID98, ID99) - db stays a subset, nothing deleted. cause left empty: Description/Solution columns combine cause and measures, no separate cause column.",
+    "records": {
+      "ID01": {
+        "page": "46"
+      },
+      "ID02": {
+        "page": "46"
+      },
+      "ID03": {
+        "page": "46"
+      },
+      "ID04": {
+        "page": "46"
+      },
+      "ID05": {
+        "page": "47"
+      },
+      "ID07": {
+        "page": "47"
+      },
+      "ID08": {
+        "page": "47"
+      },
+      "ID09": {
+        "page": "47"
+      },
+      "ID10": {
+        "page": "47"
+      },
+      "ID11": {
+        "page": "47"
+      },
+      "ID12": {
+        "page": "47"
+      },
+      "ID13": {
+        "page": "48"
+      },
+      "ID14": {
+        "page": "48"
+      },
+      "ID15": {
+        "page": "48"
+      },
+      "ID16": {
+        "page": "48"
+      },
+      "ID17": {
+        "page": "48"
+      },
+      "ID18": {
+        "page": "48"
+      },
+      "ID19": {
+        "page": "48"
+      },
+      "ID20": {
+        "page": "48"
+      },
+      "ID21": {
+        "page": "48"
+      },
+      "ID22": {
+        "page": "48"
+      },
+      "ID25": {
+        "page": "48"
+      },
+      "ID26": {
+        "page": "48"
+      },
+      "ID27": {
+        "page": "48"
+      },
+      "ID28": {
+        "page": "48"
+      },
+      "ID29": {
+        "page": "49"
+      },
+      "ID30": {
+        "page": "49"
+      },
+      "ID31": {
+        "page": "49"
+      },
+      "ID32": {
+        "page": "49"
+      },
+      "ID33": {
+        "page": "49"
+      },
+      "ID48": {
+        "page": "49"
+      },
+      "ID49": {
+        "page": "49"
+      },
+      "ID50": {
+        "page": "49"
+      },
+      "ID51": {
+        "page": "49"
+      },
+      "ID52": {
+        "page": "49"
+      },
+      "ID53": {
+        "page": "49"
+      },
+      "ID54": {
+        "page": "50"
+      },
+      "ID55": {
+        "page": "50"
+      },
+      "ID56": {
+        "page": "50"
+      },
+      "ID57": {
+        "page": "50"
+      },
+      "ID58": {
+        "page": "50"
+      },
+      "ID59": {
+        "page": "50"
+      },
+      "ID60": {
+        "page": "50"
+      },
+      "ID65": {
+        "page": "50"
+      },
+      "ID66": {
+        "page": "50"
+      },
+      "ID67": {
+        "page": "50"
+      },
+      "ID68": {
+        "page": "50"
+      },
+      "ID70": {
+        "page": "50"
+      },
+      "ID73": {
+        "page": "50"
+      },
+      "ID74": {
+        "page": "50"
+      },
+      "ID75": {
+        "page": "51"
+      },
+      "ID76": {
+        "page": "51"
+      },
+      "ID77": {
+        "page": "51"
+      },
+      "ID81": {
+        "page": "51"
+      },
+      "ID82": {
+        "page": "51"
+      },
+      "ID83": {
+        "page": "51"
+      },
+      "ID84": {
+        "page": "51"
+      },
+      "ID85": {
+        "page": "51"
+      },
+      "ID94": {
+        "page": "51"
+      }
+    }
   }
 }

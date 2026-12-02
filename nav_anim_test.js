@@ -1,4 +1,4 @@
-// Release 2.159/2.160: smaller, lighter meniscus tab bar; 2.160 adds the language-toggle bead re-centre check (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
+// Release 2.161: SVG line icons, 38 px bead, .22 s slide, distinctive accent var; keeps the 2.160 language-toggle bead re-centre check (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
 // Same meniscus design as 2.158 (video reel 'MENISCUS' by Code & Chill) but the bead is 42 px and sits only 9 px
 // above the bar, the socket is 24 px, the slide is a snappy .32 s, and the bar background is solid (no blur), so the
 // only per-frame work during the slide is the bead transform and a cheap solid-fill mask repaint. Usage: node nav_anim_test.js [URL]
@@ -24,8 +24,8 @@ const run=async label=>{
  for(const t of ORDER){const g0=await geo();if(!g0){chk(false,label+' '+t+': bead and skin elements exist');continue}
   await tap(t);await sleep(60);const gm=await geo();await sleep(900);const g=await geo();
   chk(Math.abs(g.bx-g.ox)<=2&&g.tab===t,label+' '+t+': bead centre on the active tab (dx='+(g.bx-g.ox).toFixed(1)+')');
-  chk(g.bw>=40&&g.bw<=44,label+' '+t+': bead is small, 40-44 px ('+g.bw.toFixed(0)+')');
-  chk(Math.abs(g.tbtop-g.top-9)<=3,label+' '+t+': bead sticks out only about 9 px above the bar ('+(g.tbtop-g.top).toFixed(1)+')');
+  chk(g.bw>=36&&g.bw<=40,label+' '+t+': bead is small, 36-40 px ('+g.bw.toFixed(0)+')');
+  chk(Math.abs(g.tbtop-g.top-8)<=3,label+' '+t+': bead sticks out only about 8 px above the bar ('+(g.tbtop-g.top).toFixed(1)+')');
   chk(g.bot>g.tbtop+8,label+' '+t+': bead sits down into the bar socket');
   chk(Math.abs(g.icx-g.bx)<=3&&Math.abs(g.icy-(g.top+g.bot)/2)<=4,label+' '+t+': icon centred inside the bead');
   chk(g.mask.indexOf('radial-gradient')>=0,label+' '+t+': bar skin has the socket mask');

@@ -1,10 +1,10 @@
 {
  "_status": "CURRENT measured retrieval report; earlier runs are HISTORICAL below.",
- "generated_at": "2026-12-02T21:39:30+02:00",
+ "generated_at": "2026-12-02T22:13:18+02:00",
  "version": "Release 2.164",
  "build": "2026-12-02-r194",
  "base_commit": "dd02b8668ca05c4d258cefb627e1148257b0196c",
- "input_sha256": "044b3b4e46d61d6d102944ab59973e85a9ee2db00ffd4add23eb05b2c96b8aab",
+ "input_sha256": "62af7e1cbbc0176a3d4544b4fa5a4ef854902ddab263d5613550d1e918d899f7",
  "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
  "set_B_synthetic_code_lookup": {
   "n": 727,
@@ -1171,6 +1171,27 @@
    "build": "2026-12-02-r194",
    "base_commit": "dd02b8668ca05c4d258cefb627e1148257b0196c",
    "input_sha256": "c072502c35eff405b9280121a2529bc6c8ccd20694a1b8b92dc074071cff0cc7",
+   "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
+   "set_B_synthetic_code_lookup": {
+    "n": 727,
+    "P_at_1": 0.945,
+    "Hit_at_3": 1,
+    "Hit_at_5": 1,
+    "MRR": 0.972,
+    "not_found": 0
+   },
+   "records": 2728,
+   "brands": 64,
+   "found_only_with_short_brand_word": 4,
+   "not_found_examples": []
+  },
+  {
+   "_status": "HISTORICAL, superseded by the measurement at 2026-12-02T22:13:18+02:00",
+   "generated_at": "2026-12-02T21:39:30+02:00",
+   "version": "Release 2.164",
+   "build": "2026-12-02-r194",
+   "base_commit": "dd02b8668ca05c4d258cefb627e1148257b0196c",
+   "input_sha256": "044b3b4e46d61d6d102944ab59973e85a9ee2db00ffd4add23eb05b2c96b8aab",
    "method": "Real local headless Chrome page, no AI. Every third short-code record, source full name plus code, no brand filter. Single-digit misses retry with first brand word. Synthetic code lookup only, not real-photo or free-text accuracy. No device test.",
    "set_B_synthetic_code_lookup": {
     "n": 727,

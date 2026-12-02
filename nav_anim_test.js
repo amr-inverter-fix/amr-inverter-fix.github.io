@@ -1,4 +1,4 @@
-// Release 2.162: 2.159 geometry restored (42 px bead, 9 px, 24 px socket) with the 2.161 SVG icons, .22 s slide and accent vars kept, plus a bar colour distinct from the page background; keeps the language-toggle bead re-centre check (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
+// Release 2.159/2.160: smaller, lighter meniscus tab bar; 2.160 adds the language-toggle bead re-centre check (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
 // Same meniscus design as 2.158 (video reel 'MENISCUS' by Code & Chill) but the bead is 42 px and sits only 9 px
 // above the bar, the socket is 24 px, the slide is a snappy .32 s, and the bar background is solid (no blur), so the
 // only per-frame work during the slide is the bead transform and a cheap solid-fill mask repaint. Usage: node nav_anim_test.js [URL]

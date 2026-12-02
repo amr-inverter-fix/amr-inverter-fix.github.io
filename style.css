@@ -1,6 +1,6 @@
 /* Copyright (c) 2026 Eng. Amr Abdelhamid. All rights reserved. See LICENSE. */
-:root{--tabacc:#e69a00;--tabtxt:#241a00;--bg:#f4f7f5;--surface:#fff;--surface2:#eef3f0;--text:#14231c;--muted:#5b6b63;--line:#dfe8e3;--brand:#0f7a55;--brand2:#0b5c40;--brandtxt:#fff;--hero1:#0b3d2e;--hero2:#14805a;--warnbg:#fff6dc;--warnline:#e6c35c;--warntxt:#6b4a00;--shadow:0 1px 2px rgba(10,40,30,.06),0 4px 14px rgba(10,40,30,.06);--r:16px}
-html[data-theme=dark]{--tabacc:#ffc233;--tabtxt:#241a00;--bg:#0d1512;--surface:#16211d;--surface2:#1d2b26;--text:#e7f1ec;--muted:#93a89e;--line:#27382f;--brand:#2bbf8a;--brand2:#22a073;--brandtxt:#06231a;--hero1:#0a2a20;--hero2:#0f4a38;--warnbg:#2b2410;--warnline:#6b5a1f;--warntxt:#f0d88a;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3)}
+:root{--tabacc:#e69a00;--tabtxt:#241a00;--tabbarbg:#ffffff;--bg:#f4f7f5;--surface:#fff;--surface2:#eef3f0;--text:#14231c;--muted:#5b6b63;--line:#dfe8e3;--brand:#0f7a55;--brand2:#0b5c40;--brandtxt:#fff;--hero1:#0b3d2e;--hero2:#14805a;--warnbg:#fff6dc;--warnline:#e6c35c;--warntxt:#6b4a00;--shadow:0 1px 2px rgba(10,40,30,.06),0 4px 14px rgba(10,40,30,.06);--r:16px}
+html[data-theme=dark]{--tabacc:#ffc233;--tabtxt:#241a00;--tabbarbg:#1a3329;--bg:#0d1512;--surface:#16211d;--surface2:#1d2b26;--text:#e7f1ec;--muted:#93a89e;--line:#27382f;--brand:#2bbf8a;--brand2:#22a073;--brandtxt:#06231a;--hero1:#0a2a20;--hero2:#0f4a38;--warnbg:#2b2410;--warnline:#6b5a1f;--warntxt:#f0d88a;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
 body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Arabic","Noto Kufi Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
@@ -147,7 +147,7 @@ details.aicards summary{padding:6px 0;font-weight:700;direction:rtl;text-align:r
 @media print{*{animation:none!important;transition:none!important}body.printone .chips,body.printone header{display:none!important}body.printone #out .res.pr{opacity:1!important;transform:none!important;box-shadow:none}}
 
 /* ===== v2 app shell ===== */
-:root{--r:20px;--navh:62px}
+:root{--r:20px;--navh:68px}
 body{padding-bottom:calc(var(--navh) + 18px + env(safe-area-inset-bottom));overscroll-behavior-y:none}
 body[data-tab="home"] [data-tab]:not([data-tab~="home"]),body[data-tab="cam"] [data-tab]:not([data-tab~="cam"]),body[data-tab="ask"] [data-tab]:not([data-tab~="ask"]),body[data-tab="browse"] [data-tab]:not([data-tab~="browse"]),body[data-tab="fav"] [data-tab]:not([data-tab~="fav"]){display:none!important}
 body[data-seg="off"] #aisec,body[data-seg="ai"] #chatsec{display:none!important}
@@ -157,14 +157,14 @@ main>*:not(.warn){animation:tabin .35s cubic-bezier(.2,.8,.2,1) both}
 @keyframes tabin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @property --nx{syntax:'<length>';inherits:true;initial-value:0px}
 .tabbar{position:fixed;inset-inline:12px;bottom:max(10px,env(safe-area-inset-bottom));height:var(--navh);display:flex;gap:4px;padding:6px;border-radius:24px;z-index:30;max-width:560px;margin:0 auto;--nx:60px;transition:--nx .22s cubic-bezier(.3,1.15,.4,1)}
-.tabskin{position:absolute;inset:0;border-radius:24px;background:var(--surface);box-shadow:0 8px 28px rgba(8,30,22,.22),0 0 0 1px var(--line);-webkit-mask:radial-gradient(circle 22px at var(--nx) 0px,transparent 21px,#000 22px);mask:radial-gradient(circle 22px at var(--nx) 0px,transparent 21px,#000 22px);pointer-events:none}
-.tabbub{position:absolute;left:0;top:-8px;width:38px;height:38px;border-radius:50%;background:var(--tabacc);box-shadow:0 4px 8px rgba(10,60,42,.25);pointer-events:none;transform:translateX(calc(var(--nx) - 19px));transition:transform .22s cubic-bezier(.3,1.15,.4,1)}
+.tabskin{position:absolute;inset:0;border-radius:24px;background:var(--tabbarbg);box-shadow:0 8px 28px rgba(8,30,22,.22),0 0 0 1px var(--line);-webkit-mask:radial-gradient(circle 24px at var(--nx) 0px,transparent 23px,#000 24px);mask:radial-gradient(circle 24px at var(--nx) 0px,transparent 23px,#000 24px);pointer-events:none}
+.tabbub{position:absolute;left:0;top:-9px;width:42px;height:42px;border-radius:50%;background:var(--tabacc);box-shadow:0 4px 9px rgba(10,60,42,.28);pointer-events:none;transform:translateX(calc(var(--nx) - 21px));transition:transform .22s cubic-bezier(.3,1.15,.4,1)}
 .tabbar button{flex:1;border:0;background:transparent;color:var(--muted);border-radius:18px;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;cursor:pointer;position:relative;z-index:1;transition:background .2s,color .2s,transform .15s}
 .tabbar button i{font-style:normal;width:22px;height:22px;line-height:1;transition:transform .2s cubic-bezier(.3,1.15,.4,1),color .2s}.tabbar button i svg{width:100%;height:100%;display:block;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .tabbar button span{font-size:.75rem;font-weight:700;display:none}
 .tabbar button.on{background:transparent;color:var(--tabacc)}
 .tabbar button.on span{display:block}
-.tabbar button.on i{transform:translateY(-13px);color:var(--tabtxt)}
+.tabbar button.on i{transform:translateY(-14px);color:var(--tabtxt)}
 .tabbar.nomo{transition:none}
 .tabbar.nomo .tabbub,.tabbar.nomo button i{transition:none}
 .tabbar button:active{transform:scale(.94)}

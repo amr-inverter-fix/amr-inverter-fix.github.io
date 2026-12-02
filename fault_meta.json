@@ -5629,5 +5629,157 @@
         "page": "32"
       }
     }
+  },
+  "saj": {
+    "records": {
+      "1": {
+        "page": "43",
+        "cause": "Relay Error Master"
+      },
+      "2": {
+        "page": "43",
+        "cause": "Storer Error Master"
+      },
+      "3": {
+        "page": "43",
+        "cause": "High Temperature Master"
+      },
+      "4": {
+        "page": "43",
+        "cause": "Low Temperature Master"
+      },
+      "5": {
+        "page": "44",
+        "cause": "Lost Interior Communication Master"
+      },
+      "6": {
+        "page": "43",
+        "cause": "GFCI Devices Error Master"
+      },
+      "7": {
+        "page": "43",
+        "cause": "DCI Devices Error Master"
+      },
+      "8": {
+        "page": "43",
+        "cause": "Current Sensor Master"
+      },
+      "9": {
+        "page": "43",
+        "cause": "Grid Voltage High Master"
+      },
+      "10": {
+        "page": "43",
+        "cause": "Grid Voltage Low Master"
+      },
+      "15": {
+        "page": "43",
+        "cause": "Average voltage of 10 minutes High Master"
+      },
+      "18": {
+        "page": "44",
+        "cause": "Frequency High Master"
+      },
+      "19": {
+        "page": "44",
+        "cause": "Frequency LowMaster"
+      },
+      "24": {
+        "page": "44",
+        "cause": "Grid Lost Error Master"
+      },
+      "27": {
+        "page": "44",
+        "cause": "GFCI Error Master"
+      },
+      "28": {
+        "page": "44",
+        "cause": "DCI Error Master"
+      },
+      "31": {
+        "page": "44",
+        "cause": "Insulation Error Master"
+      },
+      "33": {
+        "page": "44",
+        "cause": "Bus Voltage High Master"
+      },
+      "35": {
+        "page": "44",
+        "cause": "Current High Master"
+      },
+      "38": {
+        "page": "44",
+        "cause": "Bus Voltage High Of Hardware Master"
+      },
+      "39": {
+        "page": "44",
+        "cause": "PV1 Current High of Hardware Master"
+      },
+      "40": {
+        "page": "44",
+        "cause": "PV2 Current High of Hardware Master"
+      },
+      "41": {
+        "page": "44",
+        "cause": "Current High of Hardware of Grid Master"
+      },
+      "49": {
+        "page": "44",
+        "cause": "Lost communication between Power Meter and Control board Master"
+      },
+      "50": {
+        "page": "44",
+        "cause": "Lost interior communication Slave"
+      },
+      "51": {
+        "page": "43",
+        "cause": "Data Consistency of Voltage Error Slave"
+      },
+      "54": {
+        "page": "43",
+        "cause": "Data Consistency of Frequency Error Slave"
+      },
+      "57": {
+        "page": "43",
+        "cause": "Data Consistency of GFCI Slave"
+      },
+      "61": {
+        "page": "43",
+        "cause": "Grid Voltage High Slave"
+      },
+      "62": {
+        "page": "43",
+        "cause": "Grid Voltage Low Slave"
+      },
+      "67": {
+        "page": "44",
+        "cause": "Frequency High Slave"
+      },
+      "68": {
+        "page": "44",
+        "cause": "Frequency Low Slave"
+      },
+      "73": {
+        "page": "44",
+        "cause": "No Grid Error Slave"
+      },
+      "76": {
+        "page": "44",
+        "cause": "PV1 Voltage High Master"
+      },
+      "77": {
+        "page": "44",
+        "cause": "PV2 Voltage High Master"
+      },
+      "81": {
+        "page": "44",
+        "cause": "Lost Communication Between Display board & Control board Master"
+      },
+      "86": {
+        "page": "43",
+        "cause": "DRM0 Error Master"
+      }
+    }
   }
       }

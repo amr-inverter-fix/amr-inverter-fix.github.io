@@ -336,3 +336,8 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - r181 (12:20: no-notes release, emulated phone and tablet pass): removed limit, debug and status notes from the app screens, 28 px close button now 32 px, mobile_emul_test.js added to the repo. Data unchanged. Real update test r180 to r181 5/5. Emulated devices only, not tested on a real phone.
 
 - r182 (12:47: second no-notes pass): removed footer status line with cache name and file count, footer fault count line, internet note in photo tips. Data unchanged. Not tested on a real phone.
+
+## 2026-12-02 (later) - Phase 2a landed, Phase 2b started (SOFAR)
+- Phase 2a complete: dedup guard in consistency_check.py (negative control passed); verif.js cleaned (88 stale keys); 3 N records now V (GoodWe DT/SDT Wi-Fi module + No display per manual sec 6 p28-29; APsystems DS3 startup blinks per DS3 APAC Rev 1.5 sec 6.1.1 p15); reports regenerated; zero true duplicates confirmed (axpert brand+code groups are legit Fault/Warning pairs).
+- inverterfix.db rebuilt: 2728 records, V 2693 / A 3 / T 32 / N 0, db_verify 0 mismatches. Binary committed via new CI utility .github/workflows/build-db.yml (web binary upload kept failing HTTP 400; workflow rebuilds from canonical data + verifies + commits).
+- Phase 2b started: new fault_meta.json overlay fills faults.model / faults.source_page / faults.cause (db_build.py + db_verify.py extended; unknown overlay source/code fails the build = negative control). Brand 1 SOFAR HYD 3-6K-EP: all 139 records got model = HYD 3-6K-EP and source_page 83-90 (manual Issue 20 1.2025, Table 7-1; printed page = PDF page - 4, footers verified). cause left empty: Table 7-1 has no cause column.

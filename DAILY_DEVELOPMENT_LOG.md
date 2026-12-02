@@ -514,3 +514,103 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Verified: all 49 db codes present on the page; grouped rows matched by code set (manual '3401 3402 3404 3407 3410 3411 3412' = db '3401,3402,3404,3407,3410,3411,3412'; db ranges '6603-6604', '6701-6702', '8101-8104' = manual space-separated '6603 6604', '6701 6702', '8101 8102 8103 8104'; manual literal range row '6002-6412' matches db). Each record's name and every step sentence compared against the manual row's message/cause/corrective-measures text, 0 mismatches.
 - Honest notes: the page lists additional event numbers not in this db source (10108-10912 series, 6512, 7106-7355 series, 7622, 9003/9033/9035, 27103-27312, 29001/29004) - db stays a subset, nothing deleted. No separate cause column; cause stays empty. Page-citation coverage unchanged at 1178/2728 records (HTML source). Model column filled for all 49 records (model coverage 1503 -> 1552).
 - Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle.
+
+## 2026-12-02 - Sigenergy fix-text rewrite: 45 records from the official Alarm List v04 (parent-approved)
+
+- Source: Sigenergy Alarm List Version 04 (release date 2024-11-18), official PDF from sigenergy.com, 13 pages, table CODE | FAULT | ID | ID NAME | POSSIBLE CAUSE | SUGGESTION. New fix text is the manual's own SUGGESTION wording, verbatim per record (126 new steps across 45 records; automated check: 126/126 steps appear verbatim in the official text; negative controls: a fabricated step is correctly flagged, the old paraphrased texts score 0/85).
+- Reason per record: all 45 records carried editorial paraphrases of the SUGGESTION column in different vocabulary, some adding actions the manual does not print (e.g. 1001 'Upgrade again.'); 0 of 85 old steps matched the manual verbatim, so the brand could not be honestly marked compared-against-manual. Names unchanged (editorial parentheticals documented in fault_meta).
+- Backup of data11.js before the rewrite: /tmp/data11.js.bak-20261202-sigenergy. Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- 1001: Upgrade again. If it still fails, submit fault feedback in the mySigen app (Support > troubleshooting).
+- 1002: Check the DC cables for short circuits or broken insulation.
+- 1002: Check that the DC positive and negative are not shorted to ground.
+- 1002: If the fault only occurs on rainy days, re-check after the weather improves.
+- 1002: Check in the app that the ISO impedance protection value meets local rules.
+- 1003: The unit restarts by itself when the temperature returns to normal.
+- 1003: If repeated: improve ventilation at the installation and keep the unit out of direct sun.
+- 1004: Send standby/shutdown from the app, open the DC and AC switches and wait a few minutes.
+- 1004: Close the switches and start again.
+- 1004: If it stays, submit fault feedback in the app.
+- 1005: Check that the protective earth wire is connected properly.
+- 1005: If it stays, submit fault feedback in the app.
+- 1006: Measure the PV voltage of the alarmed string and compare it to the system maximum.
+- 1006: If it stays, submit fault feedback in the app.
+- 1007: Check string polarity. Wait until string current is below 0.5 A, open the DC switch, then correct the polarity.
+- 1008: Check whether the alarmed string has fewer panels than the others.
+- 1008: Check for shading or dirty panels on that string and for an odd panel orientation.
+- 1008: Open the DC switch before changing the string layout.
+- 1009: Turn off the PV DC switch and check the string for damaged cable, poor connector contact or burn marks.
+- 1009: Replace damaged cable or burnt parts and tighten loose connectors.
+- 1009: Turn the DC switch on and clear the AFCI fault in the app.
+- 1010: Check that the grid is supplied.
+- 1010: Check that the AC switch and circuit breaker are closed.
+- 1010: For off-grid products, confirm whether the off-grid function is enabled.
+- 1011: Measure the actual grid voltage. If it is above the set value, contact the grid operator.
+- 1011: Check the protection parameters in the app; change the overvoltage value only with the operator's consent.
+- 1012: Measure the actual grid voltage. If it is below the set value, contact the grid operator.
+- 1012: Check that the protection parameters in the app meet requirements.
+- 1013: Measure the actual grid frequency. If it is outside the set range, contact the grid operator.
+- 1013: Check that the protection parameters in the app meet requirements.
+- 1014: Measure the actual grid frequency. If it is outside the set range, contact the grid operator.
+- 1014: Check that the protection parameters in the app meet requirements.
+- 1015: Measure the phase voltages. If amplitude or phase difference is large, contact the power company.
+- 1016: Usually a short environmental change; the unit recovers by itself.
+- 1016: If frequent or not recovering, contact the service centre.
+- 1017: Usually a short environmental change; the unit recovers by itself.
+- 1017: If frequent or not recovering, contact the service centre.
+- 1018: CAN: restart the device and wait for recovery.
+- 1018: Meter: check that the meter communication port is connected reliably.
+- 1018: Gateway: check that the gateway communication port is connected reliably.
+- 1018: If it stays, submit fault feedback in the app.
+- 1019: May be caused by a short environmental change; the unit recovers by itself.
+- 1019: If frequent or not recovering, contact the service centre.
+- 1020: Clear the AFCI self-test circuit abnormality in the app, restart the device and wait for recovery.
+- 1020: If it stays, submit fault feedback in the app.
+- 1021: If the cause is excessive load power, reduce the load.
+- 1021: Check the AC output and load for a short circuit.
+- 1021: If it stays, go to Support > troubleshooting in the app or contact local service.
+- 1022: After confirming there is no safety hazard on site, release the emergency stop button.
+- 1024: Adjust the order of the three-phase wiring on the AC output side.
+- 1025: Check the grid-side wiring for a phase-to-ground short circuit.
+- 1026: If occasional, it may be a transient change; the unit returns to normal without intervention.
+- 1026: If frequent, contact the service centre.
+- 1027: If occasional, the unit returns to normal once the grid is stable.
+- 1027: If frequent, contact the service centre.
+- 2001: Upgrade the system software again. If it persists, submit fault feedback in the app.
+- 2002: Send standby/shutdown from the app, open the DC and AC switches, wait a few minutes, then restart from the app.
+- 2002: If it stays, submit fault feedback in the app.
+- 2003: Check that the installation location is well ventilated.
+- 2003: Check that the unit is not in direct sun.
+- 2004: Send standby/shutdown from the app, open the DC and AC switches, wait a few minutes, then restart from the app.
+- 2004: If it stays, submit fault feedback in the app.
+- 2005: Wait for the system to self-heat into its operating temperature range; the fault then clears.
+- 2006: Go to Support > troubleshooting in the app or contact local service.
+- 2007: Go to Support > troubleshooting in the app or contact local service.
+- 2008: If occasional, the unit recovers once the environment is stable.
+- 2008: If frequent or not recovering, contact the service centre.
+- 3001: Upgrade again. If it persists, submit fault feedback in the app.
+- 3002: Check that the installation location is well ventilated.
+- 3002: If it persists, submit fault feedback in the app.
+- 3003: Restart: open the DC and AC switches, close them and issue the boot command.
+- 3003: If it stays, submit fault feedback in the app.
+- 3008: Check the grid-side terminal wiring so that all three phases are connected.
+- 3011: Check the load. If the load is abnormal, wait for it to return to normal; the alarm resets by itself.
+- 3011: If the load is normal and it does not recover, check the load wiring.
+- 3012: Check that the wiring at the generator input terminals is correct.
+- 3013: Cancel the emergency shutdown signal once the system is back to normal.
+- 3014: Check that the equipment works normally. If the gateway is abnormal, open the inverter-side and generator-side switches.
+- 3014: If it persists, submit a fault report in the app.
+- 3015: Check that the equipment works normally. If the gateway is abnormal, open the inverter-side and generator-side switches; if normal, open the bypass switch again.
+- 3015: If it persists, submit a fault report in the app.
+- 4001: Check that the gateway communication interface is connected reliably.
+- 4001: Check that the gateway's internal communication switch is closed.
+- 4001: If it persists, submit feedback in the app.
+- 4004: Clear it manually in the app.
+## 2026-12-02 - Phase 2b brand 20/64: Sigenergy SigenStor (sigenergy, 45 records)
+
+- Source: official sigenergy.com PDF, Alarm List Version 04 (release date 2024-11-18), 13 pages (CDN blocks direct downloads; fetched through a browser session). Table CODE | FAULT | ID | ID NAME | POSSIBLE CAUSE | SUGGESTION, parsed via drawn table rects with merged cells across ID sub-rows; header repeats at page breaks.
+- Verified: all 45 db codes present (manual also skips 1023); names match after de-hyphenation except 2 documented editorial differences (2002, 2007). Step texts rewritten to the manual's own SUGGESTION wording (see rewrite section above). The document prints no page numbers; page citations use PDF page order (cover = page 1), stated in the evidence.
+- Honest notes: manual lists 7 further in-scope codes not in this db source (3004-3007, 3009, 3010, 4003) plus a 12-code 5xxx EV charging-pile section for a different product - db stays a subset, nothing deleted. Manual quirks kept verbatim and documented: 'troulessshooting' typo and 'port>' in 1018's suggestion. No per-record cause column; cause stays empty. Page-citation coverage now 1223/2728 records.
+- Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle.

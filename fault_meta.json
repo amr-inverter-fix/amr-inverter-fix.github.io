@@ -3122,5 +3122,185 @@
         "page": "51"
       }
     }
+  },
+  "sungrow": {
+    "model": "SG2-8K G2 Premium",
+    "evidence": "Sungrow SG2-8K G2 Premium Error List V1.3 (TD_202003, official Sungrow service site service.sungrowpower.com.au; version from the official filename), chapter 9 Troubleshooting and Maintenance, table Code | Description | Troubleshooting, printed pp. 56-62; printed page = PDF page + 55, footers verified on all 7 pages (this excerpt PDF carries no TOC). All 58 db codes verified present in this table; descriptions and troubleshooting texts compared record by record using word-position column parsing. The manual merges Troubleshooting cells: 044/045/046/048 share one cell (wait for recovery / contact Sungrow Service), 315/316 share one cell (channel sampling anomaly), 409/503/504/505/506 share one cell (contact Sungrow Service if repeated) - verified visually in the rendered PDF. The manual lists 2 further codes not in this db source (501 external memory warning, 514 Sungrow Meter communication warning) - db stays a subset, nothing deleted. cause left empty: Description/Troubleshooting columns, no separate cause column.",
+    "records": {
+      "002": {
+        "page": "56"
+      },
+      "003": {
+        "page": "57"
+      },
+      "004": {
+        "page": "57"
+      },
+      "005": {
+        "page": "57"
+      },
+      "006": {
+        "page": "57"
+      },
+      "007": {
+        "page": "57"
+      },
+      "008": {
+        "page": "57"
+      },
+      "009": {
+        "page": "57"
+      },
+      "010": {
+        "page": "57"
+      },
+      "011": {
+        "page": "58"
+      },
+      "012": {
+        "page": "58"
+      },
+      "014": {
+        "page": "58"
+      },
+      "015": {
+        "page": "58"
+      },
+      "016": {
+        "page": "58"
+      },
+      "019": {
+        "page": "58"
+      },
+      "020": {
+        "page": "58"
+      },
+      "021": {
+        "page": "58"
+      },
+      "022": {
+        "page": "58"
+      },
+      "028": {
+        "page": "58"
+      },
+      "029": {
+        "page": "58"
+      },
+      "036": {
+        "page": "59"
+      },
+      "037": {
+        "page": "59"
+      },
+      "038": {
+        "page": "59"
+      },
+      "039": {
+        "page": "59"
+      },
+      "041": {
+        "page": "59"
+      },
+      "043": {
+        "page": "59"
+      },
+      "044": {
+        "page": "59"
+      },
+      "045": {
+        "page": "59"
+      },
+      "046": {
+        "page": "59"
+      },
+      "048": {
+        "page": "59"
+      },
+      "053": {
+        "page": "59"
+      },
+      "054": {
+        "page": "60"
+      },
+      "056": {
+        "page": "60"
+      },
+      "059": {
+        "page": "60"
+      },
+      "061": {
+        "page": "60"
+      },
+      "070": {
+        "page": "60"
+      },
+      "084": {
+        "page": "60"
+      },
+      "085": {
+        "page": "60"
+      },
+      "087": {
+        "page": "60"
+      },
+      "088": {
+        "page": "60"
+      },
+      "089": {
+        "page": "60"
+      },
+      "100": {
+        "page": "61"
+      },
+      "101": {
+        "page": "61"
+      },
+      "102": {
+        "page": "61"
+      },
+      "106": {
+        "page": "61"
+      },
+      "200": {
+        "page": "61"
+      },
+      "201": {
+        "page": "61"
+      },
+      "202": {
+        "page": "61"
+      },
+      "203": {
+        "page": "61"
+      },
+      "306": {
+        "page": "61"
+      },
+      "315": {
+        "page": "61"
+      },
+      "316": {
+        "page": "61"
+      },
+      "320": {
+        "page": "62"
+      },
+      "409": {
+        "page": "62"
+      },
+      "503": {
+        "page": "62"
+      },
+      "504": {
+        "page": "62"
+      },
+      "505": {
+        "page": "62"
+      },
+      "506": {
+        "page": "62"
+      }
+    }
   }
 }

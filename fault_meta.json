@@ -3647,5 +3647,164 @@
         "page": "54"
       }
     }
+  },
+  "invt": {
+    "model": "XG100-150KTR-PRO (iMars grid-tied solar inverter)",
+    "evidence": "INVT XG100-150KTR-PRO Grid-tied Solar Inverter User Manual V1.0 (version from the official filename at invt.com; the document prints no revision), INVT Solar Technology (Shenzhen), chapter 7 Fault isolation: Table 7-1 Inverter fault code (printed pp. 38-39) and Table 7-2 inverter alarm code (printed p. 40); printed page = PDF page - 4, footers verified on PDF pp. 42-47 plus the TOC. Verified record by record: all 47 fault display codes and all 4 alarm entries (two ranged: 01-01..01-10 Fan1-Fan10 incl. Internal fan 1-2, 03-01..03-20 String 1-20) present; fault information text compared per record. Documented differences (db names kept, no edits): db prefixes the manual's Fault types for groups 10/19 and appends it for group 06, drops the manual's stray leading 'The' (05-03/04, 06-01..04), normalizes the manual's letterspacing artifact (31-04 'M a in s'), and adds an explanatory parenthetical on 37-01; manual's own wording quirks kept out of the db: 'mutation of failure' (10-02/03/04), 'inconsistencies' (19-02/03/04), 'Mains overfrequency 1/2 order' (33-02, 33-04 sub 04), 'DSP2 with ARM SCI' (09-02, while 09-01 prints 'and'), 43-01 info 'Leakage current sensor fault' under type 'self-checking of leakage current'. 33-04 verified listed twice in the manual (sub 03 underfrequency level 2 + sub 04 overfrequency 2 order), as the db name states. No remedy column exists; the db step matches the manual's printed p. 41 note (contact the supplier with model, serial number, versions, fault code). No cause column; cause stays empty. Code sets identical, nothing extra, nothing deleted.",
+    "records": {
+      "01-01": {
+        "page": "38"
+      },
+      "01-02": {
+        "page": "38"
+      },
+      "03-01": {
+        "page": "38"
+      },
+      "03-02": {
+        "page": "38"
+      },
+      "03-03": {
+        "page": "38"
+      },
+      "05-01": {
+        "page": "38"
+      },
+      "05-02": {
+        "page": "38"
+      },
+      "05-03": {
+        "page": "38"
+      },
+      "05-04": {
+        "page": "38"
+      },
+      "06-01": {
+        "page": "38"
+      },
+      "06-02": {
+        "page": "38"
+      },
+      "06-03": {
+        "page": "38"
+      },
+      "06-04": {
+        "page": "38"
+      },
+      "07-01": {
+        "page": "38"
+      },
+      "08-01": {
+        "page": "38"
+      },
+      "09-01": {
+        "page": "38"
+      },
+      "09-02": {
+        "page": "38"
+      },
+      "09-03": {
+        "page": "38"
+      },
+      "09-04": {
+        "page": "38"
+      },
+      "09-05": {
+        "page": "38"
+      },
+      "10-01": {
+        "page": "38"
+      },
+      "10-02": {
+        "page": "38"
+      },
+      "10-03": {
+        "page": "38"
+      },
+      "10-04": {
+        "page": "39"
+      },
+      "11-01": {
+        "page": "39"
+      },
+      "11-02": {
+        "page": "39"
+      },
+      "12-01": {
+        "page": "39"
+      },
+      "14-01": {
+        "page": "39"
+      },
+      "14-02": {
+        "page": "39"
+      },
+      "14-03": {
+        "page": "39"
+      },
+      "19-01": {
+        "page": "39"
+      },
+      "19-02": {
+        "page": "39"
+      },
+      "19-03": {
+        "page": "39"
+      },
+      "19-04": {
+        "page": "39"
+      },
+      "19-05": {
+        "page": "39"
+      },
+      "31-01": {
+        "page": "39"
+      },
+      "31-02": {
+        "page": "39"
+      },
+      "31-03": {
+        "page": "39"
+      },
+      "31-04": {
+        "page": "39"
+      },
+      "31-05": {
+        "page": "39"
+      },
+      "31-08": {
+        "page": "39"
+      },
+      "33-01": {
+        "page": "39"
+      },
+      "33-02": {
+        "page": "39"
+      },
+      "33-04": {
+        "page": "39"
+      },
+      "37-01": {
+        "page": "39"
+      },
+      "43-01": {
+        "page": "39"
+      },
+      "45-01": {
+        "page": "39"
+      },
+      "01-01 to 01-10": {
+        "page": "40"
+      },
+      "02-01": {
+        "page": "40"
+      },
+      "02-02": {
+        "page": "40"
+      },
+      "03-01 to 03-20": {
+        "page": "40"
+      }
+    }
   }
 }

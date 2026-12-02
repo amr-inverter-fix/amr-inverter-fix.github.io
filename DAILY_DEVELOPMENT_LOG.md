@@ -905,3 +905,168 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 
 - Source and parsing as above. All 43 db codes = the manual's 31 fault-table codes + 12 warning-table codes, same order; names match the table text (warning records carry a "Warning: " prefix). Step texts rewritten (see above); cause filled for the 15 troubleshooting records; page citation on all 43 ("19, 27" style: fault/warning table page + troubleshooting page where applicable).
 - Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1309/2728 records; cause coverage 43 -> 58.
+
+## 2026-12-02 - FIMER PVS-330-TL fix-text rewrite: 42 records from the official alarm manual (parent-approved)
+
+- Source: FIMER "PVS-330-TL Inverter Alarm Manual" REV_A_2026.06.12, internal Issue 01 (2026-05-11), official fimer.com PDF (56 pages, text layer present, tables extracted with pdfplumber word positions and verified visually against rendered pages). Printed page = PDF page - 2.
+- Steps now carry: one severity line per record built from the manual's own Alarm Attribute (severity) and Impact on the System tables ("Manual severity: X[. Impact: Y]"), then the manual's Suggestion table rows verbatim, one step per row. Cause field filled for all 42 records from the Possible Cause table (Cause ID + text, verbatim). Page citation on all 42 (per-alarm section page).
+- Removed: the paraphrased "Cause IDs X to Y (summary): " prefixes the db had wrapped around the verbatim suggestions, and 4 invented "Qualified technician only: switching or disconnecting is not for self-service." lines (codes 2010, 2062, 2064, 2068; the words "qualified"/"self-service" appear nowhere in the manual).
+- Added: severity line for 2015 (the manual marks it Warning; the old record carried none). 2065 keeps the manual's footnote wording: "Minor for cause IDs 1 to 9, Warning for cause ID 10 (manual note)" (Alarm Attribute table footnote a, verified visually).
+- Manual quirks kept verbatim and documented: 2001 suggestion 1-10 ends "...alarm cause IDs: String 2" (printed truncation, verified visually on printed page 7); bullet glyphs inside 2001 suggestion rows kept as printed. 13 records (2002-2008, 2021, 2031, 2041, 2042, 2070, 2071) were already verbatim and are unchanged except cause/page metadata where added.
+- 25 manual alarm sections have no db record (2080 mentions another product; 2081-61440 were not readable in the brand-16 round); db remains a subset, names unchanged, no records added or deleted.
+- Backup of data16.js before the rewrite: /tmp/data16.js.bak-20261202-fimerpvs. Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- 2001: Manual severity: Major.
+- 2001: Cause IDs 1 to 10 (PV array not properly configured, too many PV modules in series): 1. If the DC switch is on, check the series connection configurations of the PV string. If the maximum open-circuit voltage of the PV string is higher than the maximum input voltage, contact your vendor or technical support. If it is lower than the maximum input voltage, ensure that the maximum open-circuit voltage of the PV string is lower than or equal to the maximum operating voltage of the device. after the PV array is correctly configured, the device alarm is automatically cleared. 2. If the DC switch is off, contact your vendor or technical support.
+- 2001: Cause IDs 13 to 22 (MPPT1 to MPPT10 PV string open-circuit voltage exceeds the limit at the current altitude): 1. Check the number of PV modules connected in series in MPPT1 PV string (MPPT2 to MPPT10 for cause IDs 14 to 22) by referring to the user manual. Ensure that the open-circuit voltage of the PV string is less than or equal to the maximum operating voltage allowed for the equipment at the current altitude. After the PV array configuration is corrected, the alarm will be automatically cleared. 2. Check whether the altitude is correctly configured.
+- 2002: Manual severity: Major.
+- 2002: Recommended: Check that the PV string power cable does not arc and is in good contact.
+- 2003: Manual severity: Major.
+- 2003: • Check whether the string cables arc or are in poor contact. • The following is the mapping between PV strings and alarm cause IDs: [IDs 1–n correspond to PV strings 1–n respectively.]
+- 2004: Manual severity: Major. Impact: The device is shut down.
+- 2004: Turn off the AC and DC switches, and check the input voltage. If the input voltage exceeds the upper limit, contact your vendor or technical support. If the voltage is within the normal range, turn on the AC and DC switches. If the fault persists, contact your vendor or technical support.
+- 2005: Manual severity: Major. Impact: The device is shut down.
+- 2005: Power off the device (turn off the AC switch and DC switch, and wait for a period specified on the device safety warning label), and then perform the following operations: Check whether the DC terminals are connected in reverse polarity. If yes, adjust the DC polarities.
+- 2006: Manual severity: Major. Impact: The device is shut down.
+- 2006: Power off the device (turn off the AC switch and DC switch, and wait for a period specified on the device safety warning label), and then perform the following operations: Check whether the DC terminals are short-circuited or connected in reverse polarity. If yes, adjust the DC bus cable connection.
+- 2007: Manual severity: Major.
+- 2007: Power off the device (turn off the AC switch and DC switch, and wait for a period specified on the device safety warning label), and then perform the following operations: Check whether the DC terminals are connected in series. If yes, adjust the DC bus cable connection.
+- 2008: Manual severity: Major.
+- 2008: Power off the device (turn off the AC switch and DC switch, and wait for a period specified on the device safety warning label), and then perform the following operations: Check whether the DC terminals are connected securely. If not, adjust the DC bus cable connection.
+- 2009: Manual severity: Major.
+- 2009: 1. Check the output-to-ground impedance of the PV array. If a short circuit or inadequate insulation is detected, rectify it.
+- 2009: 2. If auto recovery from string-to-ground short-circuit protection is disabled, check and rectify the preceding faults, and manually clear the alarm.
+- 2009: 3. If auto recovery from string-to-ground short-circuit protection is enabled, the alarm will be automatically cleared after fault recovery.
+- 2010: Manual severity: Major.
+- 2010: 1. If any DC SWITCH is OFF when the device is running, do not turn on the switch directly. (If the device appearance is abnormal, remove the DC terminals after the PV string current decreases to below 0.01 A.) Contact your vendor or technical support.
+- 2010: 2. If the DC SWITCH is OFF during the first power-on, do not turn it on directly. (If the device appearance is abnormal, remove the DC terminals after the PV string current decreases to below 0.01 A.) Check the cable connection as required. If an exception is found, rectify it and then turn on the DC switch as required.
+- 2010: 3. If any DC SWITCH is ON, turn off the AC and DC switches. Check the cable connection as required. If an exception is found, rectify it and then turn on the DC switch as required. If no exception is found, contact your vendor or technical support.
+- 2010: Cable connection check requirements: (1) Check whether at least one PV string corresponding to the switch that is OFF is connected. (2) Check whether a PV string is reversely connected.
+- 2010: Switch turn-on sequence: (1) Turn on the AUX SWITCH manually. (2) Wait for about 1 minute. After the PV indicator is on, turn on all DC SWITCH manually. (3) Turn off the AUX SWITCH manually.
+- 2010: Qualified technician only: switching or disconnecting is not for self-service.
+- 2011: Manual severity: Major.
+- 2011: 1. Wait until the PV string current decreases to below 0.01 A, set DC SWITCH to OFF, and check whether the positive and negative terminals of the PV string are reversely connected and whether PV+ is short-circuited to PV–. If yes, rectify the PV string fault.
+- 2011: 2. If the device fault persists after the PV string fault is rectified, reset the device on the local app or WebUI of the upper-layer controller. Alternatively, turn off the AC and DC switches, wait for 5 minutes, and then turn on the AC and DC switches.
+- 2011: 3. The following is the mapping between PV strings and alarm cause IDs: [IDs 1–n correspond to PV strings 1–n respectively.]
+- 2012: Manual severity: Warning.
+- 2012: 1. Check whether the number of PV modules connected in series to this PV string is less than the number of PV modules connected in series to the other PV strings connected in parallel with this PV string. If yes, wait until the PV string current drops to below 0.01 A, set DC SWITCH to OFF, and adjust the number of PV modules in the PV string.
+- 2012: 2. Check whether the PV string is shaded.
+- 2012: 3. Check whether the open-circuit voltage of the PV string is normal.
+- 2012: 4. Check whether PV modules in the PV string are connected in reverse polarity.
+- 2012: 5. The following is the mapping between PV strings and alarm cause IDs: [IDs 1–n correspond to PV strings 1–n respectively.]
+- 2013: Manual severity: Warning.
+- 2013: 1. Check whether the PV string current is obviously lower than the currents of other PV strings.
+- 2013: 2. If yes, check whether the PV string is shaded.
+- 2013: 3. If the PV string is clean and not shaded, check whether any PV module is faulty.
+- 2013: 4. The following is the mapping between PV strings and alarm cause IDs: IDs 1–n correspond to PV strings 1–n respectively.
+- 2014: Manual severity: Major.
+- 2014: 1. If no PID compensation device is deployed in the system, disable the PID protection function. Note: If the PID protection function is disabled but the nighttime reactive power compensation is enabled, PV module degradation may occur.
+- 2014: 2. If there is a PID compensation device in the system, check whether it is faulty. If yes, rectify the fault.
+- 2014: 3. Check whether the device and PID compensation device have consistent compensation direction settings. If not, adjust the settings based on the PV module model. (Note: If the PV– is set to positive offset, the voltage between the PV– of the device and the ground should be greater than 0 V to clear the alarm; if the PV+ is set to negative offset, the voltage between the PV+ of the device and the ground should be less than 0 V to clear the alarm.)
+- 2014: 4. If the alarm occurs repeatedly, contact your dealer or technical support.
+- 2015: 1. Check whether cables are properly connected to the inverter terminals.
+- 2015: 2. Check whether cables are properly connected to the PV string terminals.
+- 2015: 3. If a 2-in-1 terminal is used, check whether it is normal.
+- 2015: 4. If the string connection status is manually configured, check whether the configured status is consistent with the actual connection status. The following is the mapping between PV strings and alarm cause IDs: [IDs 1–n correspond to PV strings 1–n respectively.]
+- 2021: Manual severity: Major.
+- 2021: Clear the AFCI check alarm and restart the device. If the fault persists, contact your vendor or technical support.
+- 2031: Manual severity: Major. Impact: The device is shut down.
+- 2031: Check the impedance of the phase wire to PE, locate the position with low impedance, and rectify the fault.
+- 2032: Manual severity: Major. Impact: The device is shut down.
+- 2032: 1. Check whether the AC voltage is normal.
+- 2032: 2. Check whether the AC circuit is disconnected or the AC circuit breaker is OFF. If the AC switch is OFF, do not turn it on directly. Check whether the impedance of the device or external cables is normal. If the impedance is normal, turn on the AC switch. If the impedance is abnormal, contact your vendor or technical support.
+- 2033: Manual severity: Major. Impact: The device is shut down.
+- 2033: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2033: 2. If the alarm occurs frequently, check whether the power grid voltage is within the allowed range. If not, contact the local power operator. If yes, modify the power grid undervoltage protection threshold after obtaining the consent of the local power operator.
+- 2033: 3. If the fault persists for a long time, check the connection between the AC switch and power cables.
+- 2034: Manual severity: Major. Impact: The device is shut down.
+- 2034: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2034: 2. If the alarm occurs frequently, check whether the power grid voltage is within the allowed range. If not, contact the local power operator. If yes, modify the power grid overvoltage protection threshold after obtaining the consent of the local power operator.
+- 2034: 3. Check whether the peak voltage of the power grid is too high. If the fault occurs frequently and persists for a long time, contact the local power operator.
+- 2035: Manual severity: Major. Impact: The device is shut down.
+- 2035: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2035: 2. If the alarm occurs frequently, check whether the power grid voltage is within the normal range. If not, contact the local power operator.
+- 2035: 3. If the fault persists for a long time, check the connection of the AC cable.
+- 2035: 4. If the AC cable is correctly connected and the alarm persists and affects the operation of the plant, contact the local power operator.
+- 2036: Manual severity: Major. Impact: The device is shut down.
+- 2036: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2036: 2. If the alarm occurs frequently, check whether the power grid frequency is within the allowed range. If not, contact the local power operator. If yes, modify the power grid overfrequency protection threshold after obtaining the consent of the local power operator.
+- 2037: Manual severity: Major. Impact: The device is shut down.
+- 2037: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2037: 2. If the alarm occurs frequently, check whether the power grid frequency is within the allowed range. If not, contact the local power operator. If yes, modify the power grid underfrequency protection threshold after obtaining the consent of the local power operator.
+- 2038: Manual severity: Major. Impact: The device is shut down.
+- 2038: 1. If the alarm occurs occasionally, the power grid may be abnormal temporarily. The device automatically recovers after detecting that the power grid becomes normal.
+- 2038: 2. If the alarm occurs frequently, check whether the power grid frequency is within the allowed range. If not, contact the local power operator.
+- 2039: Manual severity: Major. Impact: The device is shut down.
+- 2039: 1. The device detects its external working conditions in real time. After the fault is rectified, the device automatically recovers.
+- 2039: 2. If the alarm occurs frequently and affects the operation of the power plant, check whether AC short circuit exists. If the fault persists, contact your vendor or technical support.
+- 2040: Manual severity: Major. Impact: The device is shut down.
+- 2040: 1. The device detects its external working conditions in real time. After the fault is rectified, the device automatically recovers.
+- 2040: 2. If the alarm occurs frequently, contact your dealer or technical support.
+- 2041: Manual severity: Major. Impact: The device is shut down.
+- 2041: Check whether the AC cable connection is normal.
+- 2042: Manual severity: Major.
+- 2042: Check whether the AC cable connection is normal.
+- 2051: Manual severity: Major. Impact: The device is shut down.
+- 2051: 1. If the alarm occurs occasionally, the external circuit may be abnormal temporarily. The device will automatically recover after the fault is rectified.
+- 2051: 2. If the alarm occurs frequently or persists, check whether the DC-to-ground resistance is too low.
+- 2061: Manual severity: Major. Impact: The device is shut down.
+- 2061: Power off the device (turn off the AC switch and DC switch, and wait for a period specified on the device safety warning label), and then perform the following operations:
+- 2061: 1. Check that the PE cable of the device is connected properly.
+- 2061: 2. If the device is connected to a TN power grid, check whether the neutral wire is properly connected and whether the voltage to ground is normal.
+- 2061: 3. After powering on the device, check whether the output mode set on the device matches the actual cable connection.
+- 2062: Manual severity: Major. Impact: The device cannot be started.
+- 2062: Cause ID 1 (short circuit or poor insulation between the PV array and the ground): 1. Set Insulation resistance protection to the minimum value and restart the inverter. 2. Check that the PE cable of the device is correctly connected. 3. Check the output-to-ground impedance of the PV array. If a short circuit or inadequate insulation is detected, rectify it.
+- 2062: Cause ID 2 (battery rack short-circuited to the ground or poor insulation): Send a shutdown command to devices connected to the same DC bus. Start insulation impedance detection for the battery rack to locate the fault. After the fault is located: 1. Check the battery rack-to-ground impedance. If a short circuit or inadequate insulation is found, rectify it. 2. Check that the PE cable of the device is correctly connected. 3. If the impedance is lower than the specified protection threshold in rainy and cloudy days, change the Insulation resistance protection threshold setting.
+- 2062: Qualified technician only: switching or disconnecting is not for self-service.
+- 2063: Manual severity: Minor. Impact: The device is shut down.
+- 2063: 1. Check the ventilation and ambient temperature of the device installation position.
+- 2063: 2. If the ventilation is poor or the ambient temperature exceeds the upper threshold, improve the ventilation and heat dissipation.
+- 2063: 3. If the fault persists, contact your vendor or technical support.
+- 2064: Manual severity: Major. Impact: The device is shut down.
+- 2064: Cause IDs 1, 10, 11, 12, 20 (major fault in the internal circuit): 1. If any DC SWITCH is OFF, do not turn on the AC or DC switch. (If the device appearance is abnormal, remove the DC terminals after the PV string current decreases to below 0.01 A.) Contact your vendor or technical support. 2. If the DC SWITCH is not turned off, wait until the DC current has decreased to less than 0.01 A on the same day, turn off the AC and DC switches, disconnect the DC side, and contact the vendor or technical support. Do not turn on the DC switch or issue a reset command.
+- 2064: Cause IDs 2 to 9 and 13 to 19 (internal circuit fault, or protection due to external factors such as the power grid): 1. Turn off the AC and DC switches, and check whether the harmonics from the power grid and the insulation of input and output power cables are normal. 2. If the power grid and cable insulation are normal, turn on the AC and DC switches 5 minutes later. If the fault persists, contact your vendor or technical support. 3. If the device appearance is abnormal, turn off the AC and DC switches, wait until the PV string current decreases to below 0.01 A, and remove the DC terminals.
+- 2064: Qualified technician only: switching or disconnecting is not for self-service.
+- 2065: Manual severity: Minor for cause IDs 1 to 9, Warning for cause ID 10 (manual note). Impact: The device cannot be started.
+- 2065: Cause IDs 1 to 8 (update failed, or incorrect communication protocol version): 1. Perform the update again. 2. If the update fails for multiple times, contact your vendor or technical support.
+- 2065: Cause ID 9 (device temperature too high, or DC side not powered on): 1. Wait until the device temperature drops or the DC power is turned on, and then perform the update again. 2. If the update fails multiple times, contact your vendor or technical support.
+- 2065: Cause ID 10 (the optimizer needs to be updated): 1. Update the optimizer. 2. If the update fails multiple times, contact your vendor or technical support.
+- 2066: Manual severity: Warning. Impact: The features under license control are not available without license permissions.
+- 2066: 1. Apply for a new certificate.
+- 2066: 2. Load the new certificate.
+- 2067: Manual severity: Major.
+- 2067: Cause ID 1 (power meter communication interrupted): 1. Check whether the configured power meter model is the same as the actual model. 2. Check whether the communications parameters for the power meter are the same as the RS485 configurations of the device. 3. Check whether the power meter is powered on and whether the RS485 communications cable is connected correctly. 4. Check whether the power supply to the power meter is abnormal due to a power grid failure.
+- 2067: Cause ID 2 (the CT is disconnected from the meter): Check whether the CT is correctly connected to the meter.
+- 2067: Cause ID 3 (the PT is disconnected from the meter): Check whether the PT is correctly connected to the meter.
+- 2068: Manual severity: Minor.
+- 2068: Cause IDs 1 to 5 (battery faulty, battery communication interrupted, battery circuit breaker disconnected while running, or a battery port connected to more than two batteries): 1. If the battery fault indicator is steady on or blinking, contact the battery supplier. 2. Check that the battery is enabled, the communications cable and power cable are connected correctly, and the communication parameters are consistent with the RS485 configuration on the device. 3. Check that the auxiliary power switch on the battery is set to ON. 4. Send a shutdown command, turn off the AC switch, DC switch, and battery switch. Wait for 5 minutes and turn on the battery switch, AC switch, and DC switch in sequence. 5. If batteries have been removed, set Battery type to None. 6. If the alarm persists, contact your vendor or technical support.
+- 2068: Cause ID 6 (incompatible energy storage devices connected): 1. Remove incompatible energy storage devices by referring to the product documentation. 2. If the alarm persists, contact your vendor or technical support.
+- 2068: Cause ID 7 (communication congestion due to low meter baud rate): 1. Manually negotiate the baud rate. For details, see the user manual. 2. If the negotiated baud rate of the RS485-2 bus is lower than 115200 bps, replace the meter with one that supports a higher baud rate. 3. If the fault persists, contact the vendor or technical support.
+- 2068: Cause ID 8 (number of battery racks exceeds the upper limit): 1. Ensure that the number of connected battery racks does not exceed the upper limit. For details, see the user manual of the device. 2. If the fault persists, contact the vendor or technical support.
+- 2068: Cause ID 9 (PV terminals incorrectly connected to the BAT terminals, or BAT terminals loose or not connected): 1. Check whether the BAT terminals are correctly and securely connected. 2. If the fault persists, contact the vendor or technical support.
+- 2068: Cause ID 10 (ESS software version outdated; the manual says this applies only to the SUN2000-(6K-15K)-MBL0 series): Update the ESS software to the latest version.
+- 2068: Qualified technician only: switching or disconnecting is not for self-service.
+- 2070: Manual severity: Major.
+- 2070: Check that the voltage at the grid connection point of the device is normal.
+- 2071: Manual severity: Major.
+- 2071: Check that the voltage at the grid connection point of the device is normal.
+- 2072: Manual severity: Major.
+- 2072: 1. Check whether the voltage at the grid connection point exceeds the upper threshold. If yes, contact the local power operator.
+- 2072: 2. If you have confirmed that the voltage at the grid connection point exceeds the upper threshold, modify the overvoltage protection threshold after obtaining the consent of the local power operator.
+- 2072: 3. Check whether the peak grid voltage exceeds the upper threshold.
+- 2075: Manual severity: Warning.
+- 2075: 1. Turn off the AC switch, DC switch, disconnect the external device connected to the alarm port, and power on the device again.
+- 2075: 2. Manually clear the alarm by referring to the user manual. If the alarm persists, contact your dealer or technical support to rectify the fault. If the alarm is cleared, it indicates that the port is normal. Then check that the pins in the power port on the external device are not short-circuited.
+- 2075: 3. After replacing the external device, start a self test according to the user manual and ensure that the port functions properly.
+- 2077: Manual severity: Major.
+- 2077: 1. Check whether the device output is short-circuited.
+- 2077: 2. Check whether the device load exceeds the rated power.
+- 2077: 3. If the irradiance or battery is low, remove some loads.
+- 2077: 4. After the preceding problems are resolved, manually clear the alarm.
+
+## 2026-12-02 - Phase 2b brand 23/64: FIMER PVS-330-TL (fimerpvs, 42 records)
+
+- Source and parsing as above. All 42 db codes verified present in the manual's per-alarm sections in order; names match the manual's alarm names. Step texts rewritten (see above); cause filled for all 42 from the Possible Cause table; page citation on all 42.
+- Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1351/2728 records; cause coverage 58 -> 100.

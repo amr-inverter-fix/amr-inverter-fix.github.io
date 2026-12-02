@@ -795,3 +795,113 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Source: official mydeltasolar.deltaww.com PDF (above). Parsed via word-position columns (two page layouts, cuts 78/217 and 89/210); records wrap across lines and pages, boundaries verified against the raw layout dump.
 - Verified: all 43 db records present in the same order across Tables 7-1/7-2/7-3; names match the Message column (4 warning-suffix records documented). Step texts rewritten to the manual's own Action wording (see rewrite section above); cause field filled from the Possible-cause column for all 43. Code sets identical: nothing extra, nothing deleted.
 - Build: db_build + db_verify 0 mismatches (local and CI-rebuilt dev db), CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1266/2728 records; cause coverage 0 -> 43.
+## 2026-12-02 - Must fix-text rewrite: 43 records from the official PV1800 PRO manual (parent-approved)
+
+- Source: MUST PV1800 PRO 3-5.2KW 100A user manual 4200-010017-05A1 T1.5 (official manufacturer server sw.mustpower.com; CorelDRAW PDF with no text layer, tables transcribed visually from 200dpi renders, every cell verified twice with crops). Fault Reference Code table printed pp. 19-20, Warning Indicator table printed p. 21, TROUBLE SHOOTING table printed p. 27. Printed page = PDF page - 3.
+- 15 records with a manual remedy (01, 02, 03, 05, 06, 07, 08, 09, 51, 52, 53, 55, 56, 57, 58): steps = the manual's What-to-do wording verbatim, cause field = the Explanation/Possible-cause column verbatim. Manual quirks kept verbatim: "Return to repair cente" (printed truncation, codes 08/09/53/57), "Internal components filed.", "Check if spec and quantity of batteries are meet requirements.", merged What-to-do cell shared by codes 51/52/55.
+- 28 records have no remedy anywhere in the manual (16 fault + 12 warning codes): each now carries the single honest line "The manual gives no remedy for this code." / "The manual gives no remedy for this warning." (parent-approved option a, 8:55pm), page-cited to its table. The invented "Added note (not from the manual)..." lines were removed from all records. Names unchanged.
+- Reason per record: old steps were paraphrases with meta-commentary ("per the manual's troubleshooting table...", "Qualified technician only: ...") plus the invented Added-note lines. All 43 db codes verified present in the manual's tables in the same order; nothing extra, nothing missing.
+- Backup of data2.js before the rewrite: /tmp/data2.js.bak-20261202-must. Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- 01: Replace the fan (per the manual's troubleshooting table, fault code 01).
+- 02: Check whether the air flow of the unit is blocked or whether the ambient temperature is too high.
+- 03: Check that the specification and quantity of the batteries meet requirements.
+- 03: Return to a repair center.
+- 03: Qualified technician only: repairs are not for self-service.
+- 04: Listed in the manual's fault code table; the manual gives no remedy for code 04.
+- 04: Added note (not from the manual): check battery connection and charge state, or contact a technician.
+- 05: Check that the wiring is connected well and remove the abnormal load.
+- 06: Reduce the connected load.
+- 06: Return to a repair center.
+- 06: Qualified technician only: repairs are not for self-service.
+- 58: Reduce the connected load.
+- 58: Return to a repair center.
+- 58: Qualified technician only: repairs are not for self-service.
+- 07: Reduce the connected load by switching off some equipment.
+- 08: Internal components failed per the manual.
+- 08: Return to a repair center.
+- 08: Qualified technician only: repairs are not for self-service.
+- 09: Internal components failed per the manual.
+- 09: Return to a repair center.
+- 09: Qualified technician only: repairs are not for self-service.
+- 53: Internal components failed per the manual.
+- 53: Return to a repair center.
+- 53: Qualified technician only: repairs are not for self-service.
+- 57: Return to a repair center.
+- 57: Qualified technician only: repairs are not for self-service.
+- 11: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 11: Added note (not from the manual): contact a technician.
+- 21: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 21: Added note (not from the manual): contact a technician.
+- 22: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 22: Added note (not from the manual): contact a technician.
+- 23: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 23: Added note (not from the manual): contact a technician.
+- 24: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 24: Added note (not from the manual): contact a technician.
+- 25: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 25: Added note (not from the manual): contact a technician.
+- 26: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 26: Added note (not from the manual): contact a technician.
+- 27: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 27: Added note (not from the manual): check whether the air flow is blocked or the ambient temperature is too high, as for code 02.
+- 31: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 31: Added note (not from the manual): contact a technician.
+- 32: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 32: Added note (not from the manual): contact a technician.
+- 33: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 33: Added note (not from the manual): contact a technician.
+- 41: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 41: Added note (not from the manual): check the grid input voltage.
+- 42: Listed in the manual's fault code table; the manual gives no remedy for this code.
+- 42: Added note (not from the manual): check the grid input voltage.
+- 43: Listed in the manual's fault code table; no separate remedy given.
+- 44: Listed in the manual's fault code table; no separate remedy given.
+- 51: Restart the unit. If the error happens again, return it to a repair center.
+- 52: Restart the unit. If the error happens again, return it to a repair center.
+- 55: Restart the unit. If the error happens again, return it to a repair center.
+- 56: Check that the battery wires are connected well.
+- 56: If the battery is connected well, return to a repair center.
+- 61: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 61: The manual gives no remedy for this warning.
+- 61: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 62: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 62: The manual gives no remedy for this warning.
+- 62: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 63: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 63: The manual gives no remedy for this warning.
+- 63: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 64: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 64: The manual gives no remedy for this warning.
+- 64: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 67: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 67: The manual gives no remedy for this warning.
+- 67: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 70: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 70: The manual gives no remedy for this warning.
+- 70: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 72: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 72: The manual gives no remedy for this warning.
+- 72: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 73: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 73: The manual gives no remedy for this warning.
+- 73: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 74: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 74: The manual gives no remedy for this warning.
+- 74: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 75: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 75: The manual gives no remedy for this warning.
+- 75: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 76: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 76: The manual gives no remedy for this warning.
+- 76: Added note (not from the manual): check the matching fault entries or contact a technician.
+- 77: Warning codes as listed in the manual's Warning Indicator table (icon flashing).
+- 77: The manual gives no remedy for this warning.
+- 77: Added note (not from the manual): check the matching fault entries or contact a technician.
+
+## 2026-12-02 - Phase 2b brand 22/64: Must PV1800 PRO series (must, 43 records)
+
+- Source and parsing as above. All 43 db codes = the manual's 31 fault-table codes + 12 warning-table codes, same order; names match the table text (warning records carry a "Warning: " prefix). Step texts rewritten (see above); cause filled for the 15 troubleshooting records; page citation on all 43 ("19, 27" style: fault/warning table page + troubleshooting page where applicable).
+- Build: db_build + db_verify 0 mismatches, CONSISTENCY OK (2728 records, 64 brands, V 2693 / A 3 / T 32). Retrieval re-measured unchanged: P@1 0.945, MRR 0.972, 0 not_found / 727 probes. Reports regenerated in the same cycle. Page-citation coverage now 1309/2728 records; cause coverage 43 -> 58.

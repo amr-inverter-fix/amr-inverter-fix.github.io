@@ -3479,5 +3479,173 @@
         "page": "49"
       }
     }
+  },
+  "steca": {
+    "model": "AE 3TL 8 ... 23 IEC (StecaGrid 20000 / 23000 3ph)",
+    "evidence": "Advanced Energy AE 3TL 8 ... 23 IEC Installation and use / Operating instructions (English; copyright 2014 Advanced Energy Industries, PDF dated 2014-11-11; the document prints no revision string), hosted by the Steca product line owner Kontron Solar / Advanced Energy (kontron-solar.com, file manual_EN_SG_20000_23000.pdf), section 7.5 List of Fault Messages (Error code | Error message | Description | Action). Verified record by record: all 54 db codes present, name = Error message + ': ' + Description and fix text = Action column, 0 mismatches; cell boundaries taken from the PDF's drawn row/column rects (the table prints across facing pages with two column offsets and hyphen line-breaks). Printed pages 49-54 assigned per record; printed page = PDF page (offset 0), footers verified on every table page (49-54) plus the TOC entry (7.5 ... 49). No separate cause column; cause stays empty. Manual and db code sets identical, nothing extra, nothing deleted.",
+    "records": {
+      "090006": {
+        "page": "49"
+      },
+      "090007": {
+        "page": "50"
+      },
+      "090008": {
+        "page": "50"
+      },
+      "090009": {
+        "page": "50"
+      },
+      "09000A": {
+        "page": "50"
+      },
+      "09000B": {
+        "page": "50"
+      },
+      "09000C": {
+        "page": "50"
+      },
+      "09000D": {
+        "page": "50"
+      },
+      "090010": {
+        "page": "50"
+      },
+      "090011": {
+        "page": "50"
+      },
+      "090017": {
+        "page": "51"
+      },
+      "090018": {
+        "page": "51"
+      },
+      "090019": {
+        "page": "51"
+      },
+      "09001A": {
+        "page": "51"
+      },
+      "09001B": {
+        "page": "51"
+      },
+      "09001D": {
+        "page": "51"
+      },
+      "090020": {
+        "page": "51"
+      },
+      "090021": {
+        "page": "51"
+      },
+      "090023": {
+        "page": "51"
+      },
+      "090024": {
+        "page": "51"
+      },
+      "090028": {
+        "page": "51"
+      },
+      "090029": {
+        "page": "51"
+      },
+      "09002B": {
+        "page": "52"
+      },
+      "090052": {
+        "page": "52"
+      },
+      "090053": {
+        "page": "52"
+      },
+      "090054": {
+        "page": "52"
+      },
+      "090057": {
+        "page": "52"
+      },
+      "090058": {
+        "page": "52"
+      },
+      "090059": {
+        "page": "52"
+      },
+      "0A0013": {
+        "page": "52"
+      },
+      "0A0102": {
+        "page": "52"
+      },
+      "0A0103": {
+        "page": "52"
+      },
+      "0A0104": {
+        "page": "52"
+      },
+      "0A0105": {
+        "page": "52"
+      },
+      "0A0106": {
+        "page": "52"
+      },
+      "0A010C": {
+        "page": "52"
+      },
+      "0A010E": {
+        "page": "52"
+      },
+      "0A0110": {
+        "page": "52"
+      },
+      "0A0111": {
+        "page": "53"
+      },
+      "0A0114": {
+        "page": "53"
+      },
+      "0A0116": {
+        "page": "53"
+      },
+      "0A0117": {
+        "page": "53"
+      },
+      "0A0118": {
+        "page": "53"
+      },
+      "0A011A": {
+        "page": "53"
+      },
+      "0A011B": {
+        "page": "53"
+      },
+      "0A011C": {
+        "page": "53"
+      },
+      "0A011D": {
+        "page": "53"
+      },
+      "0A011E": {
+        "page": "53"
+      },
+      "0A011F": {
+        "page": "53"
+      },
+      "0A0130": {
+        "page": "53"
+      },
+      "0A0131": {
+        "page": "53"
+      },
+      "0A0172": {
+        "page": "53"
+      },
+      "0A0173": {
+        "page": "54"
+      },
+      "0A0174": {
+        "page": "54"
+      }
+    }
   }
 }

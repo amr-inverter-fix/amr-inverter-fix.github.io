@@ -5484,5 +5484,150 @@
         "page": "86"
       }
     }
+  },
+  "anern": {
+    "records": {
+      "01": {
+        "page": "31",
+        "cause": "Fan is lock when inverter is on."
+      },
+      "02": {
+        "page": "31",
+        "cause": "Over temperature."
+      },
+      "03": {
+        "page": "31",
+        "cause": "Battery voltage is too high."
+      },
+      "05": {
+        "page": "31",
+        "cause": "Output Short circuited."
+      },
+      "06": {
+        "page": "31",
+        "cause": "Output voltage is too high."
+      },
+      "07": {
+        "page": "31",
+        "cause": "Over load(note:if the alarm is overloaded over three time,the machine will not startagain.)"
+      },
+      "08": {
+        "page": "31",
+        "cause": "Bus voltage is over."
+      },
+      "12": {
+        "page": "31",
+        "cause": "Soft start fail."
+      },
+      "15": {
+        "page": "31",
+        "cause": "Internal communication fault."
+      },
+      "17": {
+        "page": "31",
+        "cause": "LLC short-circuit."
+      },
+      "18": {
+        "page": "31",
+        "cause": "Lithium communication fault."
+      },
+      "19": {
+        "page": "31",
+        "cause": "PV current is over."
+      },
+      "21": {
+        "page": "31",
+        "cause": "Leakage current fault."
+      },
+      "23": {
+        "page": "31",
+        "cause": "PV isolation resistance is too low."
+      },
+      "25": {
+        "page": "31",
+        "cause": "Relay self-check failed."
+      },
+      "51": {
+        "page": "31",
+        "cause": "Over current or surge."
+      },
+      "52": {
+        "page": "31",
+        "cause": "Bus voltage is too low."
+      },
+      "53": {
+        "page": "31",
+        "cause": "Inverter soft start fail."
+      },
+      "55": {
+        "page": "31",
+        "cause": "Over DC voltage in Ac output."
+      },
+      "57": {
+        "page": "31",
+        "cause": "Current sensor failed."
+      },
+      "58": {
+        "page": "31",
+        "cause": "Output voltage is too low."
+      },
+      "59": {
+        "page": "31",
+        "cause": "PV voltage is over limitation."
+      },
+      "60": {
+        "page": "31",
+        "cause": "Parallel failure."
+      },
+      "71": {
+        "page": "31",
+        "cause": "Parallel version is inconsistent."
+      },
+      "75": {
+        "page": "31",
+        "cause": "Parallel Settings are inconsistent."
+      },
+      "80": {
+        "page": "31",
+        "cause": "Parallel communication failure."
+      },
+      "81": {
+        "page": "31",
+        "cause": "Host signal Loss."
+      },
+      "82": {
+        "page": "31",
+        "cause": "Synchronization signal Loss."
+      },
+      "86": {
+        "page": "31",
+        "cause": "Parallel mode is incorrect."
+      },
+      "99": {
+        "page": "31",
+        "cause": "Other fault."
+      },
+      "name:Warning - Low battery": {
+        "page": "32"
+      },
+      "name:Warning - Overload": {
+        "page": "32"
+      },
+      "name:Warning - BMS no communication": {
+        "page": "32"
+      },
+      "name:Warning - PV energy weak": {
+        "page": "32"
+      },
+      "name:Warning - Battery energy weak": {
+        "page": "32"
+      },
+      "name:Warning - CT not connected": {
+        "page": "32"
+      },
+      "name:Warning - CT wrong direction": {
+        "page": "32"
+      }
+    }
   }
       }

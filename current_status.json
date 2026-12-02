@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:41:21+02:00",
+ "generated_at": "2026-12-02T10:18:18+02:00",
  "version": "Release 2.163",
  "build": "2026-12-02-r193",
  "sw_cache": "inv-v253",
@@ -10,20 +10,20 @@
  "brands_js": 64,
  "brands_sqlite": 64,
  "verification_js": {
-  "V": 2690,
+  "V": 2693,
   "A": 3,
   "T": 32,
   "C": 0,
   "B": 0,
-  "N": 3
+  "N": 0
  },
  "verification_sqlite": {
-  "V": 2690,
+  "V": 2693,
   "A": 3,
   "T": 32,
   "C": 0,
   "B": 0,
-  "N": 3
+  "N": 0
  },
  "records_without_code": 362,
  "generator": "report_gen.py",

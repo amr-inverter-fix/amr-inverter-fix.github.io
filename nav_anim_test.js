@@ -1,4 +1,4 @@
-// Release 2.159: smaller, lighter meniscus tab bar (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
+// Release 2.159/2.160: smaller, lighter meniscus tab bar; 2.160 adds the language-toggle bead re-centre check (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
 // Same meniscus design as 2.158 (video reel 'MENISCUS' by Code & Chill) but the bead is 42 px and sits only 9 px
 // above the bar, the socket is 24 px, the slide is a snappy .32 s, and the bar background is solid (no blur), so the
 // only per-frame work during the slide is the bead transform and a cheap solid-fill mask repaint. Usage: node nav_anim_test.js [URL]
@@ -38,5 +38,13 @@ await run('motion');
 await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});await sleep(300);await run('reduced');
 await send('Emulation.setEmulatedMedia',{features:[]});await ev("document.documentElement.setAttribute('dir','ltr');1");await sleep(300);
 for(const t of ['cam','fav']){await tap(t);await sleep(900);const g=await geo();chk(g&&Math.abs(g.bx-g.ox)<=2&&Math.abs(g.nx-(g.bx-g.tbleft))<=2,'ltr '+t+': bead and socket on the active tab')}
+// 2.160: the language button flips dir without any tab tap; the bead must re-land on the active tab (was off by ~286 px in 2.159).
+await ev("document.documentElement.setAttribute('dir','rtl');1");await sleep(200);await tap('home');await sleep(900);
+const lp=await ev("(function(){var e=document.getElementById('lng');var r=e.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2}})()");
+await send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:lp.x,y:lp.y}]});await send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+await sleep(1200);
+const gl=await geo();
+chk(gl&&gl.tab==='home'&&Math.abs(gl.bx-gl.ox)<=2,'lng toggle: bead re-centres on the active tab after the language switch (dx='+(gl?(gl.bx-gl.ox).toFixed(1):'?')+')');
+chk(gl&&Math.abs(gl.nx-(gl.bx-gl.tbleft))<=2,'lng toggle: socket --nx tracks the bead after the language switch');
 console.log((bad.length?'FAIL ':'ALL PASS ')+ok+' checks'+(bad.length?' | '+bad.slice(0,4).join(' ; '):''));
 ch.kill();process.exit(bad.length?1:0)})();

@@ -5180,5 +5180,161 @@
         "cause": "Multiple Primaries have been set in the parallel system"
       }
     }
+  },
+  "lux": {
+    "records": {
+      "E000": {
+        "page": "42",
+        "cause": "Internal communication fault1"
+      },
+      "E001": {
+        "page": "42",
+        "cause": "Model fault"
+      },
+      "E008": {
+        "page": "42",
+        "cause": "Parallel CAN fault"
+      },
+      "E009": {
+        "page": "42",
+        "cause": "Primary loss"
+      },
+      "E010": {
+        "page": "42",
+        "cause": "Multiple Primary"
+      },
+      "E011": {
+        "page": "42",
+        "cause": "Parallel AC inconsistent"
+      },
+      "E012": {
+        "page": "42",
+        "cause": "UPS short circuit"
+      },
+      "E013": {
+        "page": "42",
+        "cause": "UPS power reversed"
+      },
+      "E015": {
+        "page": "42",
+        "cause": "Parallel phase abnormal"
+      },
+      "E016": {
+        "page": "42",
+        "cause": "Relay fault"
+      },
+      "E017": {
+        "page": "42",
+        "cause": "Internal communication fault 2"
+      },
+      "E018": {
+        "page": "42",
+        "cause": "Internal communication fault 3"
+      },
+      "E019": {
+        "page": "42",
+        "cause": "Bus voltage high"
+      },
+      "E020": {
+        "page": "42",
+        "cause": "UPS connection fault"
+      },
+      "E021": {
+        "page": "42",
+        "cause": "PV voltage high"
+      },
+      "E022": {
+        "page": "43",
+        "cause": "Over current"
+      },
+      "E023": {
+        "page": "43",
+        "cause": "Neutral fault"
+      },
+      "E024": {
+        "page": "43",
+        "cause": "Both PV short circuit"
+      },
+      "E025": {
+        "page": "43",
+        "cause": "Temperature over range"
+      },
+      "E026": {
+        "page": "43",
+        "cause": "Internal fault"
+      },
+      "E027": {
+        "page": "43",
+        "cause": "Sampling inconsistent between main and subordinate CPU"
+      },
+      "E031": {
+        "page": "43",
+        "cause": "Internal communication fault 4"
+      },
+      "W000": {
+        "page": "44",
+        "cause": "Communication failure with battery"
+      },
+      "W003": {
+        "page": "44",
+        "cause": "Communication failure with meter"
+      },
+      "W004": {
+        "page": "44",
+        "cause": "Battery failure"
+      },
+      "W005": {
+        "page": "44",
+        "cause": "Auto Test failure"
+      },
+      "W016": {
+        "page": "44",
+        "cause": "No AC connection"
+      },
+      "W017": {
+        "page": "44",
+        "cause": "AC voltage out of range"
+      },
+      "W018": {
+        "page": "44",
+        "cause": "AC frequency out of range"
+      },
+      "W020": {
+        "page": "44",
+        "cause": "PV isolation low"
+      },
+      "W021": {
+        "page": "44",
+        "cause": "Leakage current high"
+      },
+      "W022": {
+        "page": "44",
+        "cause": "DC injection high"
+      },
+      "W023": {
+        "page": "44",
+        "cause": "PV short circuit"
+      },
+      "W025": {
+        "page": "44",
+        "cause": "Battery voltage high"
+      },
+      "W026": {
+        "page": "44",
+        "cause": "Battery voltage low"
+      },
+      "W027": {
+        "page": "44",
+        "cause": "Battery open circuit"
+      },
+      "W028": {
+        "page": "44",
+        "cause": "UPS over load"
+      },
+      "W030": {
+        "page": "44",
+        "cause": "Meter connection reversed"
+      }
+    }
   }
       }

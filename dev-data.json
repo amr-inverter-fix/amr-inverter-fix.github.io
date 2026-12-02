@@ -1,7 +1,7 @@
 {
- "version": "Release 2.162",
- "build": "2026-12-02-r192",
- "updated": "2026-12-02T09:25:56+02:00",
+ "version": "Release 2.163",
+ "build": "2026-12-02-r193",
+ "updated": "2026-12-02T09:41:21+02:00",
  "last_test_run": "r182 2026-12-01",
  "tests_run": 23,
  "tests_passed": 22,
@@ -14,7 +14,7 @@
   "3 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
-  "Release 2.162 (r192): Owner feedback (09:24, reply to the 2.161 recordings, then 09:25 clarification replying to his own 2.159 ...",
+  "Release 2.163 (r193): Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the ...",
   "Release 2.161 (r191): Owner feedback from his real phone (09:02, screenshot): \"مش عايز الايقونات كبيرة كدا وشريط التابات تقيل بردو ...",
   "Release 2.160 (r190): Owner report relayed by the parent at 08:31: the Arabic/English switch \"doesn't respond\", and dark/light mode too.",
   "Release 2.159 (r189): Owner feedback on 2.158 from his phone (07:25, screenshot, dark theme, Chrome Android): the bead was too big ...",
@@ -35,7 +35,7 @@
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.162 (r192)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.163 (r193)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -44,10 +44,10 @@
  ],
  "releases": [
   {
-   "v": "Release 2.162",
+   "v": "Release 2.163",
    "date": "2026-12-02",
-   "build": "r192",
-   "note": "Owner feedback (09:24, reply to the 2.161 recordings, then 09:25 clarification replying to his own 2.159 screenshot): \"رجعة زي مكان الأول بس خلي لون الشريط الأف"
+   "build": "r193",
+   "note": "Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the horizontal bar's colour.\" PR 175 was closed unmerg"
   },
   {
    "v": "Release 2.161",
@@ -124,7 +124,7 @@
   "B": 0,
   "N": 3,
   "checked_by_text": 2693,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.162 (r192)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.163 (r193)",
   "total": 2728
  },
  "test_rounds_logged": 201

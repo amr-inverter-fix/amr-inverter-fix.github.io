@@ -4336,5 +4336,185 @@
     "cause": "1. Switching device in boost is defective 2. Driver for boost is defective 3. Input current detection circuit malfunction"
    }
   }
+ },
+ "must": {
+  "model": "PV1800 PRO 3-5.2KW (100A)",
+  "manual": "MUST PV1800 PRO 3-5.2KW 100A user manual 4200-010017-05A1 T1.5",
+  "url": "https://sw.mustpower.com/Manual/001%20PV_Solar.Inverter/4200-010017-05A1%20PV1800%203-5.2KW%20PRO%20100A%20T1.5%2C.pdf",
+  "evidence": "Official Must Power file server (sw.mustpower.com), manual 4200-010017-05A1 PV1800 3-5.2KW PRO 100A T1.5 (CorelDRAW PDF, no text layer; tables transcribed visually from 200dpi renders, each cell verified twice). Fault Reference Code table printed pp. 19-20; Warning Indicator table printed p. 21; TROUBLE SHOOTING table printed p. 27. Printed page = PDF page - 3. 2026-12-02 rewrite: 15 records steps = What-to-do column verbatim, cause = Explanation/Possible-cause column verbatim; 28 records have no remedy in the manual and carry the single honest line \"The manual gives no remedy for this code/warning.\" (parent-approved option a, 8:55pm); invented \"Added note\" lines removed. Manual quirks kept verbatim: \"Return to repair cente\" (printed truncation, codes 08/09/53/57), \"Internal components filed.\", \"Check if spec and quantity of batteries are meet requirements.\", merged What-to-do cell shared by codes 51/52/55.",
+  "records": {
+   "01": {
+    "page": "19, 27",
+    "cause": "Fan fault"
+   },
+   "02": {
+    "page": "19, 27",
+    "cause": "Internal temperature of inverter component is over 90°C."
+   },
+   "03": {
+    "page": "19, 27",
+    "cause": "1. Battery is over-charged. 2. The battery voltage is too high."
+   },
+   "04": {
+    "page": "19",
+    "cause": ""
+   },
+   "05": {
+    "page": "19, 27",
+    "cause": "Output short circuited."
+   },
+   "06": {
+    "page": "19, 27",
+    "cause": "Output abnormal (Inverter voltage below than 202Vac or is higher than 253Vac)"
+   },
+   "58": {
+    "page": "20, 27",
+    "cause": "Output abnormal (Inverter voltage below than 202Vac or is higher than 253Vac)"
+   },
+   "07": {
+    "page": "19, 27",
+    "cause": "Overload error. The inverter is overload 110% and time is up."
+   },
+   "08": {
+    "page": "19, 27",
+    "cause": "Internal components filed."
+   },
+   "09": {
+    "page": "19, 27",
+    "cause": "Internal components filed."
+   },
+   "53": {
+    "page": "20, 27",
+    "cause": "Internal components filed."
+   },
+   "57": {
+    "page": "20, 27",
+    "cause": "Internal components filed."
+   },
+   "11": {
+    "page": "19",
+    "cause": ""
+   },
+   "21": {
+    "page": "19",
+    "cause": ""
+   },
+   "22": {
+    "page": "19",
+    "cause": ""
+   },
+   "23": {
+    "page": "19",
+    "cause": ""
+   },
+   "24": {
+    "page": "20",
+    "cause": ""
+   },
+   "25": {
+    "page": "20",
+    "cause": ""
+   },
+   "26": {
+    "page": "20",
+    "cause": ""
+   },
+   "27": {
+    "page": "20",
+    "cause": ""
+   },
+   "31": {
+    "page": "20",
+    "cause": ""
+   },
+   "32": {
+    "page": "20",
+    "cause": ""
+   },
+   "33": {
+    "page": "20",
+    "cause": ""
+   },
+   "41": {
+    "page": "20",
+    "cause": ""
+   },
+   "42": {
+    "page": "20",
+    "cause": ""
+   },
+   "43": {
+    "page": "20",
+    "cause": ""
+   },
+   "44": {
+    "page": "20",
+    "cause": ""
+   },
+   "51": {
+    "page": "20, 27",
+    "cause": "Over current or surge"
+   },
+   "52": {
+    "page": "20, 27",
+    "cause": "Bus voltage is too low"
+   },
+   "55": {
+    "page": "20, 27",
+    "cause": "Output voltage is unbalanced"
+   },
+   "56": {
+    "page": "20, 27",
+    "cause": "Battery is not connected well or fuse is burnt."
+   },
+   "61": {
+    "page": "21",
+    "cause": ""
+   },
+   "62": {
+    "page": "21",
+    "cause": ""
+   },
+   "63": {
+    "page": "21",
+    "cause": ""
+   },
+   "64": {
+    "page": "21",
+    "cause": ""
+   },
+   "67": {
+    "page": "21",
+    "cause": ""
+   },
+   "70": {
+    "page": "21",
+    "cause": ""
+   },
+   "72": {
+    "page": "21",
+    "cause": ""
+   },
+   "73": {
+    "page": "21",
+    "cause": ""
+   },
+   "74": {
+    "page": "21",
+    "cause": ""
+   },
+   "75": {
+    "page": "21",
+    "cause": ""
+   },
+   "76": {
+    "page": "21",
+    "cause": ""
+   },
+   "77": {
+    "page": "21",
+    "cause": ""
+   }
+  }
  }
 }

@@ -1,8 +1,9 @@
-// Release 2.158: meniscus tab bar (user reel 'MENISCUS' by Code & Chill, video 07:03): the bar's top edge has a
-// circular socket cut into it at the active tab, and a 60 px bead sits in the socket half above the bar holding the
-// active icon; inactive tabs are plain icons, the active label shows inside the bar. Usage: node nav_anim_test.js [URL]
-// Checks per tab (390x844 touch phone): bead centre = active button centre, bead sticks out ~30 px above the bar,
-// bead ~60 px, icon inside the bead, the skin mask (the socket) tracks the bead via --nx, active label visible and
+// Release 2.159: smaller, lighter meniscus tab bar (owner feedback 07:25 on 2.158: bead too big, motion too heavy).
+// Same meniscus design as 2.158 (video reel 'MENISCUS' by Code & Chill) but the bead is 42 px and sits only 9 px
+// above the bar, the socket is 24 px, the slide is a snappy .32 s, and the bar background is solid (no blur), so the
+// only per-frame work during the slide is the bead transform and a cheap solid-fill mask repaint. Usage: node nav_anim_test.js [URL]
+// Checks per tab (390x844 touch phone): bead centre = active button centre, bead sticks out ~9 px above the bar,
+// bead 40-44 px, icon inside the bead, the skin mask (the socket) tracks the bead via --nx, active label visible and
 // inactive labels hidden, the bead slides shortly after a tap, no sliding with prefers-reduced-motion, same in LTR.
 const {spawn}=require('child_process');
 const url=process.argv[2]||'http://localhost:8768/index.html';
@@ -23,8 +24,8 @@ const run=async label=>{
  for(const t of ORDER){const g0=await geo();if(!g0){chk(false,label+' '+t+': bead and skin elements exist');continue}
   await tap(t);await sleep(60);const gm=await geo();await sleep(900);const g=await geo();
   chk(Math.abs(g.bx-g.ox)<=2&&g.tab===t,label+' '+t+': bead centre on the active tab (dx='+(g.bx-g.ox).toFixed(1)+')');
-  chk(g.bw>=56&&g.bw<=64,label+' '+t+': bead is about 60 px ('+g.bw.toFixed(0)+')');
-  chk(Math.abs(g.tbtop-g.top-30)<=3,label+' '+t+': bead sticks out about 30 px above the bar ('+(g.tbtop-g.top).toFixed(1)+')');
+  chk(g.bw>=40&&g.bw<=44,label+' '+t+': bead is small, 40-44 px ('+g.bw.toFixed(0)+')');
+  chk(Math.abs(g.tbtop-g.top-9)<=3,label+' '+t+': bead sticks out only about 9 px above the bar ('+(g.tbtop-g.top).toFixed(1)+')');
   chk(g.bot>g.tbtop+8,label+' '+t+': bead sits down into the bar socket');
   chk(Math.abs(g.icx-g.bx)<=3&&Math.abs(g.icy-(g.top+g.bot)/2)<=4,label+' '+t+': icon centred inside the bead');
   chk(g.mask.indexOf('radial-gradient')>=0,label+' '+t+': bar skin has the socket mask');

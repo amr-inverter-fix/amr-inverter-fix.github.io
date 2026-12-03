@@ -7157,5 +7157,87 @@
     "page": "47"
    }
   }
+ },
+ "sma": {
+  "records": {
+   "101-103": {
+    "cause": "The grid voltage or grid impedance at the connection point of the inverter is too high. The inverter has disconnected from the utility grid."
+   },
+   "202-203": {
+    "cause": "The utility grid has been disconnected, the AC cable is damaged or the grid voltage at the connection point of the inverter is too low. The inverter has disconnected from the utility grid."
+   },
+   "301": {
+    "cause": "The ten-minute average value of the grid voltage is no longer within the permissible range. The grid voltage or grid impedance at the connection point is too high. The inverter disconnects from the utility grid to maintain power quality."
+   },
+   "401-404": {
+    "cause": "The inverter is no longer in grid-parallel operation and has stopped feeding into the utility grid."
+   },
+   "501": {
+    "cause": "The power frequency is not within the permissible range. The inverter has disconnected from the utility grid."
+   },
+   "601": {
+    "cause": "The inverter has detected an excessively high proportion of direct current in the grid current."
+   },
+   "701": {
+    "cause": "The power frequency is not within the permissible range. The inverter has disconnected from the utility grid."
+   },
+   "1302": {
+    "cause": "The inverter has detected an error in the AC cabling. The inverter cannot connect to the utility grid."
+   },
+   "1501": {
+    "cause": "The changed country data set or the value of a parameter you have set does not correspond to the local requirements. The inverter cannot connect to the utility grid."
+   },
+   "3301-3303": {
+    "cause": "There is not enough power at the DC input of the inverter for stable operation. This may be caused by snow on the PV modules or insufficient irradiation. The inverter interrupts feed-in operation and can no longer connect to the utility grid."
+   },
+   "3401-3402": {
+    "cause": "Overvoltage at the DC input. This can destroy the inverter."
+   },
+   "3501": {
+    "cause": "The inverter has detected a ground fault in the PV array."
+   },
+   "3601": {
+    "cause": "The leakage currents of the inverter and the PV array are too high. There is a ground fault, a residual current or a malfunction. The inverter interrupts feed-in operation immediately after exceeding a threshold and then automatically reconnects to the utility grid. If this process happens five times a day, the inverter disconnects from the utility grid and terminates feed-in."
+   },
+   "3701": {
+    "cause": "The inverter has detected a residual current due to temporary grounding of the PV array."
+   },
+   "3801-3802": {
+    "cause": "Overcurrent at the DC input. The inverter briefly interrupts feed-in operation."
+   },
+   "3901-3902": {
+    "cause": "The feed-in conditions for the utility grid are not yet fulfilled."
+   },
+   "6001-6438": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "6501-6511": {
+    "cause": "The inverter has switched off due to excessive temperature."
+   },
+   "6512": {
+    "cause": "The inverter will only recommence grid feed-in once the temperature has reached at least -25°C."
+   },
+   "6603-6604": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "6701-6702": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "6801-6802": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "6901-6902": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "7001-7002": {
+    "cause": "The cause must be determined by the Service."
+   },
+   "8001": {
+    "cause": "The inverter has reduced its power output for more than ten minutes due to excessive temperature."
+   },
+   "8101-8104": {
+    "cause": "The cause must be determined by the Service."
+   }
+  }
  }
 }

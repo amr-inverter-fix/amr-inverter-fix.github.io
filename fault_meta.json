@@ -6075,5 +6075,129 @@
         "page": "53"
       }
     }
+  },
+  "schneider": {
+    "records": {
+      "F1": {
+        "page": "5-7",
+        "cause": "Inverter voltage is under 210 volts."
+      },
+      "F2": {
+        "page": "5-7",
+        "cause": "Inverter voltage is over 270 volts."
+      },
+      "F17": {
+        "page": "5-7",
+        "cause": "The L1 transfer relay is bad or an AC source was wired directly to the AC output."
+      },
+      "F18": {
+        "page": "5-7",
+        "cause": "The L2 transfer relay is bad or an AC source was wired directly to the AC output."
+      },
+      "F44": {
+        "page": "5-7",
+        "cause": "Battery temperature is over 140 °F (60 °C). Poor battery compartment ventilation. BTS may be damaged."
+      },
+      "F46": {
+        "page": "5-8",
+        "cause": "Unit’s control board may be damaged."
+      },
+      "F47": {
+        "page": "5-8",
+        "cause": "Immediate battery under voltage fault."
+      },
+      "F48": {
+        "page": "5-8",
+        "cause": "Voltage at the DC input terminals is below the Low Battery Cut Out (LBCO) setting for 10 seconds. Battery is discharged."
+      },
+      "F49": {
+        "page": "5-8",
+        "cause": "Voltage at the DC input terminals is above the High Battery Cut Out Setting"
+      },
+      "F52-F56": {
+        "page": "5-8",
+        "cause": "A problem has been detected with the internal memory."
+      },
+      "F57": {
+        "page": "5-9",
+        "cause": "Ambient temperature may be too high. Operating too large of a load for too long while inverting. Inverter cooling fan may have stopped working. Inverter airflow intake may be blocked."
+      },
+      "F58": {
+        "page": "5-9",
+        "cause": "Same as F57."
+      },
+      "F59": {
+        "page": "5-9",
+        "cause": "The unit may be running outdated firmware."
+      },
+      "F62": {
+        "page": "5-9",
+        "cause": "Unit’s control board may be damaged."
+      },
+      "F63": {
+        "page": "5-9",
+        "cause": "Temperature sensor is damaged."
+      },
+      "F64": {
+        "page": "5-9",
+        "cause": "Persistent excessive inverter current above rated current."
+      },
+      "F65": {
+        "page": "5-9",
+        "cause": "Excessive inverter current above rated current."
+      },
+      "F67": {
+        "page": "5-10",
+        "cause": "Unit’s control board may be damaged."
+      },
+      "F68": {
+        "page": "5-10",
+        "cause": "Same as F57."
+      },
+      "F69": {
+        "page": "5-10",
+        "cause": "A non-Xanbus device may be connected to the Xanbus ports."
+      },
+      "F73": {
+        "page": "5-10",
+        "cause": "Temperature sensor is damaged."
+      },
+      "F79": {
+        "page": "5-10",
+        "cause": "The BTS has been damaged."
+      },
+      "F85": {
+        "page": "5-10",
+        "cause": "Same as F57."
+      },
+      "F86": {
+        "page": "5-10",
+        "cause": "When only Line 1 is qualified and battery voltage is below the allowable charging voltage."
+      },
+      "F88": {
+        "page": "5-10",
+        "cause": "In a Xanbus network, an MPPT has detected a ground fault (MPPT generated code F56)."
+      },
+      "F89": {
+        "page": "5-10",
+        "cause": "There is an excessive load on the Li-ion battery. This fault applies only to Li-ion batteries."
+      },
+      "F90": {
+        "page": "5-10",
+        "cause": "Communication has been lost with the Battery Management System of the Li-ion battery."
+      },
+      "W48": {
+        "page": "5-11",
+        "cause": "Voltage at the DC input terminals is below the Low Battery Cut Out (LBCO) setting."
+      },
+      "W92": {
+        "page": "5-11",
+        "cause": "A 3-Phase cable is connected to the AC IN L1/L2/N terminals."
+      },
+      "W93": {
+        "page": "5-11",
+        "cause": "An unknowns BTS was plugged into the BTS port."
+      }
+    }
   }
 }

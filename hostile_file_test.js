@@ -31,9 +31,7 @@ for(const consent of [false,true]){
    await send('DOM.setFileInputFiles',{nodeId:q,files:[f]});await sleep(2500);
    const b=JSON.parse(await bad());const alive=await ev("(function(){try{return !!document.getElementById('go')&&KB.faults.length>0}catch(e){return false}})()");
    const name=f.split('/').pop().slice(0,24)+' '+inp+' consent='+consent;
-   const valid=/^valid_/.test(f.split('/').pop());const reqOk=consent?(valid?reqs===1:reqs===0):reqs===0;
+   const valid=/^valid_/.test(f.split('/').pop());const reqOk=consent?(valid?(reqs>=1&&reqs<=2):reqs===0):reqs===0;
+   // 2.170: a network failure gets exactly one automatic retry, so a valid image may show 1 attempt + 1 retry (never more).
    check(name+': no script, no exception, page alive'+(consent?(valid?', valid image IS sent (control)':', undecodable file is NOT sent'):', no request without consent'),b.x===0&&b.img===0&&exc===0&&dialogs===0&&alive===true&&reqOk,'x='+b.x+' img='+b.img+' exceptions='+exc+' dialogs='+dialogs+' alive='+alive+' requests='+reqs);
    await ev("(function(){var d=document.getElementById('aiconsent');if(d&&d.parentNode)d.parentNode.removeChild(d)})()");
-  }}
-}
-const nf=res.filter(x=>!x).length;console.log(nf?'FAIL hostile file test: '+nf+' of '+res.length+' checks failed':'ALL PASS '+res.length+'/'+res.length+' (requests to the AI worker are intercepted, nothing real is sent)');ch.kill();process.exit(nf?1:0)})();

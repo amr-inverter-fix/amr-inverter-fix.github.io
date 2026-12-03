@@ -1657,3 +1657,46 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Lost Com. D<->C M: Check the communication cable connection between the control board and the display board.
 - Lost Com. D<->C M: If it is normal, contact your distributor or SAJ.
 - DRM0 Error M: The manual gives no specific steps for this code. If it occurs frequently, contact your distributor or SAJ.
+
+## 2026-12-03 - Phase 2b brand 31/64: Sol-Ark 12K legacy indoor (solark, 33 records) - 32 records rewritten verbatim + pages (Phase 2b standing rewrite standard)
+
+- Source: Sol-Ark 12K Indoor Legacy Model Installation and User Manual (official sol-ark.com PDF, 55 pages, dated September 21, 2020). "Sol-Ark 12K Error Codes" table (Fault | Instruction | Common Cause/Remedy): codes F1-F47 on printed page 37, F48-F64 on printed page 38 (printed footers; the table of contents says 36-37). Extraction from the layout text with per-page measured column cuts (the two pages have different margins; F16's fault name is vertically centered above its code line - patched explicitly). Containment check of every remedy against the remedy-column text: 0 failures. Both table pages verified against the rendered pages.
+- 32 of 33 step lists were db paraphrases and were rewritten to the manual's Common Cause/Remedy cell verbatim (F24 was already verbatim). One step per record; the table uses no bullets. Manual quirks kept verbatim: "you with get this notification" (F1), "PV maybe higher than 500V" (F55), "ambient temp may be to high" (F64). "Contact Sol-Ark.com" cells kept verbatim (manufacturer's own contact).
+- Page citation on all 33 (37 or 38). CAUSE LEFT EMPTY on purpose: the table's only cause-like column is the combined "Common Cause/Remedy" cell already used as the step text, so there is no separate cause/description column to quote - flagged for a decision (could fill cause with the same verbatim cell text if wanted). Record names match the manual's Instruction column exactly (no name diffs). Db codes match the manual exactly (33/33, no missing rows).
+- fault_meta entry: 33 code-keyed records, page only. Records live in data2.js (concat style); backup before the rewrite: /tmp/data2.js.bak-solark-20261203-015136 (workspace box /tmp). Old record texts kept below.
+
+### Old texts (pre-rewrite)
+
+- DC Inversed Failure (F1): If you have parallel systems and turn one system off, you get this notification. Not a fault (per the manual).
+- GFDI_Relay_Failure (F8): Current leakage from inverter AC output to ground: check that ground and neutral are connected at the main panel.
+- AuxPowerBoard_Failure (F10): Contact Sol-Ark (manual gives no other remedy).
+- Grid_Mode_change (F13): Can happen when not using batteries or if Grid Input settings are changed. A notification, not a fault. If you change from No Batt to Battery mode, power the system down completely and restart.
+- AC_OverCurr_Failure (F15): Usually loads too large for the inverter. If off-grid, the programmed battery discharge amps may be too low. Overloads can result in F15, F18, F20 or F26.
+- GFCI_Failure (F16): Ground fault. Check PV+ or PV- wiring (must be ungrounded). Exposed PV conductors plus rain can also cause it. Check that neutral and ground are not double bonded (common with portable generators).
+- Active_Battery_Hold (F17): Contact Sol-Ark (manual gives no other remedy).
+- Tz_Ac_OverCurr_Fault (F18): Load output overloaded: reduce loads. A wiring short on the AC side can also cause it. Overloads can result in F15, F18, F20 or F26.
+- Tz_Dc_OverCurr_Fault (F20): Usually caused by too large DC current from the battery (example in manual: a 4-ton AC unit). Overloads can result in F15, F18, F20 or F26. Grounded PV wire can also cause F20.
+- Tz_GFCI_OC_Fault (F23): PV ground fault. Check PV+ or PV- wiring (must be ungrounded or damage can occur). Typically a pinched PV wire grounding PV+ or PV-. Grounded PV wire can cause F20, F23 or F26.
+- DC_Insulation_Fault (F24): Exposed PV conductor combined with moisture is faulting (can cause F16, F24, F26).
+- AC_Active_Batt_Fault (F25): Contact Sol-Ark (manual gives no other remedy).
+- BusUnbalance_Fault (F26): Too much load on one leg (L1 or L2) versus the other, or DC loads on the AC output when off-grid. Grounded PV wire can cause F20, F23 or F26.
+- AC_AirSwitch_Fault (F29): Usually a communication error in parallel systems: check cables and MODBUS addresses.
+- AC_MainContactor_Fault (F30): Contact Sol-Ark (manual gives no other remedy).
+- Soft_Start_Failed (F31): Dark start failed (per the manual).
+- AC Overload Fault (F34): AC overload or load shorted. Reduce heavy loads.
+- AC_NoUtility_Fault (F35): Grid connection lost.
+- DCLLC_Soft_Over_Cur (F37): Software DC overcurrent (per the manual; no remedy given).
+- DCLLC_Over_Current (F39): Hardware DC overcurrent (per the manual; no remedy given).
+- Batt_Over_Current (F40): The current discharge limit for batteries was exceeded.
+- AC_WU_OverVolt_Fault (F41): If one system faults in a parallel setup, this normal fault registers on the other units as they disconnect from the grid.
+- AC_UV_OverVolt_Fault (F45): Grid under voltage causes disconnect. Self-resets when the grid stabilizes.
+- Parallel_Aux_Fault (F46): Cannot communicate with the other parallel systems. Check Master = 1, Slaves are 2-9, and that the ethernet cables are connected.
+- AC_OverFreq_Fault (F47): Grid over frequency (common in power outages) causes disconnect. Self-resets when the grid stabilizes.
+- AC_UnderFreq_Fault (F48): Grid under frequency (common in power outages) causes disconnect. Self-resets when the grid stabilizes.
+- AC_U_GridCurr_DcHigh_Fault (F49): Contact Sol-Ark (manual gives no other remedy).
+- DC_VoltHigh_Fault (F55): PV may be higher than 500 V. Battery voltage should not be above 59 V or 63 V (depending on model).
+- DC_VoltLow_Fault (F56): Batteries are overly discharged or the lithium BMS has shut down. Wrong battery settings can also cause it.
+- Gen_Volt_or_Fre_Fault (F60): Generator voltage or frequency went outside the allowable range.
+- Button_Manual_OFF (F61): A parallel slave system was turned off.
+- ARC_Fault (F63): Can be a bad PV connector/connection. Sometimes a false alarm due to powerful lightning storms.
+- Heatsink_HighTemp_Fault (F64): Check that the built-in fans are running; the ambient temperature may be too high.

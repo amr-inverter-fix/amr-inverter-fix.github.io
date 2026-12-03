@@ -6435,5 +6435,121 @@
     "cause": "BiDC current over"
    }
   }
+ },
+ "axpert": {
+  "records": {
+   "name:Fault 01 - Fan is locked when inverter is off": {
+    "page": "40, 45",
+    "cause": "Fan fault"
+   },
+   "name:Fault 02 - Over temperature": {
+    "page": "40, 45",
+    "cause": "Internal temperature of inverter component is over 100°C."
+   },
+   "name:Fault 03 - Battery voltage is too high": {
+    "page": "40, 45",
+    "cause": "Battery is over-charged. / The battery voltage is too high."
+   },
+   "name:Fault 04 - Battery voltage is too low": {
+    "page": "40, 45",
+    "cause": ""
+   },
+   "name:Fault 05 - Output short circuited or over temperature is detected by internal converter components": {
+    "page": "40, 45",
+    "cause": "Output short circuited. / Temperature of internal converter component is over 120°C."
+   },
+   "name:Fault 06 - Output voltage is too high": {
+    "page": "40, 45",
+    "cause": "Output abnormal (Inverter voltage below than 190Vac or is higher than 260Vac)"
+   },
+   "name:Fault 07 - Overload time out": {
+    "page": "40, 45",
+    "cause": "Overload error. The inverter is overload 110% and time is up. / If PV input voltage is higher than specification, the output power will be derated. At this time, if connected loads is higher than derated output power, it will cause overload."
+   },
+   "name:Fault 08 - Bus voltage is too high": {
+    "page": "40, 45",
+    "cause": "Internal components failed."
+   },
+   "name:Fault 09 - Bus soft start failed": {
+    "page": "40, 45",
+    "cause": "Internal components failed."
+   },
+   "name:Fault 51 - Over current or surge": {
+    "page": "40, 45",
+    "cause": "Over current or surge."
+   },
+   "name:Fault 52 - Bus voltage is too low": {
+    "page": "40, 45",
+    "cause": "Bus voltage is too low."
+   },
+   "name:Fault 53 - Inverter soft start failed": {
+    "page": "40, 45",
+    "cause": "Internal components failed."
+   },
+   "name:Fault 55 - Over DC voltage in AC output": {
+    "page": "40, 45",
+    "cause": "Output voltage is unbalanced."
+   },
+   "name:Fault 57 - Current sensor failed": {
+    "page": "40, 45",
+    "cause": "Internal components failed."
+   },
+   "name:Fault 58 - Output voltage is too low": {
+    "page": "40, 45",
+    "cause": "Output abnormal (Inverter voltage below than 190Vac or is higher than 260Vac)"
+   },
+   "name:Fault 59 - PV voltage is over limitation": {
+    "page": "40, 45",
+    "cause": "PV input voltage is beyond the specification."
+   },
+   "name:Warning 01 - Fan is locked when inverter is on (beep three times every second)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 02 - Over temperature (no beep)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 03 - Battery is over-charged (beep once every second)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 04 - Low battery (beep once every second)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 07 - Overload (beep once every 0.5 second)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 10 - Output power derating (beep twice every 3 seconds)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 15 - PV energy is low (beep twice every 3 seconds)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 16 - High AC input (>280VAC) during BUS soft start (no beep)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:Warning 32 - Communication failure between inverter and remote display panel (no beep)": {
+    "page": "41",
+    "cause": ""
+   },
+   "name:No response after power on / no indication on display": {
+    "page": "45",
+    "cause": "1. The battery voltage is far too low. (<1.4V/Cell) 2. Internal fuse tripped."
+   },
+   "name:Mains exist but the unit works in battery mode (input voltage shows 0, green LED flashing)": {
+    "page": "45",
+    "cause": "Input protector is tripped / Insufficient quality of AC power. (Shore or Generator) / Set “SUB” (solar first) as the priority of output source."
+   },
+   "name:Relay switching on and off repeatedly, LCD and LEDs flashing": {
+    "page": "45",
+    "cause": "Battery is disconnected."
+   }
+  }
  }
 }

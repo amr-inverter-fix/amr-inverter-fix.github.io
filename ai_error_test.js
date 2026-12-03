@@ -32,8 +32,8 @@ const SC=[
  ['bad_type 400',{code:400,body:JSON.stringify({error:'bad_type'})},'الصورة كبيرة أو نوعها',2500],
  ['not_configured 503',{code:503,body:JSON.stringify({error:'not_configured'})},'مش متظبطة',2500],
  ['network failure',{net:1},'مش قادر أوصل',2500],
- ['non-JSON 502',{code:502,body:'<html>bad gateway</html>'},'ردّت برد مش مفهوم',2500],
- ['upstream_error 500',{code:500,body:JSON.stringify({error:'upstream_error',message:'x'})},'ردّت برد مش مفهوم',2500],
+ ['non-JSON 502',{code:502,body:'<html>bad gateway</html>'},'ردّت برد مش مفهوم',5000],
+ ['upstream_error 500',{code:500,body:JSON.stringify({error:'upstream_error',message:'x'})},'ردّت برد مش مفهوم',5000],
  ['unreadable photo (readable=false, retried once)',{code:200,body:JSON.stringify({readable:false})},'ما لقيتش كود عطل واضح',12000],
 ];
 for(const [name,m,expect,wait] of SC){

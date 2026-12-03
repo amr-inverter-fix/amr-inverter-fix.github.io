@@ -1,8 +1,8 @@
 {
- "version": "Release 2.164",
- "build": "2026-12-03-r194",
- "updated": "2026-12-03T12:22:25+02:00",
- "last_test_run": "r182 2026-12-01",
+ "version": "Release 2.165",
+ "build": "2026-12-03-r195",
+ "updated": "2026-12-03T12:55:05+02:00",
+ "last_test_run": "r195 2026-12-03",
  "tests_run": 23,
  "tests_passed": 22,
  "tests_failed": 1,
@@ -14,6 +14,7 @@
   "0 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
  ],
  "improvements_done": [
+  "Release 2.165 (r195): Phase 3 of the owner's directive, first increment: the evidence built in Phase 2b now reaches the card, and ...",
   "Release 2.164 (r194): Owner report (13:19, screenshot from his phone on the live site): the result-card action buttons render as ...",
   "Release 2.163 (r193): Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the ...",
   "Release 2.161 (r191): Owner feedback from his real phone (09:02, screenshot): \"مش عايز الايقونات كبيرة كدا وشريط التابات تقيل بردو ...",
@@ -27,15 +28,14 @@
   "Release 2.153 (r183): Found by the public-photo test (user request 12:48, parent decision 13:22): when a photo is read and the ...",
   "Release 2.152 (r182): Second pass of the owner no-notes rule (parent 12:45), after the 2.151 screenshots still showed status text.",
   "Release 2.151 (r181): Owner instruction relayed by the parent at 12:03: no limit, disclaimer, test or status notes inside the app.",
-  "Release 2.150 (r180): Source metadata: manual version added for two more sources from the printed PDF cover, read with pdftotext ...",
-  "Release 2.149 (r179): Fixed sw_update_test.js always returning success despite failed assertions."
+  "Release 2.150 (r180): Source metadata: manual version added for two more sources from the printed PDF cover, read with pdftotext ..."
  ],
  "db": {
   "records": 2728,
   "brands": 64,
   "records_without_code": 362,
   "duplicate_groups": 1,
-  "source": "inverterfix.db counted by devgen.py at release Release 2.164 (r194)",
+  "source": "inverterfix.db counted by devgen.py at release Release 2.165 (r195)",
   "fault_warning_pairs": 5
  },
  "next": [
@@ -43,6 +43,12 @@
   "Re-run the 18-photo regression after any Worker change"
  ],
  "releases": [
+  {
+   "v": "Release 2.165",
+   "date": "2026-12-03",
+   "build": "r195",
+   "note": "Phase 3 of the owner's directive, first increment: the evidence built in Phase 2b now reaches the card, and the result grouping is decided by evidence instead o"
+  },
   {
    "v": "Release 2.164",
    "date": "2026-12-02",
@@ -108,12 +114,6 @@
    "date": "2026-12-01",
    "build": "r183",
    "note": "Found by the public-photo test (user request 12:48, parent decision 13:22): when a photo is read and the brand is left on 'not sure', a code that exists under a"
-  },
-  {
-   "v": "Release 2.152",
-   "date": "2026-12-01",
-   "build": "r182",
-   "note": "Second pass of the owner no-notes rule (parent 12:45), after the 2.151 screenshots still showed status text. Removed from the app screens: the footer status lin"
   }
  ],
  "verification": {
@@ -124,8 +124,8 @@
   "B": 0,
   "N": 0,
   "checked_by_text": 2696,
-  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.164 (r194)",
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.165 (r195)",
   "total": 2728
  },
- "test_rounds_logged": 201
+ "test_rounds_logged": 202
 }

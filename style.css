@@ -493,3 +493,21 @@ html[data-theme=dark] #foot{color:#b4c6bc;opacity:1}
 .cacts{flex-wrap:wrap}
 .cacts .sharebtn,.cacts .linkbtn{flex:1 1 140px}
 .cacts .more[open]{flex:1 1 100%;order:5}
+
+.grp-num{background:rgba(214,158,46,.15)}
+.tag-num{background:rgba(214,158,46,.18);border-color:rgba(214,158,46,.5)}
+.tag-guess{background:var(--surface2);border-color:var(--line);opacity:.9}
+.cause{margin:8px 0 2px;padding:8px 11px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);font-size:.88rem;line-height:1.6}
+.cause .pg{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:.76rem;white-space:nowrap}
+
+.dxrow{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;width:100%;text-align:start;margin:6px 0;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);font:inherit;color:inherit;cursor:pointer}
+.dxrow:hover{border-color:var(--accent,#0b3d2e)}
+.dxrow .dxt{flex:1 1 auto;font-weight:600;font-size:.92rem}
+.dxrow .dxr{flex:1 1 100%;font-size:.85rem;opacity:.85}
+.dxrow .dxw{flex:0 0 auto;font-size:.76rem;opacity:.7;direction:ltr}
+
+.nocause{margin:8px 0 2px;padding:8px 11px;border-radius:10px;background:var(--surface2);border:1px dashed var(--line);font-size:.84rem;line-height:1.6;opacity:.92}
+.techreq{margin:8px 0;padding:8px 11px;border-radius:10px;background:rgba(180,32,32,.12);border:1px solid rgba(180,32,32,.45);font-weight:600;font-size:.88rem;line-height:1.6}
+
+/* English mode shows the manual's own English text; the Arabic step translation and its note are hidden. */
+html[lang="en"] .sar,html[lang="en"] .trnote,html[lang="en"] .trbtn{display:none}

@@ -21,8 +21,14 @@ const bad=()=>ev("JSON.stringify({x:window.__x||0,img:document.querySelectorAll(
 const load=async(u)=>{await send('Page.navigate',{url:u||url});await ready()};
 await ev("try{localStorage.clear()}catch(e){}");await load();
 // canary: proves the detector can fail (an unescaped insert must be seen), then the page is reloaded clean
-await ev("document.body.insertAdjacentHTML('beforeend',"+JSON.stringify(P[0])+")");await sleep(600);
-let cb=JSON.parse(await bad());check('detector canary: a deliberately unescaped payload IS detected (test can fail)',cb.x===1||cb.img>0,JSON.stringify(cb));
+// The app re-renders and can wipe a node appended to body, so poll up to ~3s and re-insert once if the node vanished. Same pass bar.
+let cb=null;
+for(let attempt=0;attempt<2;attempt++){
+ await ev("document.body.insertAdjacentHTML('beforeend',"+JSON.stringify(P[0])+")");
+ for(let t=0;t<10;t++){await sleep(300);cb=JSON.parse(await bad());if(cb.x===1||cb.img>0)break}
+ if(cb.x===1||cb.img>0)break;
+}
+check('detector canary: a deliberately unescaped payload IS detected (test can fail)',cb.x===1||cb.img>0,JSON.stringify(cb));
 dialogs=0;await load();
 let i=0;
 for(const p of P){i++;

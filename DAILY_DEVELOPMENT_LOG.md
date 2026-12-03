@@ -3262,3 +3262,27 @@ Old step texts (pre-rewrite):
 - Names unchanged pending Amr; no name or code changes were made. The manual lists no numeric fault codes, which matches the records' empty code field.
 - NOT added (Nov 29 no-new-records rule): nothing was added or deleted. The manual's 6.4 reference to an external Troubleshooting Guide is a pointer to another document and was not used as a source.
 - Per record: all 5 step lists replaced with the manual's sentences; page added for all 5 (see fault_meta.json, keyed by name: because these records have no codes).
+
+## 2026-12-03 12:55 - Phase 3, increment 1 (evidence in the result card)
+- Why: Phase 2b produced 2249 page citations and 737 manufacturer causes, but dbload.js mapped only brand/code/name/category/steps, so none of that evidence reached the user; and "confirmed" results were decided by the match-reason text, which put number-only matches under "تطابق مؤكد".
+- What changed: dbload.js selects cause, source_page and model and attaches them to the record; the card shows "السبب من دليل الشركة" plus "صفحة N" (and the page in the source block); the group split is now exact / number-only / approximate, with badges "رقم بس — مش مؤكد" and "تقريبي". No record, code, name or step text changed; no data file touched.
+- Tests: cause_page_test.js (new) 13/13 cause blocks, 11/11 pages, 9/9 no-cause records clean, 1/1 number-only query fully badged. Negative control: r194 app.js with the new loader fails 3 of 4 categories; r194 loader cannot run the test (no cause in the payload). search_test.js regression 261/261. ci_checks.py CI OK (1 known warn: 7 source links unreachable by script). Retrieval on 727 queries unchanged: P@1 0.945, Hit@3 1.0, MRR 0.972.
+- Not done: no real-phone test; the AI reading path was not touched in this increment.
+
+## 2026-12-03 13:28 - Phase 3, increment 2 (more than one code, low-confidence gate)
+- Why: a display can show a main fault code plus a second code, but the reader's extra codes were only listed as text, so the user could not diagnose them without retyping; and a low-confidence read still allowed an immediate diagnosis, which the directive forbids ("no final diagnosis when the evidence is not enough").
+- What changed: each extra code gets a "شخّص الكود ده" button that diagnoses that code alone; a low-confidence AI read keeps the confirm button disabled until the user ticks "راجعت الشاشة والنص مطابق لها" or edits the text. High confidence unchanged.
+- Tests: ai_multicode_test.js (new) 7/7, negative control on the increment-1 build 3 of 7 fail. ai_error_test.js 10/10, cause_page_test.js 0 failing, search_test.js 261/261.
+- Not done: 7-segment specific reading is still not handled beyond the existing contrast retry and the O/0 I/1 S/5 B/8 Z/2 warning; the reader prompt lives in the Worker, which is out of bounds without Amr.
+
+## 2026-12-03 13:45 - Phase 3, increment 3 (D: English coverage)
+- Why: in English mode 27 visible UI strings were still Arabic (category names, symptom chips, example queries, install hint, offline bar, skip link, and four sentences with live numbers).
+- What changed: 21 dictionary entries added; four live-number sentences handled by pattern rules that keep the numbers (dashboard, analytics, results count, brands/sources footer). No Arabic text of the fault data or the manuals is touched, and no layout or colour change.
+- Tests: i18n_cover_test.js (new) 0 unexpected Arabic strings; negative control on 7c5b193 fails with 25. i18n_test.js 10/10.
+- Still Arabic by design: the language button and the noscript fallback.
+
+## 2026-12-03 14:03 - Phase 3, increment 4 (E: one less round trip before the first screen)
+- Why: dbload.js loaded sqljs.js first and only then fetched the 1.29 MB database, so the first screen paid two network round trips in a row.
+- What changed: the database fetch starts immediately and runs in parallel with the sql.js script; the same file, parse and fallback path otherwise. A rejected fetch is swallowed so a failed load still falls back to the old data files without an unhandled rejection.
+- Tests: load_order_test.js (new) reads the resource timings - db starts at 102 ms while sql.js ends at 128 ms; negative control on r194 shows the old serial order (db 136 ms after sql.js ended at 104 ms). load_timing medians before and after are 322-380 ms, i.e. unchanged within noise locally; the win is one round trip on a real network.
+- Not measured: real phone on 4G. No real device test.

@@ -29,3 +29,7 @@ jobs:
           grep -q '^ALL PASS' x3c.txt
           node perf_test.js http://localhost:8768/index.html | tee x4.txt
           grep -q '^PERF records' x4.txt
+          mkdir -p /tmp/mob
+          node mobile_emul_test.js http://localhost:8768/index.html /tmp/mob /tmp/hostile/valid_control.png | tee x5.txt
+          if grep -q '^FAIL' x5.txt; then exit 1; fi
+          grep -q '^ALL PASS' x5.txt

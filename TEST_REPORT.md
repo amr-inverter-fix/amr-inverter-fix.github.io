@@ -695,3 +695,12 @@ New brand KSTAR E4KT/E5KT/E6KT hybrid (50 records, data22.js) from the official 
 
 ## r182 (2026-12-01)
 - sw_update_test.js old r181 to new r182 5 of 5 PASS. mobile_emul_test.js on the live site after release is reported in the chat and the changelog entry. Emulation only, no real phone.
+
+## r195 (2026-12-03)
+- cause_page_test.js (new, headless Chrome, local server, database loader path): 13 of 13 sampled records show their manufacturer cause read from inverterfix.db, 11 of 11 show the manual page, 9 of 9 records without a cause show no cause block, 1 of 1 number-only query has every card badged "رقم بس — مش مؤكد". Negative control: the same test against r194's app.js (new loader only) fails 3 of 4 categories (0/13, 0/11, 0/1); with r194's loader it refuses to run because no record carries a cause.
+- search_test.js regression on r195: exact 122/122, name-only 69/69, negative 10/10, cross-brand 60/60.
+- No data change: V2693 A3 T32 C0 B0 N0. No real-phone test.
+- ai_multicode_test.js (new, headless Chrome, worker replies faked by interception): 7 of 7 PASS - the review card shows a second code with its own "شخّص الكود ده" button, the confirm button is disabled under low confidence until the review box is ticked, choosing the extra code diagnoses it, a high-confidence reply is not gated, 0 JS exceptions. Negative control on d39fe09 (increment 1 only): 3 of 7 fail. Nothing real was sent to the worker.
+- Regression after increment 2: ai_error_test.js 10/10, cause_page_test.js 0 failing, search_test.js 122/122 + 69/69 + 10/10 + 60/60.
+- i18n_cover_test.js (new): English mode, all five tabs plus the open analytics panel, fault cards and manual text excluded: 0 unexpected Arabic strings, PASS. Negative control on the increment-2 build: 25 unexpected strings, FAIL. i18n_test.js 10/10 on the same build.
+- load_order_test.js (new): the database request starts before sql.js finishes (db 102 ms, sql.js ends 128 ms), app loads 2728 records with 737 causes: 4/4 PASS. Negative control on r194: db starts at 136 ms after sql.js ended at 104 ms, FAIL. load_timing.js medians: r194 322-330 ms, this build 335-380 ms (noise dominates on a local server).

@@ -85,7 +85,7 @@ window.STEPAR={
 "The inverter resumes grid connection when the grid returns.":"الإنفرتر بيرجع يتوصّل بالشبكة لما الكهرباء ترجع."
 };
 window.STEPAR_RULES=[
-[/^Contact (.+?) (support|service|Service|Support)\.?$/i,function(m){return 'كلّم دعم '+m[1]+'.'}],
+[/^Contact (.+?) (support|service|Service|Support)\.?$/i,function(m){var b=m[1].replace(/^the\b\s*/i,'').trim();return b?('كلّم دعم '+b+'.'):'كلّم الدعم الفني.'}],
 [/^If it persists, contact (.+?)\.?$/i,function(m){return 'لو استمر، كلّم '+m[1]+'.'}],
 [/^If the fault occurs repeatedly, contact (.+?)\.?$/i,function(m){return 'لو العطل اتكرر، كلّم '+m[1]+'.'}],
 [/^Restart the inverter\. If the (error|problem|fault) (still exists|persists),? (please )?contact (.+?)\.?$/i,function(m){return 'أعد تشغيل الإنفرتر. لو المشكلة لسه، كلّم '+m[4]+'.'}],

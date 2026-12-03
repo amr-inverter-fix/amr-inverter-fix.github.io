@@ -5,7 +5,9 @@
   function js(src) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = function () { no(new Error('load ' + src)) }; document.head.appendChild(s) }) }
   function VERH(s) { var x = 5381; for (var i = 0; i < s.length; i++) x = ((x * 33) ^ s.charCodeAt(i)) >>> 0; return x.toString(36) }
   function fromDb() {
-    return js('sqljs.js').then(function () { return Promise.all([initSqlJs({ locateFile: function () { return 'sqljs.wasm' } }), fetch('inverterfix.db', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('db ' + r.status); return r.arrayBuffer() })]) })
+    var dbp = fetch('inverterfix.db', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('db ' + r.status); return r.arrayBuffer() });
+    dbp.catch(function () {});
+    return js('sqljs.js').then(function () { return Promise.all([initSqlJs({ locateFile: function () { return 'sqljs.wasm' } }), dbp]) })
       .then(function (a) {
         var db = new a[0].Database(new Uint8Array(a[1]));
         function all(q) { var st = db.prepare(q), o = []; while (st.step()) o.push(st.get()); st.free(); return o }
@@ -15,8 +17,11 @@
         all('SELECT fault_id,text FROM steps ORDER BY fault_id,pos').forEach(function (r) { (steps[r[0]] = steps[r[0]] || []).push(r[1]) });
         all('SELECT fault_id,alias FROM aliases ORDER BY fault_id,pos').forEach(function (r) { (ali[r[0]] = ali[r[0]] || []).push(r[1]) });
         var faults = [], VER = {};
-        all('SELECT id,source_id,code,name,category,verification,has_aliases FROM faults ORDER BY id').forEach(function (r) {
+        all('SELECT id,source_id,code,name,category,verification,has_aliases,cause,source_page,model FROM faults ORDER BY id').forEach(function (r) {
           var f = { b: r[1], c: r[2], n: r[3], k: r[4], s: steps[r[0]] || [] };
+          if (r[7]) f.cy = r[7];
+          if (r[8]) f.pg = String(r[8]);
+          if (r[9]) f.md = r[9];
           if (r[6]) f.a = ali[r[0]] || [];
           faults.push(f);
           if (r[5] !== 'N') VER[VERH(f.b + '|' + f.c + '|' + f.n)] = r[5];

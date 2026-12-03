@@ -41,7 +41,9 @@ for sid, ov in overlay.items():
 for i, f in enumerate(snap['faults'], 1):
     uid = hashlib.sha1(('%s|%s|%s' % (f['b'], f['c'], f['n'])).encode('utf-8')).hexdigest()[:12]
     ov = overlay.get(f['b'], {})
-    rec = ov.get('records', {}).get(f['c'] if f['c'] else 'name:' + f['n'], {})
+    recs = ov.get('records', {})
+    # a name:<exact record name> key always wins; otherwise coded records use their code key
+    rec = recs.get('name:' + f['n'], recs.get(f['c'] if f['c'] else 'name:' + f['n'], {}))
     db.execute('INSERT INTO faults(id,source_id,code,name,category,verification,has_aliases,uid,model_confirmed,review_method,model,source_page,cause) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)', (i, f['b'], f['c'], f['n'], f['k'], f['v'], 0 if f['a'] is None else 1, uid, 0, 'manual_comparison' if f['v'] == 'V' else None, ov.get('model'), rec.get('page'), rec.get('cause')))
     for p, t in enumerate(f['s']): db.execute('INSERT INTO steps VALUES(?,?,?)', (i, p, t))
     for p, t in enumerate(f['a'] or []): db.execute('INSERT INTO aliases VALUES(?,?,?)', (i, p, t))

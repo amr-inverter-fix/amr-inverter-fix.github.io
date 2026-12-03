@@ -2721,3 +2721,63 @@ Old step texts (pre-rewrite):
 - (no code) - Screen OFF with DC applied (inverter internally damaged) [page 47]
   OLD: ["Manual: do NOT turn off the DC switches while the screen is off with DC applied, it can damage the inverter.", "Qualified technician only: wait until the sun is low, confirm the string current is below 0.5 A with a clip-on ammeter, then turn the DC switches off. Do not do this yourself.", "Damage from wrong operations is not covered by the warranty (per the manual)."]
   NEW: ["1.Do not turn off the DC switches as it will damage the inverter.", "2.Please wait for the solar irradiance reduces and confirm the string current is less than 0.5A with a clip-on ammeter and then turn off the DC switches.", "3.Please note that any damages due to wrong operations are not covered in the device warranty."]
+
+## 2026-12-03 - Phase 2b brand 44/64: SMA Sunny Tripower TL-30 (sma, 26 records) - rewritten from official wording + causes (Phase 2b)
+- Rewrite #24 under the standing approval: 12 of 26 records had db-written paraphrases or db-added glosses ("Qualified technician only: ...", "(manual: ...)", "Note: ..."); 14 already matched the manual verbatim and are unchanged in wording.
+- Source: official SMA online manual, Sunny Tripower TL-30, Troubleshooting > Event Messages (manuals.sma.de/STPTL-30/en-US/391460235.html, the db source URL, still serves). HTML source: no page numbers exist, so no page citations were invented; page coverage unchanged.
+- Cause: filled for all 26 records from the manual's own "Message, cause and corrective measures" column cause text (verbatim). Causes 528 -> 554. 6512 has no corrective measures in the manual: steps replaced with the approved no-remedy line (parent 8:55), its description kept as the cause.
+- Glyph note: the manual's 6512 text uses U+2212 ("−25°C"); normalized to ASCII "-" per db convention (no U+2212 anywhere in the data files; °C kept).
+- Source quirks kept verbatim: "Country country set" (1302 parameter name as printed), "Contact the service." casing, message texts with ">".
+- NOT added (Nov 29 no-new-records rule): manual events with no db record: 6606, 7101, 7102, 7105, 7106, 7110, 7201-7202, 7303, 7305, 7311, 7316, 7326, 7701-7703, 9002, 9003, 9005; manual lists 3301/3302/3303 as separate rows (db keeps its one merged record 3301-3303).
+- Names left unchanged pending Amr batched answer; batch list additions: 101-103/202-203/301/401-404/501/601 db glosses vs manual message "Grid fault"; 1302 db drops manual suffix "> Check grid and fuses"; 3301-3303 vs "Unstable operation > Generator output too low" (+3302 "> Abort self-test", 3303 "> Data storage blocked"); 3601 "High discharge current" vs "High discharge curr."; 3701 "Residual current too high" vs "Resid.curr.too.high"; 3901-3902 db drops "> Start cond. not met"; 6501-6511 db adds "(excess temperature)"; 7001-7002 comma vs none; 8001 db adds "(excessive temperature)".
+- Per record (OLD -> NEW); unchanged-wording records marked SAME:
+- 101-103 - Grid fault (voltage or impedance too high): SAME (already verbatim)
+- 202-203 - Grid fault (grid disconnected, AC cable damaged, or voltage too low): SAME (already verbatim)
+- 301 - Grid fault (10-minute average voltage out of range): SAME (already verbatim)
+- 401-404 - Grid fault (no longer in grid-parallel operation): SAME (already verbatim)
+- 501 - Grid fault (power frequency out of range)
+  OLD: ["If possible, check the power frequency and observe how often fluctuations occur.", "If fluctuations occur frequently and this message is displayed often, contact the grid operator. The grid operator must approve changes to the operating parameters of the inverter.", "If the grid operator gives approval, discuss any changes to the operating parameters with the Service."]
+  NEW: ["If possible, check the power frequency and observe how often fluctuations occur.", "If fluctuations occur frequently and this message is displayed often, contact the grid operator. The grid operator must approve changes to the operating parameters of the inverter.", "If the grid operator gives his approval, discuss any changes to the operating parameters with the Service."]
+- 601 - Grid fault (high DC share in grid current): SAME (already verbatim)
+- 701 - Frq. not permitted > Check parameter
+  OLD: ["If possible, check the power frequency and observe how often fluctuations occur.", "If fluctuations occur frequently and this message is displayed often, contact the grid operator. The grid operator must approve changes to the operating parameters of the inverter.", "If the grid operator gives approval, discuss any changes to the operating parameters with the Service."]
+  NEW: ["If possible, check the power frequency and observe how often fluctuations occur.", "If fluctuations occur frequently and this message is displayed often, contact the grid operator. The grid operator must approve changes to the operating parameters of the inverter.", "If the grid operator gives his approval, discuss any changes to the operating parameters with the Service."]
+- 1302 - Waiting for grid voltage > Installation failure grid connection
+  OLD: ["Ensure that the AC connection is correct.", "Ensure that the country data set has been configured correctly. Select the parameter Country data set or CntrySet and check its value."]
+  NEW: ["Ensure that the AC connection is correct.", "Ensure that the country data set has been configured correctly. Select the parameter Country country set or CntrySet and check its value."]
+- 1501 - Reconnection fault grid
+  OLD: ["Ensure the country data set (CntrySet) matches local requirements."]
+  NEW: ["Ensure that the country data set has been configured correctly. Select the parameter Country data set or CntrySet and check its value."]
+- 3301-3303 - Unstable operation (DC power too low)
+  OLD: ["If irradiation is too low, wait for it to increase.", "If frequent, ensure the PV array is correctly rated and wired."]
+  NEW: ["If irradiation is too low, wait for it to increase.", "If this message is displayed frequently, ensure that the PV array has been correctly rated and wired."]
+- 3401-3402 - DC overvoltage > Disconnect generator
+  OLD: ["Immediately disconnect the inverter from all voltage sources (manual: this overvoltage can destroy the inverter).", "Check whether the DC voltage is below the maximum input voltage of the inverter. If it is, reconnect the DC connectors to the inverter.", "If the DC voltage is above the maximum input voltage, ensure that the PV array has been correctly rated or contact the installer of the PV array.", "If this message is repeated frequently, contact the Service.", "Qualified technician only: disconnecting the inverter from all voltage sources and opening the DC connectors is not for self-service."]
+  NEW: ["Immediately disconnect the inverter from all voltage sources.", "Check whether the DC voltage is below the maximum input voltage of the inverter.", "If the DC voltage is below the maximum input voltage of the inverter, reconnect the DC connectors to the inverter.", "If the DC voltage is above the maximum input voltage of the inverter, ensure that the PV array has been correctly rated or contact the installer of the PV array.", "If this message is repeated frequently, contact the Service."]
+- 3501 - Insulation resistance > Check generator: SAME (already verbatim)
+- 3601 - High discharge current > Check generator
+  OLD: ["Check the PV system for ground faults.", "Note: after 5 events in a day the inverter stops feeding in."]
+  NEW: ["Check the PV system for ground faults."]
+- 3701 - Residual current too high > Check generator: SAME (already verbatim)
+- 3801-3802 - DC overcurrent > Check generator
+  OLD: ["If frequent, ensure the PV array is correctly rated and wired."]
+  NEW: ["If this message is displayed frequently, ensure that the PV array has been correctly rated and wired."]
+- 3901-3902 - Waiting for DC start conditions
+  OLD: ["If irradiation is too low, wait.", "If frequent in the morning, raise the start voltage limit (A.VStr, B.VStr).", "If frequent at medium irradiation, check the PV array rating."]
+  NEW: ["If irradiation is too low, wait for it to increase.", "If this message is displayed frequently in the morning, increase the voltage limit for starting grid feed-in. Change the parameter minimum voltage input or A.VStr, B.VStr.", "If this message is displayed frequently with medium irradiation, ensure that the PV array is correctly rated."]
+- 6001-6438 - Self diagnosis > Interference device
+  OLD: ["The cause must be determined by SMA Service. Contact the service."]
+  NEW: ["Contact the service."]
+- 6501-6511 - Self diagnosis > Interference device (excess temperature)
+  OLD: ["Clean the fans.", "Ensure that the inverter has sufficient ventilation.", "Qualified technician only: cleaning the fans means opening or switching off the inverter, which is not for self-service."]
+  NEW: ["Clean the fans.", "Ensure that the inverter has sufficient ventilation."]
+- 6512 - Minimum operating temperature not reached
+  OLD: ["The inverter resumes feed-in once the temperature is at least -25 C."]
+  NEW: ["The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer."]
+- 6603-6604 - Self-diagnosis > Overload: SAME (already verbatim)
+- 6701-6702 - Communication disturbed: SAME (already verbatim)
+- 6801-6802 - Self-diagnosis > Input A defective: SAME (already verbatim)
+- 6901-6902 - Self-diagnosis > Input B defective: SAME (already verbatim)
+- 7001-7002 - Sensor fault, fan permanently on: SAME (already verbatim)
+- 8001 - Derating occurred (excessive temperature): SAME (already verbatim)
+- 8101-8104 - Communication disturbed: SAME (already verbatim)

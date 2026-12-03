@@ -7454,5 +7454,66 @@
     "cause": "BMS not able to communication properly with the inverter."
    }
   }
+ },
+ "victron": {
+  "records": {
+   "1": {
+    "cause": "One of the phases in a multi-phase system has failed. Commonly because of a Low battery, Overload or High temperature alarm. When this happens, the other phases will show VE.Bus Error Code 1."
+   },
+   "4": {
+    "cause": "The master device is configured to run in a parallel-, split- and/or three-phase system, but cannot find other devices on the bus."
+   },
+   "5": {
+    "cause": "This problem can occur when the AC wiring of one of the slave units is not connected properly, or not connected at all."
+   },
+   "6": {
+    "cause": "This error can also occur in newer firmwares when a VE.Bus BMS is connected (or dis-connected) and the assistant is not configured accordingly."
+   },
+   "7": {
+    "cause": "An external device (e.g. a VE.Bus BMS) is connected but there is no Assistant loaded which handles that device."
+   },
+   "8": {
+    "cause": "This error indicates a failed self-test of the MultiPlus-II or EasySolar-II internal ground relays."
+   },
+   "11": {
+    "cause": "Error 11 indicates a failed automatic self-test of the MultiPlus-II or EasySolar-II relays. It is often a result of an installation or wiring issue, though it can also be triggered by a hardware failure (eg inoperable relays)."
+   },
+   "12": {
+    "cause": "Some Multi models (e.g. MultiPlus-II) have two microcontrollers. Certain configuration settings, as done with VEConfigure, have to be stored in both microcontrollers. In very rare situations it can happen that the stored configurations do not match and that the mismatch cannot be handled automatically. In this case error E12 will be generated."
+   },
+   "14": {
+    "cause": "Most probably a short circuit in the communication cables."
+   },
+   "15": {
+    "cause": "A combination error of VE.Bus products, firmware versions or commands has occurred"
+   },
+   "17": {
+    "cause": "Error 17 shows on slaves (only). The slaves in a system will report this error when the communication with the phase-master has timed out."
+   },
+   "19": {
+    "cause": "Common cause - System is configured with multiple synchronised inverter/chargers but AC input (e.g. from a generator) is only connected to one of the Inverter/Chargers."
+   },
+   "20": {
+    "cause": "Extended VE.Bus options are not allowed when a gridcode is selected."
+   },
+   "22": {
+    "cause": "This device is an obsolete and unsuitable model. It should be replaced."
+   },
+   "24": {
+    "cause": "This error indicates that one or more units report feeding back a significant current through its back-feed relay, while those relay are supposed to be open, and -obviously- no current can flow through an open circuit."
+   },
+   "25": {
+    "cause": "The VE.Bus configuration as configured is not allowed. This can be due to the fact that:"
+   },
+   "30": {
+    "cause": "Both these are non-listed VE.Bus errors. They are caused by a corrupted message on the VE.Bus."
+   },
+   "31": {
+    "cause": "Both these are non-listed VE.Bus errors. They are caused by a corrupted message on the VE.Bus."
+   },
+   "128": {
+    "cause": "Relay test that keeps failing for more than 5 minutes,"
+   }
+  }
  }
 }

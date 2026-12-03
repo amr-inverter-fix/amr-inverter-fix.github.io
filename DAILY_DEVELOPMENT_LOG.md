@@ -1714,3 +1714,79 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - 100050 Grid_overcurrent: 1. Check whether Grid is abnormal.
 - 100050 Grid_overcurrent: 2. Confirm connection of gird cable is normal.
 - 100050 Grid_overcurrent: 3. Restart inverter and ensure whether the fault is existing.
+
+## 2026-12-03 - Phase 2b brand 33/64: EPEVER UPower-Hi series inverter/charger (epeverup, 30 records) - rewritten from official wording + pages (Phase 2b)
+
+- Source: EPEVER UPower-Hi Inverter/Charger User Manual V2.6 (official epever.com PDF, 64 pages). Section 5.1 Status reference: 24 statuses on printed page 52 plus the BMS status block with footnotes (1)-(4) on printed page 53; section 5.2 Solutions (6 faults) on printed page 53. Cell contents verified against the rendered pages and word-bounding-box extraction (the Code column's 3-letter codes are seven-segment glyphs that text extraction cannot read; codes remain uncopied per the source entry note).
+- Rewrite (standing approval): the old steps were db-authored prose (a meta note about the 3-letter code, a paraphrased indication summary, and paraphrased or trimmed remedies). New steps carry the manual's own content: one indication step composed from table 5.1's own column labels and cell values ("Battery Frame Blink: Flashing", "Indicator: PV charge fast flashing; Buzzer: Alarm; Fault Indicator: On Solid", or the note that the table lists no indications), the manual's footnote text where the status carries one (Cell faults read from the BMS directly; BMS communication error footnote (2) verbatim), and the section 5.2 solution text verbatim where the manual gives one (Battery over voltage, Battery over discharge, Battery overheating, Device overheating, Output overload ①②, Output short circuit ①② - bullet markers kept). Where the manual gives no solution, the approved honest line is used, worded "no further procedure for this status" (these are statuses, not codes). Db-authored meta steps ("The display shows a 3-letter code...", "This is listed by name in the solutions table.") were removed as invented text.
+- Per-record reasons: all 30 records - meta-note steps removed (not manual wording); 24 records - remedy replaced by the no-remedy line (5.2 covers only 6 faults); 6 records - paraphrased/trimmed remedy replaced by the verbatim 5.2 text (e.g. Battery over discharge had dropped "or changing the power supply method"; Output overload had dropped "Please"); 28 records - indication paraphrase replaced by table-label wording; 2 records (Battery overheating, Device overheating) - appear only in 5.2, so they carry only the verbatim remedy.
+- Page citation on all 30 (24 records page 52, 6 records page 53). CAUSE LEFT EMPTY: the manual has no cause column (Amr 2026-12-03 rule). Names unchanged (db names match the manual's Instruction column, minus footnote markers). No records added or dropped: the 4 BMS statuses without db records (BMS full charge, BMS charge protection, BMS discharge protection, BMS limit current) are operating statuses, not faults, and new records are not allowed during Phase 2b.
+- fault_meta entry: 30 name-keyed records, page only. Backup of data3.js before the rewrite: /tmp/data3.js.bak-epeverup-1796258218 (workspace box /tmp). Rewrite list: epeverup added (13th brand).
+
+### Old text (pre-rewrite)
+
+- PV over voltage: Indications in manual table 5.1: Indicator: PV charge fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- PV over voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- PV over current: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- PV over current: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- PV voltage abnormal: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- PV voltage abnormal: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- PV Power low: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- PV Power low: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- PV over temperature: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- PV over temperature: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Utility low voltage: Indications in manual table 5.1: Indicator: Utility fast flashing.
+- Utility low voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Utility over voltage: Indications in manual table 5.1: Indicator: Utility fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- Utility over voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Utility frequency abnormal: Indications in manual table 5.1: Indicator: Utility fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- Utility frequency abnormal: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Battery low voltage: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Battery low voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Battery over voltage: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Battery over voltage: Check whether the battery voltage is too high and disconnect the PV modules.
+- Battery over discharge: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Battery over discharge: Waiting for the battery voltage to resume to or above LVR point (low voltage reconnect voltage) or changing the power supply method.
+- Battery charging warning or protection: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Battery charging warning or protection: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Cell over voltage: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Cell over voltage: The manual notes this fault is read from the BMS directly.
+- Cell over voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Cell under voltage: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Cell under voltage: The manual notes this fault is read from the BMS directly.
+- Cell under voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Cell low temperature: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Cell low temperature: The manual notes this fault is read from the BMS directly.
+- Cell low temperature: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Cell over temperature: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Cell over temperature: The manual notes this fault is read from the BMS directly.
+- Cell over temperature: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Output voltage abnormal: Indications in manual table 5.1: Indicator: Inverter fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- Output voltage abnormal: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Output short circuit: Indications in manual table 5.1: Indicator: Inverter fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- Output short circuit: ① Check carefully loads connection, clear the fault.
+- Output short circuit: ② Restart the device to recover the load output.
+- Output overload: Indications in manual table 5.1: Indicator: Inverter fast flashing; Buzzer: Alarm; Fault Indicator: On Solid.
+- Output overload: ① Please reduce the number of AC loads.
+- Output overload: ② Restart the device to recover the load output.
+- Hardware over voltage: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Hardware over voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Bus over voltage: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Bus over voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Bus under voltage: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Bus under voltage: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Heat sink over temperature: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Heat sink over temperature: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Battery low temperature: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Battery low temperature: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Communication fault alarm: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- Communication fault alarm: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Other faults of the battery management system: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- Other faults of the battery management system: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- BMS sensor fault: Indications in manual table 5.1: Battery Frame Blink: Flashing.
+- BMS sensor fault: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- BMS communication error: Manual table 5.1 lists no battery frame, indicator, buzzer or fault indicator for this status.
+- BMS communication error: Enable the BMS function first (Set item BEN to ON). When the BMS communication fails, the UP-Hi automatically enters the no-battery mode and displays BME.
+- BMS communication error: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
+- Battery overheating: When the battery temperature declines to the overheating recovery temperature or lower, the inverter/charger will resume working.
+- Device overheating: When the device temperature declines to the overheating recovery temperature or lower, the inverter/charger will resume working.

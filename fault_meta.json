@@ -6319,5 +6319,121 @@
     "cause": "Abnormal communication between inverter and battery BMS."
    }
   }
+ },
+ "afore": {
+  "records": {
+   "A01": {
+    "page": "39",
+    "cause": "PV connection type different from setup"
+   },
+   "A02": {
+    "page": "39",
+    "cause": "ISO check among PV panels/ wires and ground is abnormal."
+   },
+   "A03": {
+    "page": "39",
+    "cause": "PV current arcing"
+   },
+   "A04-A15": {
+    "page": "39",
+    "cause": "PV Voltage over"
+   },
+   "A16-A27": {
+    "page": "39",
+    "cause": "PV(+) and PV(-) reversed Connection"
+   },
+   "A33-A56": {
+    "page": "40",
+    "cause": "PV(+) and PV(-) reversed Connection"
+   },
+   "B01-B03": {
+    "page": "41",
+    "cause": "Battery voltage over or under"
+   },
+   "B04": {
+    "page": "41",
+    "cause": "Bat. (+) and Bat. (-) are reversed."
+   },
+   "B05": {
+    "page": "41",
+    "cause": "Battery wires loose"
+   },
+   "B06": {
+    "page": "41",
+    "cause": "Battery communication abnormal"
+   },
+   "B07-B08": {
+    "page": "41",
+    "cause": "Battery temperature sensor abnormal"
+   },
+   "B09-B32": {
+    "page": "41",
+    "cause": "All these faults will be detected or reported by battery BMS."
+   },
+   "C01": {
+    "page": "42",
+    "cause": "Grid lost (islanding)"
+   },
+   "C02": {
+    "page": "42",
+    "cause": "Grid Voltage unbalanced."
+   },
+   "C03-C04": {
+    "page": "42",
+    "cause": "Grid instantaneous voltage over / Grid voltage Over by 10 Minutes"
+   },
+   "C05-C08": {
+    "page": "42",
+    "cause": "Grid voltage over / Grid voltage under / Grid line voltage over / Grid line voltage under"
+   },
+   "C09-C10": {
+    "page": "42",
+    "cause": "Grid Frequency over / Grid Frequency under"
+   },
+   "D01": {
+    "page": "43",
+    "cause": "0ff-grid load over"
+   },
+   "D02": {
+    "page": "43",
+    "cause": "Grid connected to Back-up terminal"
+   },
+   "D03-D06": {
+    "page": "43",
+    "cause": ""
+   },
+   "E01-E12": {
+    "page": "43",
+    "cause": "PV current over, triggered by hardware protection circuit"
+   },
+   "E13-E24": {
+    "page": "43",
+    "cause": "PV current over, triggered by Software logic."
+   },
+   "E33-E44": {
+    "page": "44",
+    "cause": "PV boost circuit abnormal when self checking"
+   },
+   "E45-E49": {
+    "page": "44",
+    "cause": "Bus voltage over / Bus voltage under as running"
+   },
+   "E50": {
+    "page": "44",
+    "cause": "DC Bus voltage unbalanced"
+   },
+   "E51-E52": {
+    "page": "44",
+    "cause": "Bus Controller current over"
+   },
+   "E53": {
+    "page": "44",
+    "cause": "Bus Controller abnormal when self checking"
+   },
+   "E54-E55": {
+    "page": "44",
+    "cause": "BiDC current over"
+   }
+  }
  }
 }

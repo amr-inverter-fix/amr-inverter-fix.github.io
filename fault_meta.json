@@ -6783,5 +6783,121 @@
         "cause": "1. Internal communication failure or failure of reading the master and slave chips of the control board."
       }
     }
+  },
+  "livoltek": {
+    "records": {
+      "name:PV Over Volt (PV1 / PV2) - PV input voltage is not within the permissible range": {
+        "page": "61",
+        "cause": "PV input voltage is not within permissible range."
+      },
+      "name:PV Over Current (PV1 / PV2) - PV input current is not within the permissible range": {
+        "page": "61",
+        "cause": "PV input current is not within permissible range."
+      },
+      "name:PV Strings Reverse (PV1 / PV2) - The cables of the PV strings are connected reversely": {
+        "page": "61",
+        "cause": "The cables of PV strings are connected reversely."
+      },
+      "name:PV Energy Weak (Insufficient power supply from the PV strings)": {
+        "page": "61",
+        "cause": "Insufficient power supply from PV strings."
+      },
+      "name:Leakage Over Current (The leakage current exceeds the permissible range)": {
+        "page": "61",
+        "cause": "The leakage current exceeds the permissible range."
+      },
+      "name:Earth Fault (An earth fault occurs)": {
+        "page": "61",
+        "cause": "The earth fault occurs"
+      },
+      "name:AC Volt Fault (AC voltage is not within the permissible range)": {
+        "page": "61",
+        "cause": "AC voltage is not within permissible range."
+      },
+      "name:AC Freq Fault (Grid frequency is not within the permissible range)": {
+        "page": "62",
+        "cause": "Grid frequency is not within permissible range."
+      },
+      "name:EPS Volt Fault (Output voltage abnormal (inverter voltage is higher than 260 Vac))": {
+        "page": "62",
+        "cause": "Output Voltage abnormal (Inverter voltage is higher than 260Vac)"
+      },
+      "name:EPS Over Load (Overload error. The inverter is overloaded by 110% and the time is up (more than five times))": {
+        "page": "62",
+        "cause": "Overload error. The inverter is overload 110% and time is up( more than Five time)"
+      },
+      "name:EPS Short Fault (EPS output short circuit)": {
+        "page": "62",
+        "cause": "EPS output short circuit"
+      },
+      "name:Inter CKT Fault (BUS voltage AC too high / over current / component failure) - Internal circuit fault: AC bus voltage too high, over current fault, or component failure": {
+        "page": "62",
+        "cause": "BUS Voltage (AC) is too high. Over Current fault. Component failure."
+      },
+      "name:Inter CKT Fault (battery over current / BUS voltage too high or internal failure) - Internal circuit fault: over current during battery charging or discharging, or BUS voltage too high or internal failure": {
+        "page": "63",
+        "cause": "Over Current occurs during battery charging or discharging. BUS Voltage is too high or internal failed"
+      },
+      "name:Inter Temp High (The ambient temperature inside the inverter exceeds the upper limit)": {
+        "page": "62",
+        "cause": "The ambient temperature inside the inverter exceeds the upper limit."
+      },
+      "name:BAT Temp High (The battery (lead-acid) temperature is not within the permissible range)": {
+        "page": "62",
+        "cause": "Battery (Lead-Acid) temperature is not within permissible range."
+      },
+      "name:BAT Volt Fault (The battery voltage is not within the permissible range)": {
+        "page": "62",
+        "cause": "Battery voltage is not within permissible range."
+      },
+      "name:BMS Lost (BMS communication lost)": {
+        "page": "62",
+        "cause": "BMS Communication lost."
+      },
+      "name:Low battery (The battery voltage is too low)": {
+        "page": "62",
+        "cause": "The battery voltage is too low."
+      },
+      "name:Inter Com Fault (Internal communication failure (ARM and DSP))": {
+        "page": "63",
+        "cause": "Internal communication failure (ARM&DSP)."
+      },
+      "name:EEPROM Fault (Internal EEPROM component (ARM) damaged)": {
+        "page": "63",
+        "cause": "Internal EEPROM Component (ARM) damaged."
+      },
+      "name:BMS Fault (BMS communication failure)": {
+        "page": "63",
+        "cause": "BMS communication failure."
+      },
+      "name:PAL Com Fault (Communication fault between the master and the slave inverter)": {
+        "page": "63",
+        "cause": "Communication faults between the master and the slave inerter."
+      },
+      "name:PAL Multi Master (The master-slave identity of the inverter is set incorrectly)": {
+        "page": "63",
+        "cause": "The master-slave identity of the inverter is set incorrectly."
+      },
+      "name:PAL SN Fault (The product models or output power of the two inverters do not match)": {
+        "page": "63",
+        "cause": "The product models or output power of the two inverters do not match."
+      },
+      "name:PAL HWC Fault (The hardware codes are not compatible)": {
+        "page": "63",
+        "cause": "The hardware codes are not compatible"
+      },
+      "name:PAL FWC Fault (The firmware codes are not compatible)": {
+        "page": "63",
+        "cause": "The firmware codes are not compatible"
+      },
+      "name:PAL SLV Fault (The parallel system stopped for various reasons)": {
+        "page": "63",
+        "cause": "Parallel system stop due to various reasons."
+      },
+      "name:MET/CT Fault (Meter or CT self-check fault)": {
+        "page": "63",
+        "cause": "Meter or CT self-check fault."
+      }
+    }
   }
 }

@@ -7318,5 +7318,107 @@
     "page": "47"
    }
   }
+ },
+ "growattspf": {
+  "records": {
+   "01": {
+    "page": "39",
+    "cause": "Fan fault."
+   },
+   "02": {
+    "page": "39",
+    "cause": "Internal temperature of component is over 100℃."
+   },
+   "03": {
+    "page": "39",
+    "cause": "Battery is over-charged. The battery voltage is too high."
+   },
+   "04": {
+    "page": "39",
+    "cause": "The battery voltage/SOC is too low."
+   },
+   "05": {
+    "page": "39",
+    "cause": "Output short circuited."
+   },
+   "06": {
+    "page": "39",
+    "cause": "Output abnormal (Inverter voltage is higher than 280Vac or lower than 80Vac)."
+   },
+   "07": {
+    "page": "39",
+    "cause": "The inverter is overload 110% and time is up."
+   },
+   "08": {
+    "page": "40",
+    "cause": "Bus voltage is too high."
+   },
+   "09": {
+    "page": "40",
+    "cause": "Internal components failed."
+   },
+   "51": {
+    "page": "40",
+    "cause": "Over current or surge."
+   },
+   "52": {
+    "page": "40",
+    "cause": "Bus voltage is too low."
+   },
+   "53": {
+    "page": "40",
+    "cause": "Internal components failed."
+   },
+   "55": {
+    "page": "40",
+    "cause": "Output voltage is unbalanced"
+   },
+   "56": {
+    "page": "40",
+    "cause": "Battery is not connected well or fuse is burnt."
+   },
+   "57": {
+    "page": "40",
+    "cause": "Internal components failed."
+   },
+   "58": {
+    "page": "40",
+    "cause": "Output abnormal (Inverter voltage is higher than 280Vac or lower than 80Vac)."
+   },
+   "60": {
+    "page": "40",
+    "cause": "Negative power fault"
+   },
+   "80": {
+    "page": "40",
+    "cause": "CAN fault"
+   },
+   "81": {
+    "page": "40",
+    "cause": "Host loss"
+   },
+   "15": {
+    "page": "40",
+    "cause": "The input status is different in parallel system."
+   },
+   "16": {
+    "page": "40",
+    "cause": "Input phase is not correct."
+   },
+   "17": {
+    "page": "40",
+    "cause": "The output phase not correct in parallel."
+   },
+   "20": {
+    "page": "40",
+    "cause": "Li battery can't communicate to the inverter."
+   },
+   "61": {
+    "page": "33"
+   },
+   "62": {
+    "page": "33"
+   }
+  }
  }
 }

@@ -1,0 +1,131 @@
+{
+ "version": "Release 2.164",
+ "build": "2026-12-03-r194",
+ "updated": "2026-12-03T09:04:38+02:00",
+ "last_test_run": "r182 2026-12-01",
+ "tests_run": 23,
+ "tests_passed": 22,
+ "tests_failed": 1,
+ "last_full_pass": "r180 (2026-12-01): db_check OK, db_verify 0 mismatches",
+ "open_issues": [
+  "Real-phone verification of print and capture not done",
+  "Deye W-codes: not in any of 5 official Deye manuals checked; nothing added",
+  "Daily AI read limit is 150 (temporary, restore to 30 when the owner says)",
+  "0 records not yet matched to an official page (N), 3 at A, 32 at T (no official English source)"
+ ],
+ "improvements_done": [
+  "Release 2.164 (r194): Owner report (13:19, screenshot from his phone on the live site): the result-card action buttons render as ...",
+  "Release 2.163 (r193): Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the ...",
+  "Release 2.161 (r191): Owner feedback from his real phone (09:02, screenshot): \"مش عايز الايقونات كبيرة كدا وشريط التابات تقيل بردو ...",
+  "Release 2.160 (r190): Owner report relayed by the parent at 08:31: the Arabic/English switch \"doesn't respond\", and dark/light mode too.",
+  "Release 2.159 (r189): Owner feedback on 2.158 from his phone (07:25, screenshot, dark theme, Chrome Android): the bead was too big ...",
+  "Release 2.158 (r188): User request relayed by the parent at 07:03 with a reference video (reel 'MENISCUS - HTML CSS JS' by Code & ...",
+  "Release 2.157 (r187): Data documentation only, no app or UI change.",
+  "Release 2.156 (r186): User feedback relayed by the parent at 14:59 after trying 2.155 on his phone (dark theme, favorites tab, ...",
+  "Release 2.155 (r185): User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar ...",
+  "Release 2.154 (r184): User decision relayed by the parent at 14:00: remove the footer button that cleared the remembered photo and ...",
+  "Release 2.153 (r183): Found by the public-photo test (user request 12:48, parent decision 13:22): when a photo is read and the ...",
+  "Release 2.152 (r182): Second pass of the owner no-notes rule (parent 12:45), after the 2.151 screenshots still showed status text.",
+  "Release 2.151 (r181): Owner instruction relayed by the parent at 12:03: no limit, disclaimer, test or status notes inside the app.",
+  "Release 2.150 (r180): Source metadata: manual version added for two more sources from the printed PDF cover, read with pdftotext ...",
+  "Release 2.149 (r179): Fixed sw_update_test.js always returning success despite failed assertions."
+ ],
+ "db": {
+  "records": 2728,
+  "brands": 64,
+  "records_without_code": 362,
+  "duplicate_groups": 1,
+  "source": "inverterfix.db counted by devgen.py at release Release 2.164 (r194)",
+  "fault_warning_pairs": 5
+ },
+ "next": [
+  "Official-manual check of fault 39 on Axpert",
+  "Re-run the 18-photo regression after any Worker change"
+ ],
+ "releases": [
+  {
+   "v": "Release 2.164",
+   "date": "2026-12-02",
+   "build": "r194",
+   "note": "Owner report (13:19, screenshot from his phone on the live site): the result-card action buttons render as narrow vertical columns with letters stacked, a full-"
+  },
+  {
+   "v": "Release 2.163",
+   "date": "2026-12-02",
+   "build": "r193",
+   "note": "Owner rejected 2.162 at 09:39 before it merged: \"I told you, back exactly like the first, and change ONLY the horizontal bar's colour.\" PR 175 was closed unmerg"
+  },
+  {
+   "v": "Release 2.161",
+   "date": "2026-12-02",
+   "build": "r191",
+   "note": "Owner feedback from his real phone (09:02, screenshot): \"مش عايز الايقونات كبيرة كدا وشريط التابات تقيل بردو لسة عايز اغيرة لونة أخلية بلون مميز\" - the icons ar"
+  },
+  {
+   "v": "Release 2.160",
+   "date": "2026-12-02",
+   "build": "r190",
+   "note": "Owner report relayed by the parent at 08:31: the Arabic/English switch \"doesn't respond\", and dark/light mode too. Reproduced on live 2.159 in an emulated 390x8"
+  },
+  {
+   "v": "Release 2.159",
+   "date": "2026-12-02",
+   "build": "r189",
+   "note": "Owner feedback on 2.158 from his phone (07:25, screenshot, dark theme, Chrome Android): the bead was too big and the motion too heavy (\"انت مخليها كبيرة كدا لية"
+  },
+  {
+   "v": "Release 2.158",
+   "date": "2026-12-02",
+   "build": "r188",
+   "note": "User request relayed by the parent at 07:03 with a reference video (reel 'MENISCUS - HTML CSS JS' by Code & Chill): make the tab bar exactly like the video. The"
+  },
+  {
+   "v": "Release 2.157",
+   "date": "2026-12-01",
+   "build": "r187",
+   "note": "Data documentation only, no app or UI change. Directive items 3 and 4 (parent 15:48, after Amr said to finish the task): source_meta.json now carries source-lev"
+  },
+  {
+   "v": "Release 2.156",
+   "date": "2026-12-01",
+   "build": "r186",
+   "note": "User feedback relayed by the parent at 14:59 after trying 2.155 on his phone (dark theme, favorites tab, bubble circled): the raised bubble was too big. Change:"
+  },
+  {
+   "v": "Release 2.155",
+   "date": "2026-12-01",
+   "build": "r185",
+   "note": "User request relayed by the parent at 14:31 (reel 'Navigation tabs V2', the middle bar): the bottom tab bar now has one filled circular bubble that slides to th"
+  },
+  {
+   "v": "Release 2.154",
+   "date": "2026-12-01",
+   "build": "r184",
+   "note": "User decision relayed by the parent at 14:00: remove the footer button that cleared the remembered photo and message consent. Removed from the app screens: that"
+  },
+  {
+   "v": "Release 2.153",
+   "date": "2026-12-01",
+   "build": "r183",
+   "note": "Found by the public-photo test (user request 12:48, parent decision 13:22): when a photo is read and the brand is left on 'not sure', a code that exists under a"
+  },
+  {
+   "v": "Release 2.152",
+   "date": "2026-12-01",
+   "build": "r182",
+   "note": "Second pass of the owner no-notes rule (parent 12:45), after the 2.151 screenshots still showed status text. Removed from the app screens: the footer status lin"
+  }
+ ],
+ "verification": {
+  "V": 2693,
+  "A": 3,
+  "T": 32,
+  "C": 0,
+  "B": 0,
+  "N": 0,
+  "checked_by_text": 2696,
+  "source": "inverterfix.db verification column, counted by devgen.py at release Release 2.164 (r194)",
+  "total": 2728
+ },
+ "test_rounds_logged": 201
+}

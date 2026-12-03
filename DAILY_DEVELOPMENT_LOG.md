@@ -1700,3 +1700,17 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - Button_Manual_OFF (F61): A parallel slave system was turned off.
 - ARC_Fault (F63): Can be a bad PV connector/connection. Sometimes a false alarm due to powerful lightning storms.
 - Heatsink_HighTemp_Fault (F64): Check that the built-in fans are running; the ambient temperature may be too high.
+
+## 2026-12-03 - Phase 2b brand 32/64: Alpha ESS SMILE-T10 hybrid (alphaess, 31 records) - already verbatim; 1 misattribution fixed + pages (Phase 2b)
+
+- Source: Alpha ESS SMILE-T10 Installation Manual V05.1 (official alphaess.it PDF, 33 pages, two manual pages per pdf page). Section 10.2.1 Inverter Error Troubleshooting (Error No. | Error description | Solution): codes 100000-100050 on printed page 51, 100051-100062 on printed page 52 (rendered footers; merged solution cells mapped via ruling-line geometry - full-width ruling lines mark cell boundaries). Extraction by word geometry, verified against the rendered pages; ligatures normalized (fi).
+- 30 of 31 step lists already carried the manual's exact wording (numbered items as separate steps, including quirks "gird cable", "2.Check", "installation meet the installation requirements") - no rewrite needed, same verdict shape as solaxg2. Record names match the Error description column exactly.
+- CORRECTION: code 100050 (Grid_overcurrent) carried the 1./2./3. solution cell that the manual prints only for codes 100047-100049; the manual's Solution cell for 100050 is EMPTY (no continuation on the next page). Rewritten to the approved honest line: "The manual gives no further procedure for this code. If it keeps coming back, contact the manufacturer or a qualified installer."
+- Page citation on all 31 (19 records page 51, 12 records page 52). CAUSE LEFT EMPTY: the manual's Error description column just repeats the record name (empty rather than duplicate, per Amr 2026-12-03). Db codes match the manual exactly (31/31, no missing rows; 10.2.2/10.2.3 battery tables remain out of scope as before, per the data23.js header note).
+- fault_meta entry: 31 code-keyed records, page only. Backup of data23.js before the change: /tmp/data23.js.bak-alphaess-20261203-021416 (workspace box /tmp). Only line 24 (100050) changed; all other lines byte-identical.
+
+### Old text (pre-fix, 100050 only)
+
+- 100050 Grid_overcurrent: 1. Check whether Grid is abnormal.
+- 100050 Grid_overcurrent: 2. Confirm connection of gird cable is normal.
+- 100050 Grid_overcurrent: 3. Restart inverter and ensure whether the fault is existing.

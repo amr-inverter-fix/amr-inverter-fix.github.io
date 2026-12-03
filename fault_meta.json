@@ -7072,5 +7072,90 @@
     "page": "41"
    }
   }
+ },
+ "solis": {
+  "records": {
+   "OV-G-V01/02/03/04": {
+    "page": "46"
+   },
+   "UN-G-V01/02": {
+    "page": "46"
+   },
+   "OV-G-F01/02": {
+    "page": "46"
+   },
+   "UN-G-F01/02": {
+    "page": "46"
+   },
+   "G-IMP": {
+    "page": "46"
+   },
+   "NO-GRID": {
+    "page": "46"
+   },
+   "OV-DC01/02/03/04": {
+    "page": "46"
+   },
+   "OV-BUS": {
+    "page": "46"
+   },
+   "UN-BUS01/02": {
+    "page": "46"
+   },
+   "GRID-INTF01/02": {
+    "page": "46"
+   },
+   "OV-G-I": {
+    "page": "46"
+   },
+   "IGBT-OV-I": {
+    "page": "46"
+   },
+   "DC-INTF": {
+    "page": "46"
+   },
+   "OV-DCA-I": {
+    "page": "46"
+   },
+   "IGFOL-F": {
+    "page": "46"
+   },
+   "IG-AD": {
+    "page": "46"
+   },
+   "OV-TEM": {
+    "page": "46"
+   },
+   "INI-FAULT": {
+    "page": "46"
+   },
+   "DSP-B-FAULT": {
+    "page": "46"
+   },
+   "12Power-FAULT": {
+    "page": "46"
+   },
+   "PV ISO-PRO 01/02": {
+    "page": "46"
+   },
+   "ILeak-PRO 01/02/03/04": {
+    "page": "47"
+   },
+   "RelayChk-FAIL": {
+    "page": "47"
+   },
+   "DCinj-FAULT": {
+    "page": "47"
+   },
+   "Reve-DC": {
+    "page": "47"
+   },
+   "ARC-FAULT": {
+    "page": "44"
+   },
+   "name:Screen OFF with DC applied (inverter internally damaged)": {
+    "page": "47"
+   }
+  }
  }
 }

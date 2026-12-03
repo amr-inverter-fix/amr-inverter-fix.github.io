@@ -8284,5 +8284,24 @@
     "page": "49"
    }
   }
+ },
+ "apsystems": {
+  "records": {
+   "name:Operation LED slow red flashing (5 s gap): microinverter not producing power": {
+    "page": "16"
+   },
+   "name:Operation LED fast green flashing (2 s gap): no ECU communication for over 60 minutes, still producing power": {
+    "page": "16"
+   },
+   "name:Operation LED fast red flashing (2 s gap): no ECU communication for over 60 minutes and not producing power": {
+    "page": "16"
+   },
+   "name:Operation LED steady red: GFDI (DC side ground fault) error": {
+    "page": "16"
+   },
+   "name:Startup: no ten short green blinks after DC power is applied": {
+    "page": "16-17"
+   }
+  }
  }
 }

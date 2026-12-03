@@ -3240,3 +3240,25 @@ Old step texts (pre-rewrite):
 - Names unchanged pending Amr; no name or code changes were made.
 - NOT added (Nov 29 no-new-records rule): nothing was added or deleted; chapter 11 matches exactly these 11 stored records.
 - Per record: all 11 step lists replaced with the manual's sentences; page added for all 11 (see fault_meta.json).
+
+## 2026-12-03 - Phase 2b brand 61/64: Fronius Primo GEN24 / Symo GEN24 (froniusg24, 7 records) - rewritten from the official support page (Phase 2b)
+- Rewrite #38 under the standing approval: the stored step lists were summaries that added phrases the source does not use ("Per Fronius this is for information only", "Case a:", "This happens automatically" and so on). Each record now carries the source's own wording.
+- Source: https://www.fronius.com/en-gb/uk/solar-energy/home-owners/contact/support-for-pv-system-owners/support-state-codes-gen24 (the db source URL), section "State Codes - Fronius Gen24". This is Fronius's own web page, not a PDF, so there is no printed page to cite and no page value was added.
+- Pages: unchanged at 2244 - a web page has no page number, and inventing one would be a false citation.
+- Causes: unchanged at 737. The page gives "Reasons & solutions" as one prose block per code, with no separate cause line, so the cause field stays empty.
+- Structure: code 1030's page prints a three-item reason list (a., b., c.) followed by three "Case" instructions. The Case lines are the steps; the a./b./c. list is a cause list, not a remedy, and was not stored as steps.
+- Kept verbatim as printed: "To little DC power for feed-in" (1175, the page's own typo), "This is purely for your information - no additional measures are required." with its hyphen, and 1196's "can be ignored" without further qualification.
+- Names unchanged pending Amr; no name or code changes were made.
+- NOT added (Nov 29 no-new-records rule): the page also lists "994, 995, 996, 997 & 999: Solar.web State Codes" as a heading with no content; it was not added.
+- Per record: all 7 step lists replaced with the page's wording. No fault_meta entry for this brand (no page numbers).
+
+## 2026-12-03 - Phase 2b brand 62/64: APsystems DS3 / DS3-L (APAC) (apsystems, 5 records) - rewritten from the official manual + pages (Phase 2b)
+- Rewrite #39 under the standing approval: the stored step lists were paraphrases that opened every step with "Per the manual" and added advice the manual does not give ("check with the ECU_APP or the installer EMA portal"). Each record now carries the manual's own sentences.
+- Source: https://global.apsystems.com/wp-content/uploads/2025/04/4303019112_APsystems-Microinverter-DS3-series-for-APAC-User-manual_-Rev1.5_2025-03-04.pdf (the db source URL), section 6 Troubleshooting, 6.1 Status Indications and Error Reporting, with 6.2 (ECU_APP) and 6.5 (Technical Support). Printed page = PDF page - 1; the printed page 16 render was checked against the extraction.
+- Pages: 2244 -> 2249 (+5). Page values: 16 for the four Operation LED states (6.1.2) and the GFDI state (6.1.3); 16-17 for the startup record, because 6.1.1 is on printed 16 and the "quick red light followed by ten short green LED flashes" note it relies on is 6.5's third point on printed 17.
+- Causes: unchanged at 737. The manual gives LED states and troubleshooting tools, not a cause per state, so the cause field stays empty.
+- Structure: each LED-state record carries the manual's own status line, then the manual's 6.2 sentence naming ECU_APP as the recommended on-site troubleshooting tool, then 6.5's "Do not attempt to repair APsystems Microinverters. Please contact your local APsystems Technical Support." The GFDI record carries 6.1.3 and the manual's first two safety points; the startup record carries 6.1.1, 6.5's third point and the 6.5 support sentence.
+- Kept verbatim as printed: "over 60mins" (no space) in the two fast-flashing states, the "Steady Red – default, DC side ground fault protection" dash, and 6.5's capitalised "AFTER".
+- Names unchanged pending Amr; no name or code changes were made. The manual lists no numeric fault codes, which matches the records' empty code field.
+- NOT added (Nov 29 no-new-records rule): nothing was added or deleted. The manual's 6.4 reference to an external Troubleshooting Guide is a pointer to another document and was not used as a source.
+- Per record: all 5 step lists replaced with the manual's sentences; page added for all 5 (see fault_meta.json, keyed by name: because these records have no codes).

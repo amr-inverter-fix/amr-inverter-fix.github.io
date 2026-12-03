@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-03T12:55:06+02:00",
+ "version": "Release 2.165",
+ "build": "2026-12-03-r195",
+ "sw_cache": "inv-v255",
+ "base_commit": "0e9fbb7734c9bdf904bb17966c9d45e3e0f44fad",
+ "base_commit_note": "commit the release was built on (its parent); the release commit SHA exists only after the commit",
+ "records_js": 2728,
+ "records_sqlite": 2728,
+ "brands_js": 64,
+ "brands_sqlite": 64,
+ "verification_js": {
+  "V": 2693,
+  "A": 3,
+  "T": 32,
+  "C": 0,
+  "B": 0,
+  "N": 0
+ },
+ "verification_sqlite": {
+  "V": 2693,
+  "A": 3,
+  "T": 32,
+  "C": 0,
+  "B": 0,
+  "N": 0
+ },
+ "records_without_code": 362,
+ "generator": "report_gen.py",
+ "status": "CURRENT"
+}

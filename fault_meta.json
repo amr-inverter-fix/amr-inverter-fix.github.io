@@ -6551,5 +6551,121 @@
     "cause": "Battery is disconnected."
    }
   }
+ },
+ "deyeus": {
+  "records": {
+   "F01": {
+    "page": "40",
+    "cause": ""
+   },
+   "F07": {
+    "page": "40",
+    "cause": ""
+   },
+   "F13": {
+    "page": "40",
+    "cause": ""
+   },
+   "F15": {
+    "page": "40",
+    "cause": "AC side over current fault"
+   },
+   "F16": {
+    "page": "40",
+    "cause": "Leakage current fault"
+   },
+   "F18": {
+    "page": "40",
+    "cause": "AC side over current fault"
+   },
+   "F20": {
+    "page": "40",
+    "cause": "DC side over current fault"
+   },
+   "F21": {
+    "page": "41",
+    "cause": "BUS over current."
+   },
+   "F22": {
+    "page": "41",
+    "cause": "Remotely shutdown"
+   },
+   "F23": {
+    "page": "41",
+    "cause": "Leakage current fault"
+   },
+   "F24": {
+    "page": "41",
+    "cause": "PV isolation resistance is too low"
+   },
+   "F26": {
+    "page": "41",
+    "cause": ""
+   },
+   "F29": {
+    "page": "41",
+    "cause": ""
+   },
+   "F34": {
+    "page": "41",
+    "cause": ""
+   },
+   "F41": {
+    "page": "41",
+    "cause": ""
+   },
+   "F42": {
+    "page": "41",
+    "cause": ""
+   },
+   "F47": {
+    "page": "42",
+    "cause": "Grid frequency out of range"
+   },
+   "F48": {
+    "page": "42",
+    "cause": "Grid frequency out of range"
+   },
+   "F52": {
+    "page": "42",
+    "cause": "BUS voltage is too high"
+   },
+   "F53": {
+    "page": "42",
+    "cause": "BUS voltage is too low"
+   },
+   "F54": {
+    "page": "42",
+    "cause": ""
+   },
+   "F55": {
+    "page": "42",
+    "cause": ""
+   },
+   "F56": {
+    "page": "42",
+    "cause": ""
+   },
+   "F57": {
+    "page": "42",
+    "cause": ""
+   },
+   "F58": {
+    "page": "42",
+    "cause": ""
+   },
+   "F62": {
+    "page": "42",
+    "cause": ""
+   },
+   "F63": {
+    "page": "42",
+    "cause": ""
+   },
+   "F64": {
+    "page": "42",
+    "cause": "Heat sink temperature is too high"
+   }
+  }
  }
 }

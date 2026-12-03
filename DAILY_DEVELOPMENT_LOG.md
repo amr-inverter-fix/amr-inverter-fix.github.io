@@ -2950,3 +2950,89 @@ Old step texts (pre-rewrite):
 - 20 - Warning code 20: Li battery cannot communicate to the inverter [page 40]
   OLD: ["Check whether the communication line connection between inverter and battery is correct.", "Check whether the BMS protocol type setting is correct."]
   NEW: ["1. Check whether communication line is correct connection between inverter and battery.", "2. Check whether BMS protocol type is correct setting."]
+
+## 2026-12-03 - Phase 2b brand 47/64: Tigo EI Inverter (US) (tigo, 25 records) - rewritten from official article + causes (Phase 2b)
+- Rewrite #27 under the standing approval: all 25 step texts were paraphrased ("If it still exists, contact Tigo Support." vs the article's "If the warning still exists, contact Tigo Support."), and several had db-invented merges ("Restart the inverter and repeat the auto test.", "Check the voltage between neutral and PE.", "Check whether the DC breaker is wet.").
+- Source: official Tigo Help Center article "EI Inverter (US) - Fault and Warning Codes" (the db source URL; the page is behind a Cloudflare check, read in the cloud browser). Three tables: Inverter Warning Codes, Inverter Fault Codes, System Fault Codes. Cell text taken from the rendered tables, exact.
+- HTML article: no page numbers exist, so no page citations were invented; page coverage unchanged at 2046.
+- Cause: filled for 10 records from the article's own Description column (201, 202, 302, 303, 304, 407, 409 and the three no-code records PV Isolation Low / AC V Out range / BMS COM Fault). Causes 577 -> 587. Codes 203/300/500 in that column belong to records the db stores with an empty code; the code values were NOT changed (name/code changes need Amr) - see the batch list.
+- Merged records keep one step per sub-code, as the db already did for 405 and 607, with the table's own words after a "Warning:"/"Fault:" prefix: 404 (warning EEPROM abnormal vs fault Bus sample fault, whose endings differ: "warning still exists" vs "problem still exists"), 405, 607 (the warning text keeps the article's own "RS-495" typo).
+- Source quirks kept verbatim: 407's duplicate "4." marker (two items numbered 4, as printed), "1. Restart the inverter" without a period (201), "2. Check if inverter ground properly" (203 system), "Contact Tigo Service" capitalization (300, 303), "> 25KΩ or 550KΩ (VDE  0126)" with the article's double space, "60°C", "550VDC".
+- Names unchanged pending Amr; batch list: the three no-code records say "code not shown in the article", but the article now shows 203 (PV Isolation Low), 300 (AC V Out range) and 500 (BMS COM Fault). Name text also carries db glosses (e.g. "Residual I High (leakage current too high)").
+- NOT added (Nov 29 no-new-records rule): the article lists no further codes beyond the 25 already stored.
+- Per record (OLD -> NEW):
+- 201 - Residual I High (leakage current too high)
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter", "2. If an error message still exists, contact Tigo Support."]
+- 202 - PV Voltage High (DC input voltage above the maximum tolerable value)
+  OLD: ["Disconnect the DC switch immediately.", "Check the voltage of each PV string with a multimeter.", "If the string voltage is below 550 V, contact Tigo Support."]
+  NEW: ["1. Disconnect the DC switch immediately.", "2. Check the voltage of each PV string with a multimeter.", "3. If the voltage of the PV string is lower than 550V, contact Tigo Support."]
+- 203 - Warning: PV1 or PV2 circuit short
+  OLD: ["Check the PV panel polarity.", "Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Check the PV panel polarity.", "2. Restart the inverter.", "3. If the warning still exists, contact Tigo Support."]
+- 204 - Warning: Disconnect function abnormal
+  OLD: ["Shut down the system.", "Check the disconnect wiring.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Shut down the system.", "2. Check the Disconnect wiring.", "3. If the warning still exists, contact Tigo Support."]
+- 205 - Warning: PV1 or PV2 boost broken
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the warning still exists, contact Tigo Support."]
+- 207 - Warning: USB over-current
+  OLD: ["Unplug the USB disk or monitor.", "Re-access the USB disk or monitor after shutdown.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Unplug the USB disk or monitor.", "2. Re-access USB disk or monitor after shutdown.", "3. If the error message still exists, contact Tigo Support."]
+- 302 - No AC connection (the inverter does not detect grid voltage)
+  OLD: ["Check the AC wiring connections.", "Check the status of the AC breaker."]
+  NEW: ["1. Check AC wiring connections.", "2. Check the status of the AC breaker."]
+- 303 - PE abnormal (neutral and PE voltages exceed 30 V)
+  OLD: ["Check the voltage between neutral and PE.", "Check the AC wiring.", "Restart the inverter. If it still exists, contact Tigo Support."]
+  NEW: ["1. Check the voltage of Neutral and PE", "2. Check AC wiring.", "3. Restart inverter, if the error message still exists, contact Tigo Service"]
+- 304 - AC F Out range (grid frequency out of permissible range)
+  OLD: ["Switch off the DC switch.", "Check the AC wiring, especially neutral and ground.", "Verify the grid frequency is within tolerance (59.3 to 60.8 Hz).", "Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Please switch off the DC switch", "2. Check AC wiring, especially neutral and ground wire.", "3. Verify grid frequency is allowable tolerance (59.3 to 60.8 Hz)", "4. Restart inverter", "5. If the problem still exists, contact Tigo Support."]
+- 401 - Warning: Inverter to Energy Meter abnormal communication
+  OLD: ["Check that the meter is on.", "Check that the inverter and meter connection is normal."]
+  NEW: ["1. Check if the meter is on.", "2. Check the inverter and the meter connection is normal."]
+- 402 - Fault: Output High DCI
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, contact Tigo Support."]
+- 404 - Warning: EEPROM abnormal / Fault: Bus sample fault
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["Warning: 1. Restart the inverter. 2. If the warning still exists, contact Tigo Support.", "Fault: 1. Restart the inverter. 2. If the problem still exists, contact Tigo Support."]
+- 405 - Warning: firmware version not consistent / Fault: Relay fault
+  OLD: ["For the firmware warning: update the inverter to the latest firmware version.", "For the relay fault: restart the inverter. If it still exists, contact Tigo Support."]
+  NEW: ["Warning: Update inverter to the latest firmware version.", "Fault: 1. Restart the inverter. 2. If the problem still exists, contact Tigo Support."]
+- 407 - Auto Test Failed (initial autotest of the EI inverter failed)
+  OLD: ["Restart the inverter and repeat the auto test.", "Check all connections and wiring.", "Check the DC, AC and battery voltage readings, and that the grid selection in the app matches the actual grid.", "Check the firmware version and update to a newer one.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart inverter.", "2. Repeat Auto Test.", "3. Check all the connections and wiring.", "4. Check DC, AC and battery voltage reading. Check if Grid selection in the app matches the actual Grid reading.", "4. Check the firmware version. Update to a newer version.", "5. If the problem still exists, contact Tigo Support."]
+- 408 - Fault: Over Temperature
+  OLD: ["If the ambient temperature of the inverter is below 60 C, restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. If the ambient temperature of the inverter is lower than 60°C, restart the inverter.", "2. If the error still exists, contact Tigo Support."]
+- 409 - Fault: Bus overvoltage (string voltage exceeded 550 VDC)
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, contact Tigo Support."]
+- 411 - Fault: DSP communicates M3 abnormal
+  OLD: ["Restart the inverter.", "If it still exists, update the DSP and M3 firmware.", "Change the DSP board or M3 board.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, update the DSP&M3 firmware.", "3. Change the DSP board or M3 board.", "4. If the problem still exists, contact Tigo Support."]
+- 412 - Warning: Grid-Connected Startup Condition Abnormal
+  OLD: ["Mostly a wiring issue; grid voltage high or low outside the inverter firmware settings can also cause it.", "Contact Tigo Support if this code is flagged."]
+  NEW: ["This can be related to a number of things, but mostly wiring issues. Other causes could be grid voltage high or low out of spec from the EI Inverter firmware settings.", "Contact Tigo Support if this error code is flagged."]
+- 414 - Fault: EEPROM fault
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, contact Tigo Support."]
+- 417 - Fault: data sampled by the DSP and redundant M3 are not the same
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, contact Tigo Support."]
+- 420 - Fault: GFCI fault
+  OLD: ["Restart the inverter.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Restart the inverter.", "2. If the problem still exists, contact Tigo Support."]
+- 607 - Warning: ATS Communication Fault / Fault: EPS Abnormal
+  OLD: ["ATS warning: the RS-485 wire between the 200A ATS and the EI Inverter is miswired; verify the connection with the quick start guide.", "EPS fault (too high a current draw in Backup Mode): turn off large load breakers (AC, pumps, motors) and restart the system."]
+  NEW: ["Warning: The RS-495 wire between the 200A ATS and the EI Inverter is miswired. Use the QSG to verify connection.", "Fault: Inverter experienced too high of a current draw while in Backup Mode.", "1. Turn off large load breakers (AC, pumps, motors, etc.)", "2. Restart System"]
+- (no code) - PV Isolation Low (insulation problem; code not shown in the article)
+  OLD: ["Check that the panel enclosure and the inverter are grounded properly.", "Check whether the DC breaker is wet.", "Check the impedance between PV(+)/PV(-) and ground (> 25 kOhm, or 550 kOhm per VDE 0126).", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Check if the panel enclosure is grounded properly.", "2. Check if inverter ground properly", "3. Check if the DC breaker gets wet.", "4. Check the impedance of PV (+) & PV (-) between ground (> 25KΩ or 550KΩ (VDE  0126)).", "5. If the error message is still displayed after completing this step, contact Tigo Support."]
+- (no code) - AC V Out range (utility grid voltage out of permissible range; code not shown in the article)
+  OLD: ["Turn off the inverter DC switch.", "Check the AC wiring, especially neutral and ground.", "Measure the grid voltage and verify it is within tolerance.", "Restart the inverter. If it still exists, contact Tigo Service."]
+  NEW: ["1. Turn off the inverter DC switch.", "2. Check AC wiring, especially neutral and ground wire.", "3. Measure grid voltage and verify within grid tolerances.", "4. Restart inverter, if the problem still exists, Contact Tigo Service"]
+- (no code) - BMS COM Fault (BMS cannot communicate with the inverter; code not shown in the article)
+  OLD: ["Check the RS485 cable connection.", "Check whether the battery is sleeping.", "If it still exists, contact Tigo Support."]
+  NEW: ["1. Check RS485 cable connection.", "2. Check if the battery is sleeping.", "3. If error still exists, contact Tigo Support."]

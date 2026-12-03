@@ -7420,5 +7420,39 @@
     "page": "33"
    }
   }
+ },
+ "tigo": {
+  "records": {
+   "201": {
+    "cause": "Leakage current too high"
+   },
+   "202": {
+    "cause": "The DC input voltage is exceeding the maximum tolerable value."
+   },
+   "302": {
+    "cause": "The inverter does not detect grid voltage."
+   },
+   "303": {
+    "cause": "Neutral and PE voltages exceed 30V"
+   },
+   "304": {
+    "cause": "Utility grid frequency out of permissible range."
+   },
+   "407": {
+    "cause": "The EI inverter initial Autotest has failed"
+   },
+   "409": {
+    "cause": "String voltage has exceeded 550VDC"
+   },
+   "name:PV Isolation Low (insulation problem; code not shown in the article)": {
+    "cause": "Insulation problem"
+   },
+   "name:AC V Out range (utility grid voltage out of permissible range; code not shown in the article)": {
+    "cause": "The utility grid voltage is out of permissible range."
+   },
+   "name:BMS COM Fault (BMS cannot communicate with the inverter; code not shown in the article)": {
+    "cause": "BMS not able to communication properly with the inverter."
+   }
+  }
  }
 }

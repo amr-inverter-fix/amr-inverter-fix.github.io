@@ -1790,3 +1790,49 @@ One entry per cycle: analysis, plan, what was done, tests, review. Honest number
 - BMS communication error: The manual gives no further procedure for this status. If it keeps coming back, contact the manufacturer or a qualified installer.
 - Battery overheating: When the battery temperature declines to the overheating recovery temperature or lower, the inverter/charger will resume working.
 - Device overheating: When the device temperature declines to the overheating recovery temperature or lower, the inverter/charger will resume working.
+
+## 2026-12-03 - Phase 2b brand 34/64: Schneider Electric Conext SW 120/240 (schneider, 30 records) - rewritten from official wording + causes + pages (Phase 2b)
+
+- Source: Conext SW Owner's Guide doc no. 975-0638-01-03 Rev 3 (official solar.se.com PDF, 122 pages). Table 5-3 Fault Detection Messages (printed pages 5-7 to 5-10) and Table 5-4 Warning Messages (printed page 5-11), columns Code | Message | Type | Cause | Solution. Cells extracted by word-bounding-box column reconstruction and verified against the rendered pages; solution paragraphs become steps, keeping the manual's characters (curly apostrophes, degree signs, en dashes, and the manual's own typos such as "Battery state charge" and "An unknowns BTS").
+- 14 records were already verbatim and are unchanged: F1, F46, F48, F62, F63, F64, F65, F67, F69, F73, F79, F88, F90, W48.
+- 16 records rewritten from the official wording (standing approval): F2, F17, F18, F44, F47, F49, F52-F56, F57, F58, F59, F68, F85, F86, F89, W92, W93. Typical changes: dropped words restored (F2 "that is running", F17/F18 "If error continues, have unit serviced."), compressed paragraphs restored in full (F44, F47 - the old text had merged two of the manual's paragraphs into one reworded sentence; F57 - the old text had compressed six paragraphs to four and dropped "Both fans should be active at the same time."), the manual's "max" restored over db "maximum" (F89), product number format restored (W93 "808-0232-02").
+- F58, F68, F85: the manual prints "Same as F57." as both Cause and Solution for these codes; the records carry F57's six verbatim solution paragraphs (the remedy the manual designates) and the cause field keeps the manual's literal "Same as F57."
+- CAUSE ADDED on all 30 records from the manual's Cause column (multi-block causes joined; F58/F68/F85 keep "Same as F57."). Page citation on all 30 (5-7 x5, 5-8 x5, 5-9 x7, 5-10 x10, 5-11 x3; the merged F52-F56 row is on 5-8). Record names unchanged - the db names carry db-authored cause glosses after a colon that differ from the manual's Message column wording; added to the batched name list for Amr. No records added or dropped (W252/W298 event codes in the manual's note are events, not fault/warning messages).
+- fault_meta entry: 30 code-keyed records with page and cause. Backup of data2.js before the rewrite: /tmp/data2.js.bak-schneider-1796260358 (workspace box /tmp). Rewrite list: schneider added (14th brand).
+
+### Old text (pre-rewrite)
+
+- F2: Check if there is an external power source running in parallel to the inverter's output.
+- F17: Disconnect the inverter's AC output wiring. If the error continues, have the unit serviced.
+- F18: Disconnect the inverter's AC output wiring. If the error continues, have the unit serviced.
+- F44: Stop charging if necessary. Check cable connections, battery voltage/current and temperature. If the battery is not accepting charge it may need to be replaced.
+- F44: Check for excessive ambient temperature and adequate ventilation in the battery compartment.
+- F44: If the unit displays over 212 F (100 C), the BTS (battery temperature sensor) needs to be replaced.
+- F47: Check battery condition (short or open cells) and ensure correct voltage.
+- F47: Battery state of charge or capacity may be so low, or the inverter load so large, that DC voltage collapses when load is applied.
+- F49: Clear the fault and attempt restart. Ensure battery voltage is 21-33 VDC (default settings) at Conext SW terminals.
+- F49: Check all other charging source outputs and battery cables.
+- F52-F56: Clear the fault and check the latest or any recent configuration changes.
+- F52-F56: If it reoccurs or occurs frequently, service is required.
+- F57: Ensure adequate ventilation around the Conext SW. Allow the inverter to cool down and try restarting.
+- F57: Remove excessive inverter loads.
+- F57: If the temperature is above 104 F (40 C) the fan should be on. Hold your hand or a piece of paper to the inverter vent to check if the fan works. Both fans should be active at the same time.
+- F57: Increase the clearance around the inverter and/or unclog the airflow intake vents.
+- F58: Ensure adequate ventilation around the Conext SW. Allow the inverter to cool down and try restarting.
+- F58: Remove excessive inverter loads.
+- F58: If the temperature is above 104 F (40 C) the fan should be on. Hold your hand or a piece of paper to the inverter vent to check if the fan works. Both fans should be active at the same time.
+- F58: Increase the clearance around the inverter and/or unclog the airflow intake vents.
+- F59: Clear the fault and check whether the latest firmware is installed. If not, download and install it from the website.
+- F68: Ensure adequate ventilation around the Conext SW. Allow the inverter to cool down and try restarting.
+- F68: Remove excessive inverter loads.
+- F68: If the temperature is above 104 F (40 C) the fan should be on. Hold your hand or a piece of paper to the inverter vent to check if the fan works. Both fans should be active at the same time.
+- F68: Increase the clearance around the inverter and/or unclog the airflow intake vents.
+- F85: Ensure adequate ventilation around the Conext SW. Allow the inverter to cool down and try restarting.
+- F85: Remove excessive inverter loads.
+- F85: If the temperature is above 104 F (40 C) the fan should be on. Hold your hand or a piece of paper to the inverter vent to check if the fan works. Both fans should be active at the same time.
+- F85: Increase the clearance around the inverter and/or unclog the airflow intake vents.
+- F86: Both Line 1 and Line 2 must qualify to charge the battery.
+- F86: Recharge the battery with an external charging device. If the error persists, the battery may be defective and need replacing.
+- F89: Change the default threshold of the maximum battery discharge current limit or reduce the load.
+- W92: Disconnect the AC input power source immediately and remove the cable from the inverter's AC IN terminals. Service may be required.
+- W93: Use only the BTS provided with the Conext SW inverter/charger (product number 808-0232-02).

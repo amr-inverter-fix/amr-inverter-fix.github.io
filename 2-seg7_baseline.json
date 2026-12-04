@@ -1,0 +1,330 @@
+{
+ "note": "synthetic glyphs, not real photos; baseline for a later real-photo pass",
+ "seed": 20261204,
+ "trials_per_glyph_per_level": 20,
+ "glyphs": 25,
+ "convention": "standard shapes: 6 and 9 carry their tail, 7 has 3 segments; makers differ",
+ "part1": {
+  "states": 128,
+  "states_that_are_a_listed_glyph": 25,
+  "states_that_are_not": 103,
+  "one_segment_neighbours": {
+   "0": [
+    "8",
+    "U"
+   ],
+   "1": [
+    "7"
+   ],
+   "2": [],
+   "3": [
+    "9"
+   ],
+   "4": [
+    "H"
+   ],
+   "5": [
+    "6",
+    "9"
+   ],
+   "6": [
+    "5",
+    "8",
+    "E",
+    "b"
+   ],
+   "7": [
+    "1"
+   ],
+   "8": [
+    "0",
+    "6",
+    "9",
+    "A"
+   ],
+   "9": [
+    "3",
+    "5",
+    "8"
+   ],
+   "A": [
+    "8",
+    "H",
+    "P"
+   ],
+   "b": [
+    "6",
+    "o",
+    "t"
+   ],
+   "C": [
+    "E",
+    "L"
+   ],
+   "d": [
+    "o"
+   ],
+   "E": [
+    "6",
+    "C",
+    "F",
+    "t"
+   ],
+   "F": [
+    "E",
+    "P"
+   ],
+   "H": [
+    "4",
+    "A"
+   ],
+   "L": [
+    "C",
+    "t"
+   ],
+   "n": [
+    "o",
+    "r"
+   ],
+   "o": [
+    "b",
+    "d",
+    "n"
+   ],
+   "P": [
+    "A",
+    "F"
+   ],
+   "r": [
+    "-",
+    "n"
+   ],
+   "t": [
+    "E",
+    "L",
+    "b"
+   ],
+   "U": [
+    "0"
+   ],
+   "-": [
+    "r"
+   ]
+  },
+  "glyphs_with_at_least_one_neighbour": 24,
+  "neighbour_pairs": 26
+ },
+ "part2": {
+  "clean": {
+   "correct": 500,
+   "total": 500,
+   "accuracy": 1.0,
+   "top_confusions": [],
+   "one_segment_confusions": 0,
+   "unreadable": 0,
+   "all_wrong": 0
+  },
+  "blur1": {
+   "correct": 500,
+   "total": 500,
+   "accuracy": 1.0,
+   "top_confusions": [],
+   "one_segment_confusions": 0,
+   "unreadable": 0,
+   "all_wrong": 0
+  },
+  "noise0.10": {
+   "correct": 500,
+   "total": 500,
+   "accuracy": 1.0,
+   "top_confusions": [],
+   "one_segment_confusions": 0,
+   "unreadable": 0,
+   "all_wrong": 0
+  },
+  "dim lit 0.6": {
+   "correct": 480,
+   "total": 500,
+   "accuracy": 0.96,
+   "top_confusions": [
+    {
+     "true": "8",
+     "read": "?",
+     "count": 19
+    },
+    {
+     "true": "8",
+     "read": "-",
+     "count": 1
+    }
+   ],
+   "one_segment_confusions": 0,
+   "unreadable": 19,
+   "all_wrong": 20
+  },
+  "ghost 0.35": {
+   "correct": 500,
+   "total": 500,
+   "accuracy": 1.0,
+   "top_confusions": [],
+   "one_segment_confusions": 0,
+   "unreadable": 0,
+   "all_wrong": 0
+  },
+  "dim lit 0.45": {
+   "correct": 480,
+   "total": 500,
+   "accuracy": 0.96,
+   "top_confusions": [
+    {
+     "true": "8",
+     "read": "?",
+     "count": 20
+    }
+   ],
+   "one_segment_confusions": 0,
+   "unreadable": 20,
+   "all_wrong": 20
+  },
+  "ghost 0.5": {
+   "correct": 500,
+   "total": 500,
+   "accuracy": 1.0,
+   "top_confusions": [],
+   "one_segment_confusions": 0,
+   "unreadable": 0,
+   "all_wrong": 0
+  },
+  "one dead segment chance 0.05 per lit segment": {
+   "correct": 409,
+   "total": 500,
+   "accuracy": 0.818,
+   "top_confusions": [
+    {
+     "true": "0",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "3",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "9",
+     "read": "?",
+     "count": 5
+    },
+    {
+     "true": "b",
+     "read": "?",
+     "count": 5
+    },
+    {
+     "true": "H",
+     "read": "?",
+     "count": 5
+    },
+    {
+     "true": "U",
+     "read": "?",
+     "count": 5
+    },
+    {
+     "true": "5",
+     "read": "?",
+     "count": 4
+    },
+    {
+     "true": "d",
+     "read": "?",
+     "count": 4
+    }
+   ],
+   "one_segment_confusions": 20,
+   "unreadable": 67,
+   "all_wrong": 91
+  },
+  "one dead segment chance 0.10 per lit segment": {
+   "correct": 350,
+   "total": 500,
+   "accuracy": 0.7,
+   "top_confusions": [
+    {
+     "true": "3",
+     "read": "?",
+     "count": 8
+    },
+    {
+     "true": "U",
+     "read": "?",
+     "count": 8
+    },
+    {
+     "true": "0",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "6",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "E",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "F",
+     "read": "?",
+     "count": 7
+    },
+    {
+     "true": "2",
+     "read": "?",
+     "count": 6
+    },
+    {
+     "true": "9",
+     "read": "?",
+     "count": 6
+    }
+   ],
+   "one_segment_confusions": 43,
+   "unreadable": 92,
+   "all_wrong": 150
+  },
+  "harder: lit 0.7 ghost 0.3 noise 0.15": {
+   "correct": 499,
+   "total": 500,
+   "accuracy": 0.998,
+   "top_confusions": [
+    {
+     "true": "8",
+     "read": "9",
+     "count": 1
+    }
+   ],
+   "one_segment_confusions": 1,
+   "unreadable": 0,
+   "all_wrong": 1
+  },
+  "hard: lit 0.55 ghost 0.35 noise 0.12": {
+   "correct": 480,
+   "total": 500,
+   "accuracy": 0.96,
+   "top_confusions": [
+    {
+     "true": "8",
+     "read": "?",
+     "count": 20
+    }
+   ],
+   "one_segment_confusions": 0,
+   "unreadable": 20,
+   "all_wrong": 20
+  }
+ },
+ "negative_control_wrong_sampling_clean_accuracy": 0.0
+}

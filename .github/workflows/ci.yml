@@ -6,3 +6,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 ci_checks.py
+      - run: python3 seg7_baseline.py --check
